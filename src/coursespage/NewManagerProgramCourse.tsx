@@ -25,7 +25,7 @@
 // import Header from "../components/Header";
 // import Footer from "../components/Footer";
 // import Testimonials from "../components/Testimonials";
-// import Exeltrainer from "./components/Exeltrainer";
+// import ElevateTrainer from "../components/ElevateTrainer";
 // import CourseCTA from "./components/CourseCTA";
 
 // const NewManagerProgramCourse = () => {
@@ -309,7 +309,7 @@
 //         </div>
 //       </section>
 
-//       <Exeltrainer/>
+//       <ElevateTrainer />
 
 //       <Testimonials/>
 
@@ -359,15 +359,15 @@ import {
   ShieldAlert,
   CalendarDays,
   Banknote,
-  MonitorSmartphone,
   GraduationCap
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa6";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Testimonials from "../components/Testimonials";
-import Exeltrainer from "./components/Exeltrainer";
+import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
+import CourseDetails from './components/CourseDetails';
 
 const NewManagerProgramCourse = () => {
   const courseOutcomes = [
@@ -598,44 +598,16 @@ const NewManagerProgramCourse = () => {
 
         </div>
       </section>
-
       {/* === COURSE DETAILS === */}
-      <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-slate-800">Course Details</h2>
-            <p className="text-slate-600 mt-3">Interactive, real scenarios, peer discussion, and role-play of feedback.</p>
-          </div>
-
-          <div className="grid md:grid-cols-4 gap-6">
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col items-center text-center hover:shadow-lg transition-all">
-              <Clock className="text-[#f07b51] mb-3" size={28} strokeWidth={1.5} />
-              <h3 className="text-slate-800 font-bold text-lg mb-2">Duration</h3>
-              <p className="text-slate-600 font-medium">2 DAYS, 16 HOURS</p>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col items-center text-center hover:shadow-lg transition-all">
-              <MonitorSmartphone className="text-[#f07b51] mb-3" size={28} strokeWidth={1.5} />
-              <h3 className="text-slate-800 font-bold text-lg mb-2">Format</h3>
-              <p className="text-slate-600 font-medium">Highly interactive</p>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col items-center text-center hover:shadow-lg transition-all">
-              <Users className="text-[#f07b51] mb-3" size={28} strokeWidth={1.5} />
-              <h3 className="text-slate-800 font-bold text-lg mb-2">Audience</h3>
-              <p className="text-slate-600 font-medium">First-time managers</p>
-            </div>
-
-            <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center items-center">
-              {/* <GraduationCap className="text-white mb-3" size={28} strokeWidth={1.5} /> */}
-              <h3 className="text-white font-bold text-lg mb-4">Course Fee</h3>
-              <button className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all w-full">
-                Enquire Now
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+      <CourseDetails
+        subtitle="Interactive, real scenarios, peer discussion, and role-play of feedback."
+        duration="2 DAYS, 16 HOURS"
+        formatValue="Highly interactive"
+        audienceValue="First-time managers"
+        formatLabel="Format"
+        audienceLabel="Audience"
+        feeButtonText="Enquire Now"
+      />
 
       {/* === WHY UPWISE === */}
       <section className="py-16 max-w-6xl mx-auto px-6">
@@ -676,7 +648,7 @@ const NewManagerProgramCourse = () => {
         </div>
       </section>
 
-      <Exeltrainer />
+      <ElevateTrainer />
 
       <Testimonials />
 

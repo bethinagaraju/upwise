@@ -548,7 +548,7 @@ const ExcelEssentialsCourse = () => {
                 <p className="text-lg text-slate-700 font-medium">{outcome}</p>
               </div>
             ))}
-          </div>
+          </div>  
         </div>
       </section>
 

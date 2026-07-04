@@ -167,11 +167,31 @@ import React, { useState } from "react";
 import { ArrowRight, Download, X } from "lucide-react";
 
 const courses = [
-  "Advanced Excel",
-  "Power BI",
-  "SQL",
-  "Python",
-  "Data Analytics",
+  'Excel Essentials',
+  'Advanced Excel',
+  'Power BI Basic',
+  'Power BI Intermediate',
+  'Power BI Advanced',
+  'AI Tools in Microsoft Office',
+  'PowerPoint & Presenting with Impact',
+  'Outlook, Teams & Workplace Collaboration',
+  'MS Word Essentials',
+  'Microsoft Office + AI Tools',
+  'POSH Awareness for Employees',
+  'ICC/IC Training',
+  'Leadership Sensitization',
+  'Workplace Conduct & Gender Sensitization',
+  'Custom Legal Workshops',
+  'Communication Excellence',
+  'Business Etiquette',
+  'Emotional Intelligence',
+  'Executive Presence',
+  'Innovation & Creative Thinking',
+  'New Manager Program',
+  'Team Building & Collaboration',
+  'Women Leadership Program',
+  'Diversity, Equity & Inclusion',
+  'Organizational Talent Development',
 ];
 
 interface CourseCTAProps {
@@ -424,6 +444,8 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
                 Submit & Download
               </button>
             </form>
+
+
           </div>
         </div>
       )}

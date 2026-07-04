@@ -141,28 +141,28 @@ export default function Footer() {
             <h3 style={{ color: '#f89763' }} className="text-lg font-bold mb-4">Resources</h3>
             <ul className="space-y-2 text-[#4a4a4a] opacity-90">
               <li><Link to="/gallery" className="hover:opacity-100 transition-opacity">Gallery</Link></li>
-               <li><a href="/#about-us" className="hover:opacity-100 transition-opacity">About</a></li>
+              <li><a href="/#about-us" className="hover:opacity-100 transition-opacity">About</a></li>
               <li><Link to="/resources" className="hover:opacity-100 transition-opacity">Resources</Link></li>
-              
+
             </ul>
           </div>
 
           {/* Fourth column: Company */}
-            <div className="space-y-3 text-[#4a4a4a] opacity-90">
-              <h3 style={{ color: '#f89763' }} className="text-lg font-bold mb-4">Resources</h3>
-              <div className="flex items-center space-x-2">
-                <Mail className="h-4 w-4" />
-                <span>support@upwisetraining.com</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <Phone className="h-4 w-4" />
-                <span>+91 98196 28225</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <MapPin className="h-4 w-4" />
-                <span>E-119 Sector 41, Noida- 201303</span>
-              </div>
+          <div className="space-y-3 text-[#4a4a4a] opacity-90">
+            <h3 style={{ color: '#f89763' }} className="text-lg font-bold mb-4">Resources</h3>
+            <div className="flex items-center space-x-2">
+              <Mail className="h-4 w-4" />
+              <span>support@upwisetraining.com</span>
             </div>
+            <div className="flex items-center space-x-2">
+              <Phone className="h-4 w-4" />
+              <span>+91 98196 28225</span>
+            </div>
+            <div className="flex items-center space-x-2">
+              <MapPin className="h-4 w-4" />
+              <span>E-119 Sector 41, Noida- 201303</span>
+            </div>
+          </div>
         </div>
 
         {/* Bottom section: Copyright, policy links, and social media icons */}
@@ -181,18 +181,18 @@ export default function Footer() {
 
           {/* Social media icons */}
           <div className="flex space-x-4">
-<a href="https://www.linkedin.com/in/upwisetraining/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/upwisetraining/" target="_blank" rel="noopener noreferrer">
               <span className="h-6 w-6 inline-flex items-center justify-center text-[#f89763] font-bold">in</span>
             </a>
 
-<a href="https://x.com/UpWiseTraining" target="_blank" rel="noopener noreferrer">
-            <X className="h-6 w-6 text-[#f89763] opacity-80 hover:opacity-100 cursor-pointer transition-opacity" />
+            <a href="https://x.com/UpWiseTraining" target="_blank" rel="noopener noreferrer">
+              <X className="h-6 w-6 text-[#f89763] opacity-80 hover:opacity-100 cursor-pointer transition-opacity" />
             </a>
 
             <a href="https://www.instagram.com/upwisetraining/" target="_blank" rel="noopener noreferrer">
               <span className="h-6 w-6 inline-flex items-center justify-center text-[#f89763] font-bold">IG</span>
             </a>
-            
+
           </div>
         </div>
         <div>

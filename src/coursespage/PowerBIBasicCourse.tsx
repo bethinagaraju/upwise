@@ -360,6 +360,7 @@ import Footer from "../components/Footer";
 import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
+import CourseDetails from './components/CourseDetails';
 
 const PowerBIBasicCourse = () => {
   const courseOutcomes = [
@@ -586,40 +587,13 @@ const PowerBIBasicCourse = () => {
 
         </div>
       </section>
-
       {/* === COURSE DETAILS === */}
-      <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-slate-800">Course Details</h2>
-            <p className="text-slate-600 mt-3">Practical learning options for individuals and teams.</p>
-          </div>
-
-          <div className="grid md:grid-cols-4 gap-6">
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-              <h3 className="text-[#f07b51] font-bold text-lg mb-2">Duration</h3>
-              <p className="text-slate-700 font-medium">1 DAY, 8 HOURS</p>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-              <h3 className="text-[#f07b51] font-bold text-lg mb-2">Delivery Format</h3>
-              <p className="text-slate-700 font-medium">Instructor-led (classroom or virtual)</p>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-              <h3 className="text-[#f07b51] font-bold text-lg mb-2">Target Audience</h3>
-              <p className="text-slate-700 font-medium">Business users & analysts</p>
-            </div>
-
-            <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center">
-              <h3 className="text-white font-bold text-lg mb-4">Course Fee</h3>
-              <button className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all">
-                Enquire Fee Details
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+      <CourseDetails
+        subtitle="Practical learning options for individuals and teams."
+        duration="1 DAY, 8 HOURS"
+        formatValue="Instructor-led (classroom or virtual)"
+        audienceValue="Business users & analysts"
+      />
 
       {/* === WHY UPWISE === */}
       <section className="py-16 max-w-6xl mx-auto px-6">

@@ -53,16 +53,17 @@ function App() {
         <Route path='/empower' element={<Empower/>}/>
         <Route path='/elevate' element={<Elevate/>}/>
 
-        <Route path='/advance-excel-course' element={<AdvanceExcelCourse/>}/>
-        <Route path='/power-bi-advanced-course' element={<PowerBIAdvancedCourse/>}/>
         <Route path='/excel-essentials-course' element={<ExcelEssentialsCourse/>}/>
+        <Route path='/advance-excel-course' element={<AdvanceExcelCourse/>}/>
         <Route path='/power-bi-basic-course' element={<PowerBIBasicCourse/>}/>
         <Route path='/power-bi-intermediate-course' element={<PowerBIIntermediateCourse/>}/>
+        <Route path='/power-bi-advanced-course' element={<PowerBIAdvancedCourse/>}/>
         <Route path='/ai-tools-microsoft-office-course' element={<AIToolsMicrosoftOfficeCourse/>}/>
         <Route path='/powerpoint-presenting-impact-course' element={<PowerPointPresentingImpactCourse/>}/>
         <Route path='/outlook-teams-collaboration-course' element={<OutlookTeamsCollaborationCourse/>}/>
         <Route path='/ms-word-essentials-course' element={<MSWordEssentialsCourse/>}/>
         <Route path='/microsoft-office-ai-tools-course' element={<MicrosoftOfficeAIToolsCourse/>}/>
+
 
         {/* Elevate Course Routes */}
         <Route path='/new-manager-program-course' element={<NewManagerProgramCourse/>}/>
@@ -82,6 +83,7 @@ function App() {
         <Route path='/leadership-sensitization-course' element={<LeadershipSensitizationCourse/>}/>
         <Route path='/workplace-conduct-gender-sensitization-course' element={<WorkplaceConductGenderSensitizationCourse/>}/>
         <Route path='/custom-legal-workshops-course' element={<CustomLegalWorkshopsCourse/>}/>
+        
       </Routes>
 
       <FloatingWhatsApp />
