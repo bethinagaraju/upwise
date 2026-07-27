@@ -101,7 +101,7 @@
 
 // //   return (
 // //     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased">
-      
+
 // //       {/* === TOP BANNER / NAVIGATION === */}
 // //       <nav className="border-b border-slate-100 bg-white sticky top-0 z-50 backdrop-blur-md bg-white/90">
 // //         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
@@ -129,20 +129,20 @@
 // //       <section id="overview" className="relative bg-white pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden">
 // //         {/* Right side light green tint background matching the image */}
 // //         <div className="absolute top-0 right-0 w-full lg:w-[45%] h-full bg-[#f1fcf5] pointer-events-none" />
-        
+
 // //         <div className="max-w-7xl mx-auto px-6 relative z-10">
 // //           <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
-            
+
 // //             {/* Left Content */}
 // //             <div className="space-y-6">
 // //               <p className="text-sm font-bold text-[#1a8b5e] uppercase tracking-widest">
 // //                 Microsoft Certified Trainer Led Course
 // //               </p>
-              
+
 // //               <h1 className="text-5xl lg:text-7xl font-extrabold text-[#0f2c59] leading-[1.1] tracking-tight">
 // //                 Advance Excel<br/>Training
 // //               </h1>
-              
+
 // //               <p className="text-lg text-slate-600 leading-relaxed max-w-lg">
 // //                 A 16-hour hands-on session to help professionals analyze data, build reports, automate repetitive tasks, and create dashboard-ready Excel workbooks.
 // //               </p>
@@ -174,7 +174,7 @@
 // //             {/* Right Dashboard Mockup */}
 // //             <div className="relative mx-auto lg:ml-auto w-full max-w-md">
 // //               <div className="bg-white rounded-2xl shadow-2xl shadow-slate-200/50 border border-slate-100 p-7">
-                
+
 // //                 {/* Browser Dots */}
 // //                 <div className="flex gap-2 mb-8">
 // //                   <div className="w-3 h-3 rounded-full bg-[#22c55e]" />
@@ -195,7 +195,7 @@
 
 // //                 {/* Data Grid */}
 // //                 <div className="grid grid-cols-2 gap-4 mb-6">
-                  
+
 // //                   {/* Table */}
 // //                   <div className="bg-[#f8fafc] rounded-xl p-4 border border-slate-100">
 // //                     <table className="w-full text-xs text-left">
@@ -283,7 +283,7 @@
 // //       {/* === INTERACTIVE SYLLABUS SECTION === */}
 // //       <section id="curriculum" className="py-20 bg-slate-50 border-y border-slate-100">
 // //         <div className="max-w-7xl mx-auto px-6">
-          
+
 // //           <div className="text-center max-w-3xl mx-auto mb-16">
 // //             <span className="text-xs font-bold text-[#1a8b5e] uppercase tracking-[0.2em] bg-[#eefcf2] px-3 py-1 rounded-full">
 // //               Detailed Roadmap
@@ -297,7 +297,7 @@
 // //           </div>
 
 // //           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            
+
 // //             {/* Left Interactive Tabs */}
 // //             <div className="lg:col-span-5 space-y-3">
 // //               {curriculum.map((module, index) => {
@@ -339,7 +339,7 @@
 // //                   <span>Core Topics Covered</span>
 // //                   <div className="h-px bg-slate-100 flex-grow" />
 // //                 </div>
-                
+
 // //                 <ul className="grid sm:grid-cols-1 gap-4">
 // //                   {curriculum[activeModule].topics.map((topic, idx) => (
 // //                     <li key={idx} className="flex gap-3 items-start text-slate-700 font-medium group">
@@ -376,7 +376,7 @@
 // //       {/* === TEAM ROI BENEFIT GRID === */}
 // //       <section id="benefits" className="py-20 bg-[#0f2c59] text-white rounded-[40px] mx-4 my-12 overflow-hidden relative shadow-2xl">
 // //         <div className="absolute inset-0 bg-gradient-to-br from-[#1a8b5e]/20 via-transparent to-transparent pointer-events-none" />
-        
+
 // //         <div className="max-w-7xl mx-auto px-6 relative z-10">
 // //           <div className="text-center max-w-3xl mx-auto mb-16">
 // //             <span className="text-xs font-bold text-[#22c55e] uppercase tracking-[0.2em]">Impact Assessment</span>
@@ -461,7 +461,7 @@
 // //       <section id="contact" className="py-20 bg-gradient-to-t from-[#f1fcf5] to-white border-t border-[#eefcf2]">
 // //         <div className="max-w-6xl mx-auto px-6">
 // //           <div className="grid lg:grid-cols-12 gap-12 bg-white border border-slate-100 shadow-xl shadow-slate-200/40 rounded-[36px] overflow-hidden p-8 lg:p-12 relative">
-            
+
 // //             <div className="absolute top-0 left-0 w-2 h-full bg-[#22c55e]" />
 
 // //             <div className="lg:col-span-5 flex flex-col justify-between space-y-8 pl-4">
@@ -757,7 +757,7 @@
 
 //   return (
 //     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      
+
 //       {/* === TOP GREEN BAR === */}
 //       <div className="bg-[#6db53c] text-white py-1.5 px-6 hidden md:block">
 //         <div className="max-w-7xl mx-auto flex justify-between items-center text-xs font-medium">
@@ -832,7 +832,7 @@
 //         <div className="absolute left-0 top-0 w-64 h-64 opacity-5 pointer-events-none">
 //           <Target size={256} />
 //         </div>
-        
+
 //         <div className="max-w-4xl mx-auto px-6 relative z-10 text-center">
 //           <h2 className="text-2xl font-bold text-slate-800 mb-8">Course Outcomes</h2>
 //           <div className="grid md:grid-cols-2 gap-4 text-left">
@@ -891,9 +891,9 @@
 //       {/* === COURSE OUTLINE === */}
 //       <section className="py-16 max-w-6xl mx-auto px-6">
 //         <h2 className="text-2xl font-bold text-[#6db53c] text-center mb-12 uppercase tracking-wide">Course Outline</h2>
-        
+
 //         <div className="grid md:grid-cols-2 gap-12 text-sm">
-          
+
 //           {/* Left Column */}
 //           <div className="space-y-8">
 //             <div>
@@ -981,7 +981,7 @@
 //       {/* === FOOTER === */}
 //       <footer className="bg-[#111] text-slate-300 py-12">
 //         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
-          
+
 //           <div className="space-y-4">
 //             <div className="flex items-center gap-2">
 //               <div className="w-6 h-6 bg-[#6db53c] rotate-45 flex items-center justify-center">
@@ -1077,7 +1077,7 @@ import {
 
   MessageCircle,
 
-    TimerReset,
+  TimerReset,
   ChartColumn,
   Presentation,
 
@@ -1197,35 +1197,35 @@ const AdvanceExcelCourseFinal = () => {
     }
   ];
 
-   
+
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      
+
       {/* === TOP ORANGE BAR === */}
 
 
 
-<div className="fixed top-0 left-0 w-full z-50">
+      <div className="fixed top-0 left-0 w-full z-50">
         <div className="bg-[#f07b51] text-white py-1.5 px-6 hidden md:block">
-        <div className="max-w-7xl mx-auto flex justify-between items-center text-xs font-medium">
-          <p>India's Leading IT Training & Placement Institute</p>
-          <div className="flex gap-4 items-center">
-            <span className="flex items-center gap-1"><Mail size={12} /> info@mazanet.com</span>
-            <span className="flex items-center gap-1"><Phone size={12} /> +91 98765 43210</span>
+          <div className="max-w-7xl mx-auto flex justify-between items-center text-xs font-medium">
+            <p>India's Leading IT Training & Placement Institute</p>
+            <div className="flex gap-4 items-center">
+              <span className="flex items-center gap-1"><Mail size={12} /> info@mazanet.com</span>
+              <span className="flex items-center gap-1"><Phone size={12} /> +91 98765 43210</span>
+            </div>
           </div>
         </div>
+        <Header />
       </div>
-  <Header />
-</div>
-   
+
 
       {/* === HERO SECTION === */}
       <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
-        <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center"> 
+        <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
           <div className="space-y-4">
             <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              Excel Champion training program designed specifically for <br className="hidden md:block"/> professionals and business individuals.
+              Excel Champion training program designed specifically for <br className="hidden md:block" /> professionals and business individuals.
             </h1>
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
@@ -1253,45 +1253,24 @@ const AdvanceExcelCourseFinal = () => {
           </div>
         </div>
       </section>
-      
+
 
       {/* === OBJECTIVES === */}
       <section className="py-12 max-w-6xl mx-auto px-6 text-center">
         <h2 className="text-3xl font-bold text-[#f07b51] mb-4">Objectives</h2>
         <p className="text-slate-600 leading-relaxed text-lg">
-          To equip participants with the knowledge and skills required to effectively navigate and utilize Microsoft Excel for data analysis, reporting, and automation. By the end of this course, participants will be able to perform advanced calculations, create dynamic dashboards, and streamline their daily workflows.
+          This course builds on core Excel knowledge to help participants confidently manage, analyze, and present business data using Microsoft Excel's more advanced tools
         </p>
       </section>
 
-      {/* === COURSE OUTCOMES === */}
-      <section className="py-12 bg-slate-50 relative overflow-hidden">
-   
-        {/* <div className="absolute left-0 top-0 w-64 h-64 opacity-5 pointer-events-none">
-          <Target size={256} />
-        </div> */}
 
-        
-        <div className="max-w-5xl mx-auto px-6 relative z-10 text-center">
-          <h2 className="text-3xl font-bold text-slate-800 mb-8">Course Outcomes</h2>
-          <div className="grid md:grid-cols-2 gap-4 text-left">
-            {courseOutcomes.map((outcome, idx) => (
-              <div key={idx} className="flex items-start gap-3">
-                <div className="mt-1 bg-[#f07b51] rounded-sm p-0.5 flex-shrink-0">
-                  <ChevronRight size={20} className="text-white" />
-                </div>
-                <p className="text-lg text-slate-700 font-medium">{outcome}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-            {/* === COURSE OUTLINE === */}
+      {/* === COURSE OUTLINE === */}
       <section className="py-16 max-w-6xl mx-auto px-6">
         <h2 className="text-2xl font-bold text-[#f07b51] text-center mb-12 uppercase tracking-wide">Course Outline</h2>
-        
+
         <div className="grid md:grid-cols-2 gap-12 text-sm">
-          
+
           {/* Left Column */}
           <div className="space-y-8">
             <div>
@@ -1382,7 +1361,7 @@ const AdvanceExcelCourseFinal = () => {
             <div key={idx} className="flex items-stretch bg-[#fff3eb]/60 rounded-lg overflow-hidden border border-[#f07b51]/20">
               <div className={`${item.color} w-16 flex items-center justify-center flex-shrink-0 relative`}>
                 {item.icon}
-             
+
                 <div className={`absolute -right-2 top-1/2 -translate-y-1/2 w-4 h-4 ${item.color} rotate-45`} />
               </div>
               <div className="p-4 pl-6">
@@ -1400,7 +1379,7 @@ const AdvanceExcelCourseFinal = () => {
           <h2 className="text-3xl font-bold text-slate-800 mb-12 text-center">What You Will Gain</h2>
           <div className="grid md:grid-cols-3 gap-x-8 gap-y-12 pt-4">
             {benefitsTarget.map((benefit, idx) => (
-               
+
               <div key={idx} className="bg-white rounded-2xl p-6 relative shadow-sm border border-slate-200">
                 <div className="absolute -top-6 -left-4 bg-[#f07b51] w-12 h-12 rounded-full border-4 border-slate-100 flex items-center justify-center shadow-sm">
                   {benefit.icon}
@@ -1500,15 +1479,15 @@ const AdvanceExcelCourseFinal = () => {
 
       {/* <AboutUs /> */}
 
-      <Exeltrainer/>
+      <Exeltrainer />
 
-      <Testimonials/>
+      <Testimonials />
 
-      <CourseCTA/>
+      <CourseCTA />
 
 
 
-       <Footer />
+      <Footer />
 
       {/* Floating WhatsApp Icon */}
       <div className="fixed bottom-6 right-6 w-14 h-14 bg-[#25D366] rounded-full shadow-lg flex items-center justify-center cursor-pointer hover:bg-green-600 transition-colors z-50 border-2 border-white">

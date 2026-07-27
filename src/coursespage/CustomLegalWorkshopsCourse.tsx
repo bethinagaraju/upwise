@@ -255,9 +255,9 @@
 //             </div>
 
 //             <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center">
-//               <h3 className="text-white font-bold text-lg mb-4">Course Fee</h3>
+//               <h3 className="text-white font-bold text-lg mb-4">Get Pricing</h3>
 //               <button className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all">
-//                 Enquire Fee Details
+//                 Request a Quote
 //               </button>
 //             </div>
 //           </div>
@@ -519,22 +519,7 @@ const CustomLegalWorkshopsCourse = () => {
         </p>
       </section>
 
-      {/* === COURSE OUTCOMES === */}
-      <section className="py-16 bg-slate-50 relative overflow-hidden">
-        <div className="max-w-5xl mx-auto px-6 relative z-10 text-center">
-          <h2 className="text-2xl font-bold text-[#f07b51] text-center mb-12 uppercase tracking-wide">Programme Objectives</h2>
-          <div className="grid md:grid-cols-2 gap-4 text-left">
-            {courseOutcomes.map((outcome, idx) => (
-              <div key={idx} className="flex items-start gap-3">
-                <div className="mt-1 bg-[#f07b51] rounded-sm p-0.5 flex-shrink-0">
-                  <ChevronRight size={20} className="text-white" />
-                </div>
-                <p className="text-lg text-slate-700 font-medium">{outcome}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+
 
       {/* === COURSE OUTLINE === */}
       <section className="py-16 max-w-6xl mx-auto px-6">
@@ -594,7 +579,7 @@ const CustomLegalWorkshopsCourse = () => {
         audienceValue="Customized by role"
         formatLabel="Format"
         audienceLabel="Audience"
-        feeButtonText="Enquire Now"
+        feeButtonText="Get Quote"
       />
 
       {/* === WHY UPWISE === */}

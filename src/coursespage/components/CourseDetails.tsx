@@ -11,6 +11,44 @@ interface CourseDetailsProps {
   feeButtonText?: string;
 }
 
+const getCourseNameFromPath = (path: string): string => {
+  const mapping: { [key: string]: string } = {
+    '/ignite/excel-essentials-course': 'Excel Essentials',
+    '/ignite/advance-excel-course': 'Advanced Excel',
+    '/ignite/chatgpt-for-excel-course': 'ChatGPT for Excel',
+    '/ignite/copilot-for-excel-course': 'Copilot for Excel',
+    '/ignite/claude-ai-for-excel-course': 'Claude AI for Excel',
+    '/ignite/claude-accelerated-power-bi-course': 'Using Claude Accelerated with Power BI for Business Professionals',
+    '/ignite/power-bi-basic-course': 'Power BI Basic',
+    '/ignite/power-bi-intermediate-course': 'Power BI Intermediate',
+    '/ignite/power-bi-advanced-course': 'Power BI Advanced',
+    '/ignite/ai-tools-microsoft-office-course': 'AI Tools in Microsoft Office',
+    '/ignite/powerpoint-presenting-impact-course': 'PowerPoint & Presenting with Impact',
+    '/ignite/outlook-teams-collaboration-course': 'Outlook, Teams & Workplace Collaboration',
+    '/ignite/ms-word-essentials-course': 'MS Word Essentials',
+    '/ignite/microsoft-office-ai-tools-course': 'Microsoft Office + AI Tools',
+    '/ignite/power-bi-dashboards-made-easy-using-claude-course': 'Power BI Dashboards Made Easy Using Claude',
+
+
+    '/elevate/posh-awareness-employees-course': 'POSH Awareness for Employees',
+    '/elevate/icc-ic-training-course': 'ICC/IC Training',
+    '/elevate/leadership-sensitization-course': 'Leadership Sensitization',
+    '/elevate/workplace-conduct-gender-sensitization-course': 'Workplace Conduct & Gender Sensitization',
+    '/elevate/custom-legal-workshops-course': 'Custom Legal Workshops',
+    '/elevate/new-manager-program-course': 'New Manager Program',
+    '/elevate/women-leadership-program-course': 'Women Leadership Program',
+    '/elevate/innovation-creative-thinking-course': 'Innovation & Creative Thinking',
+    '/elevate/executive-presence-course': 'Executive Presence',
+    '/elevate/business-etiquette-course': 'Business Etiquette',
+    '/elevate/organizational-talent-development-course': 'Organizational & Talent Development',
+    '/elevate/communication-excellence-course': 'Communication Excellence',
+    '/elevate/diversity-equity-inclusion-course': 'Diversity, Equity & Inclusion',
+    '/elevate/emotional-intelligence-course': 'Emotional Intelligence',
+    '/elevate/team-building-collaboration-course': 'Team Building & Collaboration',
+  };
+  return mapping[path] || 'the Selected Program';
+};
+
 const CourseDetails: React.FC<CourseDetailsProps> = ({
   subtitle,
   duration,
@@ -18,53 +56,97 @@ const CourseDetails: React.FC<CourseDetailsProps> = ({
   formatValue,
   audienceLabel = 'Target Audience',
   audienceValue,
-  feeButtonText = 'Enquire Fee Details',
+  feeButtonText = 'Get Quote',
 }) => {
   const [showModal, setShowModal] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
-  const [formData, setFormData] = useState({ name: '', phone: '', course: '' });
+  const [isSending, setIsSending] = useState(false);
+  const [formData, setFormData] = useState({
+    email: '',
+    firstName: '',
+    lastName: '',
+    phone: '',
+    orgName: '',
+    preferredDates: '',
+    attendees: '',
+    sessionFormat: '',
+    selectedProducts: [] as string[]
+  });
 
-  const courseOptions = [
-    'Excel Essentials',
-    'Advanced Excel',
-    'Power BI Basic',
-    'Power BI Intermediate',
-    'Power BI Advanced',
-    'AI Tools in Microsoft Office',
-    'PowerPoint & Presenting with Impact',
-    'Outlook, Teams & Workplace Collaboration',
-    'MS Word Essentials',
-    'Microsoft Office + AI Tools',
-    'POSH Awareness for Employees',
-    'ICC/IC Training',
-    'Leadership Sensitization',
-    'Workplace Conduct & Gender Sensitization',
-    'Custom Legal Workshops',
-    'Communication Excellence',
-    'Business Etiquette',
-    'Emotional Intelligence',
-    'Executive Presence',
-    'Innovation & Creative Thinking',
-    'New Manager Program',
-    'Team Building & Collaboration',
-    'Women Leadership Program',
-    'Diversity, Equity & Inclusion',
-    'Organizational Talent Development',
-  ];
+  const resolvedCourseName = getCourseNameFromPath(window.location.pathname);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setFormData(prev => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    // Close form modal and show success
-    setShowModal(false);
-    setShowSuccess(true);
-    setFormData({ name: '', phone: '', course: '' });
+  const handleCheckboxChange = (productName: string) => {
+    setFormData(prev => {
+      const selectedProducts = prev.selectedProducts.includes(productName)
+        ? prev.selectedProducts.filter(item => item !== productName)
+        : [...prev.selectedProducts, productName];
+      return { ...prev, selectedProducts };
+    });
+  };
 
-    // Auto-dismiss success after 3 seconds
-    setTimeout(() => setShowSuccess(false), 3000);
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (isSending) return;
+    setIsSending(true);
+
+    try {
+      const messageContent = [
+        `Quote Request Details:`,
+        `Course: ${resolvedCourseName}`,
+        `Organisation: ${formData.orgName}`,
+        `Preferred Dates: ${formData.preferredDates || 'Not specified'}`,
+        `Interested Attendees: ${formData.attendees || 'Not specified'}`,
+        `Session Format Preference: ${formData.sessionFormat || 'Not specified'}`,
+        `Proficiency Interest in Products: ${formData.selectedProducts.length > 0 ? formData.selectedProducts.join(', ') : 'None'}`
+      ].join('\n');
+
+      const payload = {
+        name: `${formData.firstName} ${formData.lastName}`.trim(),
+        email: formData.email,
+        phone: formData.phone,
+        message: messageContent,
+      };
+
+      const res = await fetch('https://euphonious-treacle-d57527.netlify.app/.netlify/functions/sendMail', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await res.json();
+      if (!res.ok || !data?.success) {
+        throw new Error(data?.message || 'Failed to submit request');
+      }
+
+      // Close form modal and show success
+      setShowModal(false);
+      setShowSuccess(true);
+      setFormData({
+        email: '',
+        firstName: '',
+        lastName: '',
+        phone: '',
+        orgName: '',
+        preferredDates: '',
+        attendees: '',
+        sessionFormat: '',
+        selectedProducts: []
+      });
+
+      // Auto-dismiss success after 5 seconds
+      setTimeout(() => setShowSuccess(false), 5000);
+    } catch (error) {
+      console.error('Submit quote request error:', error);
+      alert('Failed to submit quote request. Please try again or contact us directly.');
+    } finally {
+      setIsSending(false);
+    }
   };
 
   return (
@@ -96,7 +178,7 @@ const CourseDetails: React.FC<CourseDetailsProps> = ({
             </div>
 
             <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center items-center">
-              <h3 className="text-white font-bold text-lg mb-4">Course Fee</h3>
+              <h3 className="text-white font-bold text-lg mb-4">Get Pricing</h3>
               <button
                 onClick={() => setShowModal(true)}
                 className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all w-full cursor-pointer"
@@ -111,68 +193,252 @@ const CourseDetails: React.FC<CourseDetailsProps> = ({
       {/* Enquiry Form Modal */}
       {showModal && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4"
           onClick={() => setShowModal(false)}
         >
           <div
-            className="bg-white rounded-2xl shadow-2xl p-8 w-[90%] max-w-md relative"
+            className="bg-white rounded-2xl shadow-2xl p-6 md:p-8 w-[95%] max-w-xl max-h-[90vh] overflow-y-auto relative scrollbar-thin"
             style={{ animation: 'modalIn 0.3s ease-out forwards' }}
             onClick={(e) => e.stopPropagation()}
           >
             <button
               onClick={() => setShowModal(false)}
-              className="absolute top-4 right-4 text-gray-400 hover:text-gray-700 transition cursor-pointer"
+              className="absolute top-4 right-4 text-slate-400 hover:text-slate-600 transition cursor-pointer"
               aria-label="Close"
             >
               <X size={22} />
             </button>
 
-            <h3 className="text-xl font-bold text-gray-800 mb-1">Enquire About Fee</h3>
-            <p className="text-sm text-gray-500 mb-6">
-              Fill in your details and we'll get back to you with the fee information.
+            <h3 className="text-xl md:text-2xl font-bold text-slate-800 mb-1 pr-6">
+              Request a Quote — {resolvedCourseName}
+            </h3>
+            <p className="text-sm text-slate-500 mb-6">
+              Share a few details and we'll get back to you with pricing and available dates.
             </p>
 
-            <form onSubmit={handleSubmit} className="space-y-4">
-              <input
-                type="text"
-                name="name"
-                placeholder="Full Name"
-                required
-                value={formData.name}
-                onChange={handleChange}
-                className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#f07b51] transition"
-              />
+            <form onSubmit={handleSubmit} className="space-y-6 text-left">
+              {/* First Name & Last Name */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-slate-700 font-medium text-sm mb-1.5">
+                    First Name <span className="text-[#f07b51]">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    name="firstName"
+                    placeholder="Enter first name"
+                    required
+                    value={formData.firstName}
+                    onChange={handleChange}
+                    className="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#f07b51] focus:border-[#f07b51] transition text-sm bg-white text-gray-800"
+                  />
+                </div>
+                <div>
+                  <label className="block text-slate-700 font-medium text-sm mb-1.5">
+                    Last Name <span className="text-[#f07b51]">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    name="lastName"
+                    placeholder="Enter last name"
+                    required
+                    value={formData.lastName}
+                    onChange={handleChange}
+                    className="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#f07b51] focus:border-[#f07b51] transition text-sm bg-white text-gray-800"
+                  />
+                </div>
+              </div>
 
-              <input
-                type="tel"
-                name="phone"
-                placeholder="Phone Number"
-                required
-                value={formData.phone}
-                onChange={handleChange}
-                className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#f07b51] transition"
-              />
+              {/* Email & Contact Number */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-slate-700 font-medium text-sm mb-1.5">
+                    Work Email <span className="text-[#f07b51]">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="name@company.com"
+                    required
+                    value={formData.email}
+                    onChange={handleChange}
+                    className="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#f07b51] focus:border-[#f07b51] transition text-sm bg-white text-gray-800"
+                  />
+                </div>
+                <div>
+                  <label className="block text-slate-700 font-medium text-sm mb-1.5">
+                    Contact Number <span className="text-[#f07b51]">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Enter mobile number"
+                    required
+                    value={formData.phone}
+                    onChange={handleChange}
+                    className="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#f07b51] focus:border-[#f07b51] transition text-sm bg-white text-gray-800"
+                  />
+                </div>
+              </div>
 
-              <select
-                name="course"
-                required
-                value={formData.course}
-                onChange={handleChange}
-                className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#f07b51] transition bg-white text-gray-700 appearance-none"
-                style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23666' d='M6 8L1 3h10z'/%3E%3C/svg%3E")`, backgroundRepeat: 'no-repeat', backgroundPosition: 'right 16px center' }}
-              >
-                <option value="" disabled>Select Course</option>
-                {courseOptions.map((course) => (
-                  <option key={course} value={course}>{course}</option>
-                ))}
-              </select>
+              {/* Organisation Name */}
+              <div>
+                <label className="block text-slate-700 font-medium text-sm mb-1.5">
+                  Organisation Name <span className="text-[#f07b51]">*</span>
+                </label>
+                <input
+                  type="text"
+                  name="orgName"
+                  placeholder="Enter organization name"
+                  required
+                  value={formData.orgName}
+                  onChange={handleChange}
+                  className="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#f07b51] focus:border-[#f07b51] transition text-sm bg-white text-gray-800"
+                />
+              </div>
 
-              <button
-                type="submit"
-                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer"
-              >
-                Submit Enquiry
-              </button>
+              {/* Preferred dates (optional) */}
+              <div>
+                <label className="block text-slate-700 font-medium text-sm mb-1.5">
+                  Preferred dates <span className="text-slate-400 font-normal">(optional)</span>
+                </label>
+                <input
+                  type="text"
+                  name="preferredDates"
+                  placeholder="e.g. Next month, Q3, or specific dates (e.g. Aug 15-20)"
+                  value={formData.preferredDates}
+                  onChange={handleChange}
+                  className="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#f07b51] focus:border-[#f07b51] transition text-sm bg-white text-gray-800"
+                />
+              </div>
+
+              {/* Number of people interested */}
+              <div>
+                <label className="block text-slate-800 font-semibold text-sm mb-3">
+                  Number of people interested in the session
+                </label>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {['5-10', '11-20', '21-50', '51-100', '100+'].map((option) => (
+                    <div
+                      key={option}
+                      onClick={() => setFormData(prev => ({ ...prev, attendees: prev.attendees === option ? '' : option }))}
+                      className={`flex items-center gap-2.5 px-3.5 py-3 border rounded-xl text-sm cursor-pointer font-medium select-none transition-all ${formData.attendees === option
+                        ? 'border-[#f07b51] bg-[#fff6f2]/80 text-[#f07b51]'
+                        : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
+                        }`}
+                    >
+                      <div
+                        className={`w-4 h-4 border rounded flex items-center justify-center transition-colors flex-shrink-0 ${formData.attendees === option
+                          ? 'bg-[#f07b51] border-[#f07b51]'
+                          : 'border-slate-300 bg-white'
+                          }`}
+                      >
+                        {formData.attendees === option && (
+                          <svg className="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="3">
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                          </svg>
+                        )}
+                      </div>
+                      <span className="leading-tight">{option}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Session Format */}
+              <div>
+                <label className="block text-slate-800 font-semibold text-sm mb-3">
+                  What training format are you looking for?
+                </label>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {[
+                    { label: 'Offline session', value: 'offline' },
+                    { label: 'Live virtual training', value: 'virtual' },
+                    { label: 'Both / Hybrid', value: 'both' },
+                    { label: 'Not Sure', value: 'not_sure' }
+                  ].map((option) => (
+                    <div
+                      key={option.value}
+                      onClick={() => setFormData(prev => ({ ...prev, sessionFormat: prev.sessionFormat === option.label ? '' : option.label }))}
+                      className={`flex items-center gap-2.5 px-3.5 py-3 border rounded-xl text-sm cursor-pointer font-medium select-none transition-all ${formData.sessionFormat === option.label
+                        ? 'border-[#f07b51] bg-[#fff6f2]/80 text-[#f07b51]'
+                        : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
+                        }`}
+                    >
+                      <div
+                        className={`w-4 h-4 border rounded flex items-center justify-center transition-colors flex-shrink-0 ${formData.sessionFormat === option.label
+                          ? 'bg-[#f07b51] border-[#f07b51]'
+                          : 'border-slate-300 bg-white'
+                          }`}
+                      >
+                        {formData.sessionFormat === option.label && (
+                          <svg className="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="3">
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                          </svg>
+                        )}
+                      </div>
+                      <span className="leading-tight">{option.label}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Products */}
+              <div>
+                <label className="block text-slate-800 font-semibold text-sm mb-3">
+                  Which Product(s) would you like your team to be proficient in? (Select all that apply)
+                </label>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {[
+                    'Basic and Advance Excel',
+                    'Dashboard with Power BI',
+                    'Business Presentation using PowerPoint',
+                    'Email Etiquette',
+                    'POSH',
+                    'Team Building',
+                    'Impactful Business Communication',
+                    'Customer Centricity',
+                    'Microsoft Project',
+                    'Persuasion and Negotiation',
+                    'G-Suite',
+                    'Others'
+                  ].map((product) => (
+                    <div
+                      key={product}
+                      onClick={() => handleCheckboxChange(product)}
+                      className={`flex items-center gap-2.5 px-3.5 py-3 border rounded-xl text-sm cursor-pointer font-medium select-none transition-all ${formData.selectedProducts.includes(product)
+                        ? 'border-[#f07b51] bg-[#fff6f2]/80 text-[#f07b51]'
+                        : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
+                        }`}
+                    >
+                      <div
+                        className={`w-4 h-4 border rounded flex items-center justify-center transition-colors flex-shrink-0 ${formData.selectedProducts.includes(product)
+                          ? 'bg-[#f07b51] border-[#f07b51]'
+                          : 'border-slate-300 bg-white'
+                          }`}
+                      >
+                        {formData.selectedProducts.includes(product) && (
+                          <svg className="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="3">
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                          </svg>
+                        )}
+                      </div>
+                      <span className="leading-tight">{product}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Submit */}
+              <div className="pt-3">
+                <button
+                  type="submit"
+                  disabled={isSending}
+                  className="w-full bg-[#f07b51] hover:bg-[#e66a3f] disabled:bg-[#f8b499] text-white py-3.5 rounded-xl font-bold transition-all cursor-pointer text-sm shadow-md hover:shadow-lg disabled:cursor-not-allowed"
+                >
+                  {isSending ? 'Submitting Request...' : 'Submit Request'}
+                </button>
+              </div>
             </form>
           </div>
         </div>
@@ -186,13 +452,13 @@ const CourseDetails: React.FC<CourseDetailsProps> = ({
             style={{ animation: 'modalIn 0.3s ease-out forwards' }}
           >
             <div className="flex justify-center mb-4">
-              <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center">
-                <CheckCircle className="text-green-500" size={36} />
+              <div className="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center">
+                <CheckCircle className="text-emerald-500" size={36} />
               </div>
             </div>
-            <h3 className="text-xl font-bold text-gray-800 mb-2">Thank You!</h3>
+            <h3 className="text-xl font-bold text-gray-800 mb-2">Request Submitted!</h3>
             <p className="text-gray-500 text-sm mb-6">
-              Your enquiry has been submitted successfully. Our team will contact you shortly with the fee details.
+              Thank you for requesting a quote. Our team will get back to you with pricing and available dates shortly.
             </p>
             <button
               onClick={() => setShowSuccess(false)}

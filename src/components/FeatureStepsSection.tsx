@@ -1216,7 +1216,7 @@ function MicrosoftExcel() {
         <AnimatePresence mode="wait">
           <motion.img
             key="excel-image"
-            src="exel-1.png"
+            src="/exel-1.png"
             alt="Microsoft Excel"
             className="absolute inset-0 w-full h-full object-cover"
             initial={{ y: 80, opacity: 0 }}
@@ -1535,7 +1535,7 @@ function AIToolsInMicrosoftOffice() {
         <AnimatePresence mode="wait">
           <motion.img
             key="excel-image"
-            src="microsoft-ai.jpg"
+            src="/microsoft-ai.jpg"
             alt="Microsoft Excel"
             className="absolute inset-0 w-full h-full object-cover"
             initial={{ y: 80, opacity: 0 }}
@@ -1606,7 +1606,7 @@ function OutlookTeamsWorkplaceCollaboration() {
         <AnimatePresence mode="wait">
           <motion.img
             key="powerbi-image"
-            src="word-pdf.jpg"
+            src="/word-pdf.jpg"
             alt="Power BI"
             className="absolute inset-0 w-full h-full object-cover"
             initial={{ y: 80, opacity: 0 }}
@@ -1841,7 +1841,7 @@ function OutlookTalks() {
         <AnimatePresence mode="wait">
           <motion.img
             key="excel-image"
-            src="exel-1.png"
+            src="/exel-1.png"
             alt="Microsoft Excel"
             className="absolute inset-0 w-full h-full object-cover"
             initial={{ y: 80, opacity: 0 }}
@@ -1911,7 +1911,7 @@ function MSWordEssentials() {
         <AnimatePresence mode="wait">
           <motion.img
             key="msword-image"
-            src="word-pdf.jpg"
+            src="/word-pdf.jpg"
             alt="MS Word Essentials"
             className="absolute inset-0 w-full h-full object-cover"
             initial={{ y: 80, opacity: 0 }}
@@ -1959,7 +1959,7 @@ function MicrosoftOfficePlusAITools() {
         <AnimatePresence mode="wait">
           <motion.img
             key="office-ai-image"
-            src="microsoft-AI.png"
+            src="/microsoft-AI.png"
             alt="Microsoft Office + AI Tools"
             className="absolute inset-0 w-full h-full object-cover"
             initial={{ y: 80, opacity: 0 }}

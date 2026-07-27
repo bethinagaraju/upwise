@@ -89,7 +89,7 @@
 // //         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-12">
 // //           <Stat number="99" suffix="%" label="Learner NPS" subLabel="from 15,004 learners" />
 // //           <Stat number="96" suffix="%" label="Highest Program Completion" />
-// //           <Stat number="4.5" label="Course Feedback Rating from" subLabel="30,000+ course completions" />
+// //           <Stat number="4.5" label="Get Pricingdback Rating from" subLabel="30,000+ course completions" />
 // //         </div>
 
 // //         <div className="flex justify-center">
@@ -172,7 +172,7 @@
 //         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-12">
 //           <Stat number={99} suffix="%" label="Learner NPS" subLabel="from 15,004 learners" />
 //           <Stat number={96} suffix="%" label="Highest Program Completion" />
-//           <Stat number={4.5} label="Course Feedback Rating from" subLabel="30,000+ course completions" decimals={1} />
+//           <Stat number={4.5} label="Get Pricingdback Rating from" subLabel="30,000+ course completions" decimals={1} />
 //         </div>
 
 //         <div className="flex justify-center">
@@ -268,9 +268,9 @@ export default function Statistics(): JSX.Element {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-12">
-          <Stat number={100} suffix="%" label="Satisfaction rate"/>
+          <Stat number={100} suffix="%" label="Satisfaction rate" />
           <Stat number={96} suffix="%" label="Highest Program Completion" />
-          <Stat number={4.9} label="Course Feedback Rating from" subLabel="30,000+ course completions" decimals={1} />
+          <Stat number={4.9} label="Get Pricingdback Rating from" subLabel="30,000+ course completions" decimals={1} />
         </div>
 
         <div className="flex justify-center">

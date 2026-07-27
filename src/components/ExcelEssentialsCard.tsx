@@ -73,24 +73,28 @@ const ExcelEssentialsCard: React.FC = () => {
   const cards = [
     {
       title: 'Excel Essentials',
+      duration: '8 hours',
+      outcome: 'Take your team from Excel basics to confident, error-free reporting — in just one day.',
       img: 'basic to advance excel.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: '/mnt/data/18268d9e-1fab-4a69-a3c3-70d64c5e289d.png',
-      link: '/excel-essentials-course',
+      link: '/ignite/excel-essentials-course',
       features: [
-        'Formulas, functions, formatting, pivot tables',
-        'Data validation & basic dashboards',
-        'Intro to Power Query',
+        'Excel basics to essential formulas & functions',
+        'Formatting, data validation & sorting/filtering',
+        'Charts, PivotTables & printing/page setup',
       ],
     },
     {
       title: 'Advanced Excel',
+      duration: '16 hours',
+      outcome: 'Take your team from Advanced Excel basics to confident, error-free reporting — in just one day.',
       img: 'advanced excel super champion.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/advance-excel-course',
+      link: '/ignite/advance-excel-course',
       features: [
         'Power Pivot, advanced dashboards',
         'Lookup functions, dynamic ranges, macros',
@@ -98,12 +102,79 @@ const ExcelEssentialsCard: React.FC = () => {
       ],
     },
     {
+      title: 'ChatGPT for Excel',
+      duration: '16 hours',
+      outcome: 'Supercharge your team\'s Excel productivity by combining spreadsheet features with AI prompts and automation.',
+      img: 'advanced excel super champion.png',
+      bgColor: 'bg-[#f89763]',
+      hoverColor: 'hover:bg-[#f89763]/90',
+      brochure: 'cover.png',
+      link: '/ignite/chatgpt-for-excel-course',
+      features: [
+        'Write Excel formulas using plain-English prompts',
+        'Understand and debug existing formulas with ChatGPT',
+        'Use ChatGPT to plan and structure spreadsheets before building them',
+        'Speed up repetitive reporting task',
+        'Know when to double-check AI-generated formulas for accuracy'
+      ],
+    },
+    {
+      title: 'Copilot for Excel',
+      duration: '16 hours',
+      outcome: 'Leverage Microsoft 365 Copilot inside Excel to analyze trends, generate formulas, and build visuals using plain English prompts.',
+      img: 'advanced excel super champion.png',
+      bgColor: 'bg-[#f89763]',
+      hoverColor: 'hover:bg-[#f89763]/90',
+      brochure: 'cover.png',
+      link: '/ignite/copilot-for-excel-course',
+      features: [
+        'Natural language data analysis & trend discovery',
+        'Ask Excel questions in plain English and get instant answers',
+        'Summarize large data sets quickly with Copilot',
+        'Understand Copilot Microsoft 365 integration (Excel, Outlook, Teams)'
+      ],
+    },
+    {
+      title: 'Claude AI for Excel',
+      duration: '16 hours',
+      outcome: 'Leverage Claude AI\'s advanced reasoning for complex financial modeling, deep data parsing, and automated Excel scripting.',
+      img: 'advanced excel super champion.png',
+      bgColor: 'bg-[#f89763]',
+      hoverColor: 'hover:bg-[#f89763]/90',
+      brochure: 'cover.png',
+      link: '/ignite/claude-ai-for-excel-course',
+      features: [
+        'Build and clean spreadsheets faster using Claude',
+        'Turn messy or unstructured data into organized sheets',
+        'Use practical, ready-to-adapt prompts for everyday Excel work',
+        'Understand where Claude fits alongside existing Excel skills',
+      ],
+    },
+    {
+      title: 'Using Claude Accelerated with Power BI for Business Professionals',
+      duration: '16 hours',
+      outcome: 'Accelerate your Power BI workflow by generating DAX measures, M queries, and Star Schema data models with Claude AI.',
+      img: 'data visualization.png',
+      bgColor: 'bg-[#f89763]',
+      hoverColor: 'hover:bg-[#f89763]/90',
+      brochure: 'cover.png',
+      link: '/ignite/claude-accelerated-power-bi-course',
+      features: [
+        'Use Claude to plan reports and data models before building',
+        'Write and troubleshoot DAX formulas with AI assistance',
+        'Apply practical AI workflows suited to business (non-analyst) users',
+        'Build dashboards faster with fewer manual errors'
+      ],
+    },
+    {
       title: 'Power BI Basic',
+      duration: '8 hours',
+      outcome: 'Start turning raw data into simple, clear visuals from day one.',
       bgColor: 'bg-[#f89763]',
       img: 'data visualization.png',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/power-bi-basic-course',
+      link: '/ignite/power-bi-basic-course',
       features: [
         'Connecting data to Power BI',
         'Basic visuals',
@@ -112,11 +183,13 @@ const ExcelEssentialsCard: React.FC = () => {
     },
     {
       title: 'Power BI Intermediate',
+      duration: '16 hours',
+      outcome: 'Start turning raw data into simple, clear visuals from day one.',
       img: 'data visualization.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/power-bi-intermediate-course',
+      link: '/ignite/power-bi-intermediate-course',
       features: [
         'Data modeling',
         'DAX formulas',
@@ -125,83 +198,110 @@ const ExcelEssentialsCard: React.FC = () => {
     },
     {
       title: 'Power BI Advanced',
+      duration: '24 hours',
+      outcome: 'Start turning raw data into simple, clear visuals from day one.',
       img: 'data visualization.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/power-bi-advanced-course',
+      link: '/ignite/power-bi-advanced-course',
       features: [
         'Advanced DAX',
         'Row-level security',
         'Project-based dashboard builds'
       ]
     },
+    // {
+    //   title: 'AI Tools in Microsoft Office',
+    //   duration: 'Integrated',
+    //   outcome: 'Take your team from AI Tools basics to confident, error-free reporting — in just one day.',
+    //   bgColor: 'bg-[#f89763]',
+    //   img: 'microsoft word.png',
+    //   hoverColor: 'hover:bg-[#f89763]/90',
+    //   brochure: 'cover.png',
+    //   link: '/ignite/ai-tools-microsoft-office-course',
+    //   features: [
+    //     'ChatGPT prompts for Excel, Word, and PowerPoint',
+    //     'Microsoft 365 Copilot features for task automation',
+    //     'AI extensions and add-ins for day-to-day productivity',
+    //   ]
+    // },
+    // {
+    //   title: 'PowerPoint & Presenting with Impact',
+    //   duration: '4-8 hours',
+    //   outcome: 'Take your team from PowerPoint basics to confident, error-free reporting — in just one day.',
+    //   bgColor: 'bg-[#f89763]',
+    //   img: 'powerpoint.png',
+    //   hoverColor: 'hover:bg-[#f89763]/90',
+    //   brochure: 'cover.png',
+    //   link: '/ignite/powerpoint-presenting-impact-course',
+    //   features: [
+    //     'Visual storytelling, smart templates, and animation',
+    //     'Using AI to create scripts, slides, and charts',
+    //     'Enhancing design with SmartArt and transitions',
+    //   ]
+    // },
+    // {
+    //   title: 'Outlook, Teams & Workplace Collaboration',
+    //   duration: '4-6 hours',
+    //   outcome: 'Take your team from Outlook & Teams basics to confident, error-free reporting — in just one day.',
+    //   bgColor: 'bg-[#f89763]',
+    //   img: 'outlook.png',
+    //   hoverColor: 'hover:bg-[#f89763]/90',
+    //   brochure: 'cover.png',
+    //   link: '/ignite/outlook-teams-collaboration-course',
+    //   features: [
+    //     'Email efficiency, scheduling, calendar management',
+    //     'Teams for meetings, file sharing, and live collaboration',
+    //     'AI for auto-summarizing and drafting responses',
+    //   ]
+    // },
+    // {
+    //   title: 'MS Word Essentials',
+    //   duration: '3-4 hours',
+    //   outcome: 'Take your team from MS Word basics to confident, error-free reporting — in just one day.',
+    //   img: 'microsoft word.png',
+    //   bgColor: 'bg-[#f89763]',
+    //   hoverColor: 'hover:bg-[#f89763]/90',
+    //   brochure: 'cover.png',
+    //   link: '/ignite/ms-word-essentials-course',
+    //   features: [
+    //     'Formatting, styles, templates, and smart document workflows',
+    //     'Collaborating on Word docs across Teams and SharePoint',
+    //     'Proofing and summarizing content using AI',
+    //   ]
+    // },
+    // {
+    //   title: 'Microsoft Office + AI Tools',
+    //   duration: 'Integrated',
+    //   outcome: 'Take your team from Microsoft Office basics to confident, error-free reporting — in just one day.',
+    //   bgColor: 'bg-[#f89763]',
+    //   hoverColor: 'hover:bg-[#f89763]/90',
+    //   img: 'microsoft word.png',
+    //   brochure: 'cover.png',
+    //   link: '/ignite/microsoft-office-ai-tools-course',
+    //   features: [
+    //     'PowerPoint: Smart design, animation, AI-based slide writing',
+    //     'Outlook: Email automation, calendar management',
+    //     'Word: Templates, formatting, document protection',
+    //     'Teams: File sharing, meeting tools, collaboration',
+    //     'ChatGPT & Copilot: Prompting for Excel, Word, and PowerPoint automation',
+    //   ]
+    // },
     {
-      title: 'AI Tools in Microsoft Office',
+      title: 'Power BI Dashboards Made Easy Using Claude',
+      duration: '16 hours',
+      outcome: 'Create stunning, interactive Power BI dashboards easily by leveraging Claude AI for DAX, M code, and visual design.',
+      img: 'data visualization.png',
       bgColor: 'bg-[#f89763]',
-      img: 'microsoft word.png',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/ai-tools-microsoft-office-course',
+      link: '/ignite/power-bi-dashboards-made-easy-using-claude-course',
       features: [
-        'ChatGPT prompts for Excel, Word, and PowerPoint',
-        'Microsoft 365 Copilot features for task automation',
-        'AI extensions and add-ins for day-to-day productivity',
-      ]
-    },
-    {
-      title: 'PowerPoint & Presenting with Impact',
-      bgColor: 'bg-[#f89763]',
-      img: 'powerpoint.png',
-      hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'cover.png',
-      link: '/powerpoint-presenting-impact-course',
-      features: [
-        'Visual storytelling, smart templates, and animation',
-        'Using AI to create scripts, slides, and charts',
-        'Enhancing design with SmartArt and transitions',
-      ]
-    },
-    {
-      title: 'Outlook, Teams & Workplace Collaboration',
-      bgColor: 'bg-[#f89763]',
-      img: 'outlook.png',
-      hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'cover.png',
-      link: '/outlook-teams-collaboration-course',
-      features: [
-        'Email efficiency, scheduling, calendar management',
-        'Teams for meetings, file sharing, and live collaboration',
-        'AI for auto-summarizing and drafting responses',
-      ]
-    },
-    {
-      title: 'MS Word Essentials',
-      img: 'microsoft word.png',
-      bgColor: 'bg-[#f89763]',
-      hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'cover.png',
-      link: '/ms-word-essentials-course',
-      features: [
-        'Formatting, styles, templates, and smart document workflows',
-        'Collaborating on Word docs across Teams and SharePoint',
-        'Proofing and summarizing content using AI',
-      ]
-    },
-    {
-      title: 'Microsoft Office + AI Tools',
-      bgColor: 'bg-[#f89763]',
-      hoverColor: 'hover:bg-[#f89763]/90',
-      img: 'microsoft word.png',
-      brochure: 'cover.png',
-      link: '/microsoft-office-ai-tools-course',
-      features: [
-        'PowerPoint: Smart design, animation, AI-based slide writing',
-        'Outlook: Email automation, calendar management',
-        'Word: Templates, formatting, document protection',
-        'Teams: File sharing, meeting tools, collaboration',
-        'ChatGPT & Copilot: Prompting for Excel, Word, and PowerPoint automation',
-      ]
+        'Effortless DAX & M Code generation with Claude AI',
+        'Automated visual layout recommendations & KPI styling',
+        'Building end-to-end interactive executive dashboards',
+      ],
     },
   ];
 
@@ -211,7 +311,7 @@ const ExcelEssentialsCard: React.FC = () => {
       {cards.map((card, index) => (
         <div
           key={index}
-          className="w-[350px] bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover"
+          className="w-[350px] bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover flex flex-col"
         >
           <div className="relative">
             <img
@@ -219,19 +319,28 @@ const ExcelEssentialsCard: React.FC = () => {
               alt={card.title}
               className="w-full object-contain h-60 lazyload"
             />
+            {card.duration && (
+              <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-sm text-gray-800 text-xs font-semibold px-2.5 py-1 rounded-full shadow-md flex items-center gap-1 border border-gray-200">
+                <Clock size={12} className="text-[#f89763]" />
+                {card.duration}
+              </div>
+            )}
           </div>
 
-          <div className="flex items-center justify-center gap-24 px-4 py-2">
-            <h2 className="text-xl font-bold text-[#f89763]">{card.title}</h2>
+          <div className="flex items-center justify-center px-4 py-2 mt-2">
+            <h2 className="text-xl font-bold text-[#f89763] text-center">{card.title}</h2>
           </div>
-          <div className="px-4 pb-3 text-center">
+          <div className="px-4 pb-4 text-center mt-auto">
             {expandedCard === index ? (
               <>
-                <ul className="list-disc list-inside text-left text-gray-700 text-sm space-y-1 mb-3">
+                <p className="text-sm text-gray-600 italic mb-4 text-left font-medium leading-relaxed bg-orange-50/50 p-2.5 rounded-lg border border-orange-100/50">
+                  “{card.outcome}”
+                </p>
+                <ul className="list-disc list-inside text-left text-gray-700 text-sm space-y-1 mb-4">
                   {card.features.map((item, i) => (
                     <li
                       key={i}
-                      className="feature-animate"
+                      className="feature-animate text-gray-600"
                       style={{ animationDelay: `${0.15 * i + 0.1}s` }}
                     >
                       {item}

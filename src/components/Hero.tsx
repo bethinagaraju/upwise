@@ -8,7 +8,7 @@ export default function Hero() {
     <section className="relative bg-[#FDB813] min-h-[calc(100vh-4rem)] flex items-center justify-center overflow-hidden py-16">
       {/* Left person image */}
       <img
-        src="hero-girl.png" // Assuming hero-girl.png is in your public folder or correctly aliased
+        src="/hero-girl.png" // Assuming hero-girl.png is in your public folder or correctly aliased
         alt="Smiling woman"
         className="absolute bottom-0 left-0 object-contain object-left z-10"
         style={{ maxHeight: '70vh', width: 'auto' }} // Reduced max-height
@@ -16,7 +16,7 @@ export default function Hero() {
 
       {/* Right person image */}
       <img
-        src="hero-boy.png" // Assuming hero-boy.png is in your public folder or correctly aliased
+        src="/hero-boy.png" // Assuming hero-boy.png is in your public folder or correctly aliased
         alt="Smiling man"
         className="absolute bottom-0 right-0 object-contain object-right z-10"
         style={{ maxHeight: '80vh', width: 'auto',}} // Reduced max-height and added opacity

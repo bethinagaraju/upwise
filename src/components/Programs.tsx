@@ -156,7 +156,7 @@ export default function Programs() {
     {
       title: "IGNITE",
       subtitle: "IT & AI Skills - Excel, PowerPoint & Presenting with Impact, Microsoft Office + AI Tools",
-      image: "Gemini_Generated_Image_xvx7hxvx7hxvx7hx-removebg-preview01.png",
+      image: "/Gemini_Generated_Image_xvx7hxvx7hxvx7hx-removebg-preview01.png",
       logoImage:
         "https://us.harappa.education/wp-content/themes/harappaeducation/src/images/us-pages/program-logo.png",
       bottomBandColorClass: "bg-[#f89763]",
@@ -167,7 +167,7 @@ export default function Programs() {
       title: "ELEVATE",
       subtitle:
         "Soft Skills - Communication Excellence, Emotional Intelligence, Business Etiquette",
-      image: "Gemini_Generated_Image_uzb9xiuzb9xiuzb9-removebg-preview.png",
+      image: "/Gemini_Generated_Image_uzb9xiuzb9xiuzb9-removebg-preview.png",
       logoImage:
         "https://us.harappa.education/wp-content/themes/harappaeducation/src/images/us-pages/program-logo.png",
       bottomBandColorClass: "bg-[#f89763]",
@@ -178,7 +178,7 @@ export default function Programs() {
       title: "EMPOWER",
       subtitle:
         "POSH & Compliance - ICC/IC Training, Leadership Sensitization, Custom Legal Workshops",
-      image: "WhatsApp_Image_2025-09-14_at_13.38.46_b2dee5da-removebg-preview.png",
+      image: "/WhatsApp_Image_2025-09-14_at_13.38.46_b2dee5da-removebg-preview.png",
       logoImage:
         "https://us.harappa.education/wp-content/themes/harappaeducation/src/images/us-pages/program-logo.png",
       bottomBandColorClass: "bg-[#f89763]",

@@ -17,7 +17,7 @@ import {
 
   MessageCircle,
 
-    TimerReset,
+  TimerReset,
   ChartColumn,
   Presentation,
 
@@ -134,35 +134,35 @@ const ExcelEssentials = () => {
     }
   ];
 
-   
+
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      
+
       {/* === TOP ORANGE BAR === */}
 
 
 
-<div className="fixed top-0 left-0 w-full z-50">
+      <div className="fixed top-0 left-0 w-full z-50">
         <div className="bg-[#f07b51] text-white py-1.5 px-6 hidden md:block">
-        <div className="max-w-7xl mx-auto flex justify-between items-center text-xs font-medium">
-          <p>India's Leading IT Training & Placement Institute</p>
-          <div className="flex gap-4 items-center">
-            <span className="flex items-center gap-1"><Mail size={12} /> info@mazanet.com</span>
-            <span className="flex items-center gap-1"><Phone size={12} /> +91 98765 43210</span>
+          <div className="max-w-7xl mx-auto flex justify-between items-center text-xs font-medium">
+            <p>India's Leading IT Training & Placement Institute</p>
+            <div className="flex gap-4 items-center">
+              <span className="flex items-center gap-1"><Mail size={12} /> info@mazanet.com</span>
+              <span className="flex items-center gap-1"><Phone size={12} /> +91 98765 43210</span>
+            </div>
           </div>
         </div>
+        <Header />
       </div>
-  <Header />
-</div>
-   
+
 
       {/* === HERO SECTION === */}
       <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
-        <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center"> 
+        <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
           <div className="space-y-4">
             <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              Excel Champion training program designed specifically for <br className="hidden md:block"/> professionals and business individuals.
+              Excel Champion training program designed specifically for <br className="hidden md:block" /> professionals and business individuals.
             </h1>
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
@@ -190,7 +190,7 @@ const ExcelEssentials = () => {
           </div>
         </div>
       </section>
-      
+
 
       {/* === OBJECTIVES === */}
       <section className="py-12 max-w-6xl mx-auto px-6 text-center">
@@ -200,35 +200,14 @@ const ExcelEssentials = () => {
         </p>
       </section>
 
-      {/* === COURSE OUTCOMES === */}
-      <section className="py-12 bg-slate-50 relative overflow-hidden">
-   
-        {/* <div className="absolute left-0 top-0 w-64 h-64 opacity-5 pointer-events-none">
-          <Target size={256} />
-        </div> */}
 
-        
-        <div className="max-w-5xl mx-auto px-6 relative z-10 text-center">
-          <h2 className="text-3xl font-bold text-slate-800 mb-8">Course Outcomes</h2>
-          <div className="grid md:grid-cols-2 gap-4 text-left">
-            {courseOutcomes.map((outcome, idx) => (
-              <div key={idx} className="flex items-start gap-3">
-                <div className="mt-1 bg-[#f07b51] rounded-sm p-0.5 flex-shrink-0">
-                  <ChevronRight size={20} className="text-white" />
-                </div>
-                <p className="text-lg text-slate-700 font-medium">{outcome}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-            {/* === COURSE OUTLINE === */}
+      {/* === COURSE OUTLINE === */}
       <section className="py-16 max-w-6xl mx-auto px-6">
         <h2 className="text-2xl font-bold text-[#f07b51] text-center mb-12 uppercase tracking-wide">Course Outline</h2>
-        
+
         <div className="grid md:grid-cols-2 gap-12 text-sm">
-          
+
           {/* Left Column */}
           <div className="space-y-8">
             <div>
@@ -300,60 +279,60 @@ const ExcelEssentials = () => {
 
 
       <section className="py-16 bg-white">
-  <div className="max-w-6xl mx-auto px-6">
-    <div className="text-center mb-12">
-      <h2 className="text-3xl font-bold text-slate-800">
-        Course Details
-      </h2>
-      <p className="text-slate-600 mt-3">
-        Flexible learning options designed for students and working professionals.
-      </p>
-    </div>
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-slate-800">
+              Course Details
+            </h2>
+            <p className="text-slate-600 mt-3">
+              Flexible learning options designed for students and working professionals.
+            </p>
+          </div>
 
-    <div className="grid md:grid-cols-4 gap-6">
-      {/* Duration */}
-      <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-        <h3 className="text-[#f07b51] font-bold text-lg mb-2">
-          Duration
-        </h3>
-        <p className="text-slate-700 font-medium">
-          30 Hours
-        </p>
-      </div>
+          <div className="grid md:grid-cols-4 gap-6">
+            {/* Duration */}
+            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
+              <h3 className="text-[#f07b51] font-bold text-lg mb-2">
+                Duration
+              </h3>
+              <p className="text-slate-700 font-medium">
+                30 Hours
+              </p>
+            </div>
 
-      {/* Mode */}
-      <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-        <h3 className="text-[#f07b51] font-bold text-lg mb-2">
-          Mode
-        </h3>
-        <p className="text-slate-700 font-medium">
-          Online & Offline
-        </p>
-      </div>
+            {/* Mode */}
+            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
+              <h3 className="text-[#f07b51] font-bold text-lg mb-2">
+                Mode
+              </h3>
+              <p className="text-slate-700 font-medium">
+                Online & Offline
+              </p>
+            </div>
 
-      {/* Batch Timings */}
-      <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-        <h3 className="text-[#f07b51] font-bold text-lg mb-2">
-          Batch Timings
-        </h3>
-        <p className="text-slate-700 font-medium">
-          Weekday & Weekend Batches
-        </p>
-      </div>
+            {/* Batch Timings */}
+            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
+              <h3 className="text-[#f07b51] font-bold text-lg mb-2">
+                Batch Timings
+              </h3>
+              <p className="text-slate-700 font-medium">
+                Weekday & Weekend Batches
+              </p>
+            </div>
 
-      {/* Fee Enquiry */}
-      <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center">
-        <h3 className="text-white font-bold text-lg mb-4">
-          Course Fee
-        </h3>
+            {/* Fee Enquiry */}
+            <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center">
+              <h3 className="text-white font-bold text-lg mb-4">
+                Get Pricing
+              </h3>
 
-        <button className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all">
-          Enquire Fee Details
-        </button>
-      </div>
-    </div>
-  </div>
-</section>
+              <button className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all">
+                Get Quote
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
 
 
 
@@ -367,7 +346,7 @@ const ExcelEssentials = () => {
             <div key={idx} className="flex items-stretch bg-[#fff3eb]/60 rounded-lg overflow-hidden border border-[#f07b51]/20">
               <div className={`${item.color} w-16 flex items-center justify-center flex-shrink-0 relative`}>
                 {item.icon}
-             
+
                 <div className={`absolute -right-2 top-1/2 -translate-y-1/2 w-4 h-4 ${item.color} rotate-45`} />
               </div>
               <div className="p-4 pl-6">
@@ -385,7 +364,7 @@ const ExcelEssentials = () => {
           <h2 className="text-3xl font-bold text-slate-800 mb-12 text-center">What You Will Gain</h2>
           <div className="grid md:grid-cols-3 gap-x-8 gap-y-12 pt-4">
             {benefitsTarget.map((benefit, idx) => (
-               
+
               <div key={idx} className="bg-white rounded-2xl p-6 relative shadow-sm border border-slate-200">
                 <div className="absolute -top-6 -left-4 bg-[#f07b51] w-12 h-12 rounded-full border-4 border-slate-100 flex items-center justify-center shadow-sm">
                   {benefit.icon}
@@ -485,34 +464,34 @@ const ExcelEssentials = () => {
 
       <AboutUs />
 
-      <Testimonials/>
+      <Testimonials />
 
       <section className="py-20 bg-gradient-to-r from-[#f07b51] to-[#ff9b73]">
-  <div className="max-w-5xl mx-auto px-6 text-center">
-    <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-      Ready to Master Advanced Excel?
-    </h2>
+        <div className="max-w-5xl mx-auto px-6 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+            Ready to Master Advanced Excel?
+          </h2>
 
-    <p className="text-white/90 text-lg max-w-2xl mx-auto mb-10">
-      Transform your Excel skills with hands-on projects, real-world case
-      studies, and expert-led training.
-    </p>
+          <p className="text-white/90 text-lg max-w-2xl mx-auto mb-10">
+            Transform your Excel skills with hands-on projects, real-world case
+            studies, and expert-led training.
+          </p>
 
-    <div className="flex flex-col sm:flex-row justify-center gap-4">
-      <button className="flex items-center justify-center gap-2 bg-white text-[#f07b51] font-semibold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all">
-        Enrol Now
-        <ArrowRight size={18} />
-      </button>
+          <div className="flex flex-col sm:flex-row justify-center gap-4">
+            <button className="flex items-center justify-center gap-2 bg-white text-[#f07b51] font-semibold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all">
+              Enrol Now
+              <ArrowRight size={18} />
+            </button>
 
-      <button className="flex items-center justify-center gap-2 border-2 border-white text-white font-semibold px-8 py-4 rounded-xl hover:bg-white hover:text-[#f07b51] transition-all">
-        <Download size={18} />
-        Download Brochure
-      </button>
-    </div>
-  </div>
-</section>
+            <button className="flex items-center justify-center gap-2 border-2 border-white text-white font-semibold px-8 py-4 rounded-xl hover:bg-white hover:text-[#f07b51] transition-all">
+              <Download size={18} />
+              Download Brochure
+            </button>
+          </div>
+        </div>
+      </section>
 
-       <Footer />
+      <Footer />
 
       {/* Floating WhatsApp Icon */}
       <div className="fixed bottom-6 right-6 w-14 h-14 bg-[#25D366] rounded-full shadow-lg flex items-center justify-center cursor-pointer hover:bg-green-600 transition-colors z-50 border-2 border-white">

@@ -73,11 +73,12 @@ const EmpowerEssentialsCard: React.FC = () => {
     {
       title: 'POSH Awareness for Employees',
       duration: '1–2 hrs',
+      outcome: 'Take your team from POSH basics to confident, error-free reporting — in just one day.',
       img: 'Gemini_Generated_Image_2lm8vl2lm8vl2lm8.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/posh-awareness-employees-course',
+      link: '/empower/posh-awareness-employees-course',
       features: [
         'Understanding POSH Act in simple language',
         'Real-world scenarios & workplace examples',
@@ -87,11 +88,12 @@ const EmpowerEssentialsCard: React.FC = () => {
     {
       title: 'ICC/IC Training',
       duration: 'Half-Day or Full-Day',
+      outcome: 'Take your team from ICC/IC basics to confident, error-free reporting — in just one day.',
       img: 'Gemini_Generated_Image_o5dnllo5dnllo5dn.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'Gemini_Generated_Image_o5dnllo5dnllo5dn.png',
-      link: '/icc-ic-training-course',
+      link: '/empower/icc-ic-training-course',
       features: [
         'Roles and powers of the Internal Committee',
         'How to conduct inquiries and documentation',
@@ -101,11 +103,12 @@ const EmpowerEssentialsCard: React.FC = () => {
     {
       title: 'Leadership Sensitization',
       duration: 'Custom Duration',
+      outcome: 'Take your team from Leadership Sensitization basics to confident, error-free reporting — in just one day.',
       img: 'Gemini_Generated_Image_xcvardxcvardxcva.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/leadership-sensitization-course',
+      link: '/empower/leadership-sensitization-course',
       features: [
         'Legal liabilities of senior management',
         'Role in prevention and policy enforcement',
@@ -115,11 +118,12 @@ const EmpowerEssentialsCard: React.FC = () => {
     {
       title: 'Workplace Conduct & Gender Sensitization',
       duration: 'Custom Duration',
+      outcome: 'Take your team from Workplace Conduct basics to confident, error-free reporting — in just one day.',
       img: 'Gemini_Generated_Image_dpf9xsdpf9xsdpf9.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/workplace-conduct-gender-sensitization-course',
+      link: '/empower/workplace-conduct-gender-sensitization-course',
       features: [
         'Inclusive language and non-discriminatory behavior',
         'DEI fundamentals and unconscious bias',
@@ -129,11 +133,12 @@ const EmpowerEssentialsCard: React.FC = () => {
     {
       title: 'Custom Legal Workshops',
       duration: 'Custom Duration',
+      outcome: 'Take your team from Legal basics to confident, error-free reporting — in just one day.',
       img: 'Gemini_Generated_Image_5jldi65jldi65jld(1).png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
       brochure: 'cover.png',
-      link: '/custom-legal-workshops-course',
+      link: '/empower/custom-legal-workshops-course',
       features: [
         'Employment law and workplace rights',
         'Disciplinary investigations and due process',
@@ -151,7 +156,7 @@ const EmpowerEssentialsCard: React.FC = () => {
       {programModules.map((card, index) => (
         <div
           key={index}
-          className="w-[350px] bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover"
+          className="w-[350px] bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover flex flex-col"
         >
           <div className="relative">
             <img
@@ -159,19 +164,28 @@ const EmpowerEssentialsCard: React.FC = () => {
               alt={card.title}
               className="w-full object-contain h-60 lazyload"
             />
+            {card.duration && (
+              <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-sm text-gray-800 text-xs font-semibold px-2.5 py-1 rounded-full shadow-md flex items-center gap-1 border border-gray-200">
+                <Clock size={12} className="text-[#f89763]" />
+                {card.duration}
+              </div>
+            )}
           </div>
 
-          <div className="flex items-center justify-center gap-24 px-4 py-2">
-            <h2 className="text-xl font-bold text-[#f89763]">{card.title}</h2>
+          <div className="flex items-center justify-center px-4 py-2 mt-2">
+            <h2 className="text-xl font-bold text-[#f89763] text-center">{card.title}</h2>
           </div>
-          <div className="px-4 pb-3 text-center">
+          <div className="px-4 pb-4 text-center mt-auto">
             {expandedCard === index ? (
               <>
-                <ul className="list-disc list-inside text-left text-gray-700 text-sm space-y-1 mb-3">
+                <p className="text-sm text-gray-600 italic mb-4 text-left font-medium leading-relaxed bg-orange-50/50 p-2.5 rounded-lg border border-orange-100/50">
+                  “{card.outcome}”
+                </p>
+                <ul className="list-disc list-inside text-left text-gray-700 text-sm space-y-1 mb-4">
                   {card.features.map((item, i) => (
                     <li
                       key={i}
-                      className="feature-animate"
+                      className="feature-animate text-gray-600"
                       style={{ animationDelay: `${0.15 * i + 0.1}s` }}
                     >
                       {item}

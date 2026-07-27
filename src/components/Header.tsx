@@ -17,8 +17,8 @@ export default function Header() {
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
               <img
-                src="upwise-logo.jpg"
-                alt="Harappa Logo"
+                src="/upwise-logo.jpg"
+                alt="Upwise-logo"
                 width="120"
                 height="70"
                 onClick={() => (window.location.href = '/')}

@@ -441,7 +441,7 @@
 
 //       {/* Image like HeroAnimated */}
 //       <img
-//         src="rithuarora.png"
+//         src="/rithuarora.png"
 //         onError={(e) => {
 //           e.currentTarget.src =
 //             "https://placehold.co/600x800/CCCCCC/FFFFFF?text=Image+Not+Found"
@@ -705,7 +705,7 @@ export default function HeroSection() {
 
       {/* Hero Image */}
       <img
-        src="Gemini_Generated_Image_xvx7hxvx7hxvx7hx-removebg-preview.png"
+        src="/Gemini_Generated_Image_xvx7hxvx7hxvx7hx-removebg-preview.png"
         onError={(e) => {
           e.currentTarget.src =
             "https://placehold.co/600x800/CCCCCC/FFFFFF?text=Image+Not+Found"

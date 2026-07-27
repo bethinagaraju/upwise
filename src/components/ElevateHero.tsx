@@ -619,7 +619,7 @@ export default function ElevateHero() {
 
       {/* Hero Image */}
       <img
-        src="Flux_Dev_prompt_A_young_Indian_woman_appearing_below_26_years__1-removebg-preview.png"
+        src="/Flux_Dev_prompt_A_young_Indian_woman_appearing_below_26_years__1-removebg-preview.png"
         onError={(e) => {
           e.currentTarget.src =
             "https://placehold.co/600x800/CCCCCC/FFFFFF?text=Image+Not+Found"

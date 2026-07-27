@@ -10,7 +10,7 @@
 //             <div className="flex items-center mb-6">
 //               {/* <ArrowUp className="h-8 w-8 text-white" />
 //               <span className="ml-2 text-2xl font-bold">UPWISE</span> */}
-//               <img src='upwise-logo.jpg' alt="Upwise Logo" className="h-12 w-auto" />
+//               <img src='/upwise-logo.jpg' alt="Upwise Logo" className="h-12 w-auto" />
 //             </div>
 //             <p className="text-[#ffffff] opacity-90 mb-6">
 //               Empowering organizations worldwide with transformative corporate training solutions.
@@ -91,7 +91,7 @@ export default function Footer() {
             <div className="flex items-center mb-6">
               {/* Using the uploaded image for the logo, with a fallback placeholder */}
               <img
-                src="upwise-logo.jpg"
+                src="/upwise-logo.jpg"
                 alt="Upwise Logo"
                 className="h-12 w-auto mr-2"
                 onError={(e) => {
@@ -198,7 +198,7 @@ export default function Footer() {
         <div>
           <p className="text-center text-[#f89763] opacity-90">
             Developed and Maintained by <a href="https://zynlogic.com" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 transition-opacity">
-              <img src="ZylogicLogo.png" className="h-6  inline-block" alt="Zylogic Technologies" />
+              <img src="/ZylogicLogo.png" className="h-6  inline-block" alt="Zylogic Technologies" />
               {/* <span className="ml-2">@Zynlogic Technologies</span> */}
             </a>
           </p>

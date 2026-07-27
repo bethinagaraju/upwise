@@ -240,7 +240,7 @@
 
 // //         <img
 // //           // Using a placeholder for compatibility. Add an onError fallback.
-// //           src="rithuarora.png"
+// //           src="/rithuarora.png"
 // //           onError={(e) => { e.currentTarget.src = 'https://placehold.co/600x800/CCCCCC/FFFFFF?text=Image+Not+Found'; e.currentTarget.onerror = null; }}
 // //           alt="Smiling man"
 // //           // Adjusted image positioning for better balance with centered text
@@ -490,7 +490,7 @@
 //       </div>
 
 //       <img
-//         src="rithuarora.png"
+//         src="/rithuarora.png"
 //         onError={(e) => {
 //           e.currentTarget.src = 'https://placehold.co/600x800/CCCCCC/FFFFFF?text=Image+Not+Found'
 //           e.currentTarget.onerror = null
@@ -659,7 +659,7 @@ export default function HeroAnimated() {
       </div>
 
       <img
-        src="rithuarora.png"
+        src="/rithuarora.png"
         onError={(e) => {
           e.currentTarget.src =
             "https://placehold.co/600x800/CCCCCC/FFFFFF?text=Image+Not+Found"

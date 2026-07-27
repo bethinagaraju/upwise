@@ -287,9 +287,9 @@
 //             </div>
 
 //             <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center">
-//               <h3 className="text-white font-bold text-lg mb-4">Course Fee</h3>
+//               <h3 className="text-white font-bold text-lg mb-4">Get Pricing</h3>
 //               <button className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all">
-//                 Enquire Fee Details
+//                 Request a Quote
 //               </button>
 //             </div>
 //           </div>
@@ -390,6 +390,7 @@ import AboutUs from "../components/AboutUs";
 import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
+import CourseDetails from "./components/CourseDetails";
 
 const ExcelEssentialsCourse = () => {
   const courseOutcomes = [
@@ -508,7 +509,7 @@ const ExcelEssentialsCourse = () => {
               <div className="relative w-full h-full">
                 <img
                   id="excel-essentials-hero-img"
-                  src="basic to advance excel.png"
+                  src="/basic to advance excel.png"
                   alt="Excel Training"
                   className="absolute inset-0 w-full h-full object-cover"
                 />
@@ -531,26 +532,11 @@ const ExcelEssentialsCourse = () => {
       <section className="py-12 max-w-6xl mx-auto px-6 text-center">
         <h2 className="text-3xl font-bold text-[#f07b51] mb-4">Programme Overview</h2>
         <p className="text-slate-600 leading-relaxed text-lg">
-          This programme provides a thorough introduction to Microsoft Excel one of the world's most widely used business tools. Participants move from basic navigation to practical data management, formula writing, data organisation, and chart creation. By end of day, they will confidently handle everyday Excel tasks with speed and accuracy.
+          This programme provides a thorough introduction to Microsoft Excel, one of the world's most widely used business tools. Participants move from basic navigation to practical data management, formula writing, data organisation, and chart creation. By end of day, they will confidently handle everyday Excel tasks with speed and accuracy.
         </p>
       </section>
 
-      {/* === COURSE OUTCOMES === */}
-      <section className="py-12 bg-slate-50 relative overflow-hidden">
-        <div className="max-w-5xl mx-auto px-6 relative z-10 text-center">
-          <h2 className="text-3xl font-bold text-slate-800 mb-8">Key Outcomes</h2>
-          <div className="grid md:grid-cols-2 gap-4 text-left">
-            {courseOutcomes.map((outcome, idx) => (
-              <div key={idx} className="flex items-start gap-3">
-                <div className="mt-1 bg-[#f07b51] rounded-sm p-0.5 flex-shrink-0">
-                  <ChevronRight size={20} className="text-white" />
-                </div>
-                <p className="text-lg text-slate-700 font-medium">{outcome}</p>
-              </div>
-            ))}
-          </div>  
-        </div>
-      </section>
+
 
       {/* === COURSE OUTLINE === */}
       <section className="py-16 max-w-6xl mx-auto px-6">
@@ -618,38 +604,13 @@ const ExcelEssentialsCourse = () => {
       </section>
 
       {/* === COURSE DETAILS === */}
-      <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-slate-800">Course Details</h2>
-            <p className="text-slate-600 mt-3">Learn essential tools designed for your everyday business tasks.</p>
-          </div>
-
-          <div className="grid md:grid-cols-4 gap-6">
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-              <h3 className="text-[#f07b51] font-bold text-lg mb-2">Duration</h3>
-              <p className="text-slate-700 font-medium">1 DAY, 8 HOURS</p>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-              <h3 className="text-[#f07b51] font-bold text-lg mb-2">Delivery Format</h3>
-              <p className="text-slate-700 font-medium">Instructor-led (classroom or virtual)</p>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition-all">
-              <h3 className="text-[#f07b51] font-bold text-lg mb-2">Target Audience</h3>
-              <p className="text-slate-700 font-medium">Beginners, admin staff, new joiners</p>
-            </div>
-
-            <div className="bg-[#f07b51] rounded-2xl p-6 text-center flex flex-col justify-center">
-              <h3 className="text-white font-bold text-lg mb-4">Course Fee</h3>
-              <button className="bg-white text-[#f07b51] font-semibold px-5 py-3 rounded-xl hover:bg-slate-100 transition-all">
-                Enquire Fee Details
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+      <CourseDetails
+        subtitle="Learn essential tools designed for your everyday business tasks."
+        duration="1 DAY, 8 HOURS"
+        formatValue="Instructor-led (classroom or virtual)"
+        audienceValue="Beginners, admin staff, new joiners"
+        feeButtonText="Get Quote"
+      />
 
       {/* === WHY UPWISE === */}
       <section className="py-16 max-w-6xl mx-auto px-6">

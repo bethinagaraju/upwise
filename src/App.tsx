@@ -10,6 +10,10 @@ import Empower from './pages/Empower';
 import Elevate from './pages/Elevate';
 
 import AdvanceExcelCourse from './coursespage/AdvanceExcelCourse';
+import ChatGPTForExcelCourse from './coursespage/ChatGPTForExcelCourse';
+import CopilotForExcelCourse from './coursespage/CopilotForExcelCourse';
+import ClaudeAIForExcelCourse from './coursespage/ClaudeAIForExcelCourse';
+import ClaudeAcceleratedPowerBICourse from './coursespage/ClaudeAcceleratedPowerBICourse';
 import PowerBIAdvancedCourse from './coursespage/PowerBIAdvancedCourse';
 import ExcelEssentialsCourse from './coursespage/ExcelEssentialsCourse';
 import PowerBIBasicCourse from './coursespage/PowerBIBasicCourse';
@@ -19,6 +23,7 @@ import PowerPointPresentingImpactCourse from './coursespage/PowerPointPresenting
 import OutlookTeamsCollaborationCourse from './coursespage/OutlookTeamsCollaborationCourse';
 import MSWordEssentialsCourse from './coursespage/MSWordEssentialsCourse';
 import MicrosoftOfficeAIToolsCourse from './coursespage/MicrosoftOfficeAIToolsCourse';
+import PowerBIDashboardsMadeEasyUsingClaudeCourse from './coursespage/PowerBIDashboardsMadeEasyUsingClaudeCourse';
 
 // Elevate Course Pages
 import NewManagerProgramCourse from './coursespage/NewManagerProgramCourse';
@@ -43,47 +48,52 @@ import FloatingWhatsApp from './components/FloatingWhatsApp';
 function App() {
   return (
     <BrowserRouter>
-    <ScrollToTop/>
-    
+      <ScrollToTop />
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/ignite" element={<Ignite />} />
-        <Route path='/resources' element={<Resources/>}/>
-        <Route path='/gallery' element={<Gallery/>}/>
-        <Route path='/empower' element={<Empower/>}/>
-        <Route path='/elevate' element={<Elevate/>}/>
+        <Route path='/resources' element={<Resources />} />
+        <Route path='/gallery' element={<Gallery />} />
+        <Route path='/empower' element={<Empower />} />
+        <Route path='/elevate' element={<Elevate />} />
 
-        <Route path='/excel-essentials-course' element={<ExcelEssentialsCourse/>}/>
-        <Route path='/advance-excel-course' element={<AdvanceExcelCourse/>}/>
-        <Route path='/power-bi-basic-course' element={<PowerBIBasicCourse/>}/>
-        <Route path='/power-bi-intermediate-course' element={<PowerBIIntermediateCourse/>}/>
-        <Route path='/power-bi-advanced-course' element={<PowerBIAdvancedCourse/>}/>
-        <Route path='/ai-tools-microsoft-office-course' element={<AIToolsMicrosoftOfficeCourse/>}/>
-        <Route path='/powerpoint-presenting-impact-course' element={<PowerPointPresentingImpactCourse/>}/>
-        <Route path='/outlook-teams-collaboration-course' element={<OutlookTeamsCollaborationCourse/>}/>
-        <Route path='/ms-word-essentials-course' element={<MSWordEssentialsCourse/>}/>
-        <Route path='/microsoft-office-ai-tools-course' element={<MicrosoftOfficeAIToolsCourse/>}/>
+        <Route path='/ignite/excel-essentials-course' element={<ExcelEssentialsCourse />} />
+        <Route path='/ignite/advance-excel-course' element={<AdvanceExcelCourse />} />
+        <Route path='/ignite/chatgpt-for-excel-course' element={<ChatGPTForExcelCourse />} />
+        <Route path='/ignite/copilot-for-excel-course' element={<CopilotForExcelCourse />} />
+        <Route path='/ignite/claude-ai-for-excel-course' element={<ClaudeAIForExcelCourse />} />
+        <Route path='/ignite/claude-accelerated-power-bi-course' element={<ClaudeAcceleratedPowerBICourse />} />
+        <Route path='/ignite/power-bi-basic-course' element={<PowerBIBasicCourse />} />
+        <Route path='/ignite/power-bi-intermediate-course' element={<PowerBIIntermediateCourse />} />
+        <Route path='/ignite/power-bi-advanced-course' element={<PowerBIAdvancedCourse />} />
+        <Route path='/ignite/ai-tools-microsoft-office-course' element={<AIToolsMicrosoftOfficeCourse />} />
+        <Route path='/ignite/powerpoint-presenting-impact-course' element={<PowerPointPresentingImpactCourse />} />
+        <Route path='/ignite/outlook-teams-collaboration-course' element={<OutlookTeamsCollaborationCourse />} />
+        <Route path='/ignite/ms-word-essentials-course' element={<MSWordEssentialsCourse />} />
+        <Route path='/ignite/microsoft-office-ai-tools-course' element={<MicrosoftOfficeAIToolsCourse />} />
+        <Route path='/ignite/power-bi-dashboards-made-easy-using-claude-course' element={<PowerBIDashboardsMadeEasyUsingClaudeCourse />} />
 
 
         {/* Elevate Course Routes */}
-        <Route path='/new-manager-program-course' element={<NewManagerProgramCourse/>}/>
-        <Route path='/women-leadership-program-course' element={<WomenLeadershipProgramCourse/>}/>
-        <Route path='/innovation-creative-thinking-course' element={<InnovationCreativeThinkingCourse/>}/>
-        <Route path='/executive-presence-course' element={<ExecutivePresenceCourse/>}/>
-        <Route path='/business-etiquette-course' element={<BusinessEtiquetteCourse/>}/>
-        <Route path='/organizational-talent-development-course' element={<OrganizationalTalentDevelopmentCourse/>}/>
-        <Route path='/communication-excellence-course' element={<CommunicationExcellenceCourse/>}/>
-        <Route path='/diversity-equity-inclusion-course' element={<DiversityEquityInclusionCourse/>}/>
-        <Route path='/emotional-intelligence-course' element={<EmotionalIntelligenceCourse/>}/>
-        <Route path='/team-building-collaboration-course' element={<TeamBuildingCollaborationCourse/>}/>
+        <Route path='/elevate/new-manager-program-course' element={<NewManagerProgramCourse />} />
+        <Route path='/elevate/women-leadership-program-course' element={<WomenLeadershipProgramCourse />} />
+        <Route path='/elevate/innovation-creative-thinking-course' element={<InnovationCreativeThinkingCourse />} />
+        <Route path='/elevate/executive-presence-course' element={<ExecutivePresenceCourse />} />
+        <Route path='/elevate/business-etiquette-course' element={<BusinessEtiquetteCourse />} />
+        <Route path='/elevate/organizational-talent-development-course' element={<OrganizationalTalentDevelopmentCourse />} />
+        <Route path='/elevate/communication-excellence-course' element={<CommunicationExcellenceCourse />} />
+        <Route path='/elevate/diversity-equity-inclusion-course' element={<DiversityEquityInclusionCourse />} />
+        <Route path='/elevate/emotional-intelligence-course' element={<EmotionalIntelligenceCourse />} />
+        <Route path='/elevate/team-building-collaboration-course' element={<TeamBuildingCollaborationCourse />} />
 
         {/* Empower Course Routes */}
-        <Route path='/posh-awareness-employees-course' element={<PoshAwarenessEmployeesCourse/>}/>
-        <Route path='/icc-ic-training-course' element={<IccIcTrainingCourse/>}/>
-        <Route path='/leadership-sensitization-course' element={<LeadershipSensitizationCourse/>}/>
-        <Route path='/workplace-conduct-gender-sensitization-course' element={<WorkplaceConductGenderSensitizationCourse/>}/>
-        <Route path='/custom-legal-workshops-course' element={<CustomLegalWorkshopsCourse/>}/>
-        
+        <Route path='/empower/posh-awareness-employees-course' element={<PoshAwarenessEmployeesCourse />} />
+        <Route path='/empower/icc-ic-training-course' element={<IccIcTrainingCourse />} />
+        <Route path='/empower/leadership-sensitization-course' element={<LeadershipSensitizationCourse />} />
+        <Route path='/empower/workplace-conduct-gender-sensitization-course' element={<WorkplaceConductGenderSensitizationCourse />} />
+        <Route path='/empower/custom-legal-workshops-course' element={<CustomLegalWorkshopsCourse />} />
+
       </Routes>
 
       <FloatingWhatsApp />
