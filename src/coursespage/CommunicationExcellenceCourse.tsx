@@ -364,6 +364,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const communicationExcellenceCourseSchema = {
+  '@type': 'Course',
+  name: 'Communication Excellence Corporate Workshop',
+  description: 'Master business communication, active listening, persuasive speaking, stakeholder management, and professional email writing for corporate success.',
+  url: 'https://upwisetraining.com/elevate/communication-excellence-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Business Communication Excellence',
+    'Active & Empathetic Listening',
+    'Persuasive Verbal Presentation',
+    'Professional Email Writing',
+    'Stakeholder & Cross-Functional Influence'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const communicationExcellenceBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Communication Excellence Course',
+      item: 'https://upwisetraining.com/elevate/communication-excellence-course'
+    }
+  ]
+};
+
+const communicationExcellenceSchemas = [communicationExcellenceCourseSchema, communicationExcellenceBreadcrumbSchema];
 
 const CommunicationExcellenceCourse = () => {
   const courseOutcomes = [
@@ -449,6 +503,12 @@ const CommunicationExcellenceCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Communication Excellence Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Communication Excellence? UpWise offers expert-led Communication Excellence workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="communication excellence corporate training, corporate communication excellence workshop, communication excellence course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/communicationexcellencecourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

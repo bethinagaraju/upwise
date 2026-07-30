@@ -6,6 +6,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import SEO from "../components/SEO";
 
 function Gallery() {
   const images = [
@@ -25,6 +26,11 @@ function Gallery() {
 
   return (
     <section style={{ background: "radial-gradient(circle at center, #ffffffff, #f8976334)" }}>
+      <SEO
+        title="Corporate Workshop Gallery & Training Highlights | Upwise"
+        description="View photos and highlights from Upwise corporate training sessions, leadership retreats, AI workshops, and team upskilling events."
+        canonicalUrl="https://upwisetraining.com/gallery"
+      />
       <Header />
     <div className="min-h-screen py-12 px-4 sm:px-6 lg:px-12">
       

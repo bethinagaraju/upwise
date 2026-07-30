@@ -373,6 +373,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const innovationCourseSchema = {
+  '@type': 'Course',
+  name: 'Innovation & Creative Thinking Corporate Workshop',
+  description: 'Unlock corporate innovation, design thinking, lateral thinking frameworks (SCAMPER, Six Thinking Hats), and rapid prototyping for problem solving.',
+  url: 'https://upwisetraining.com/elevate/innovation-creative-thinking-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Design Thinking & Human-Centered Design',
+    'SCAMPER & Lateral Thinking Frameworks',
+    'Six Thinking Hats Problem Solving',
+    'Rapid Prototyping & Pitching Ideas',
+    'Building an Innovative Workplace Culture'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const innovationBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Innovation & Creative Thinking Course',
+      item: 'https://upwisetraining.com/elevate/innovation-creative-thinking-course'
+    }
+  ]
+};
+
+const innovationCreativeThinkingSchemas = [innovationCourseSchema, innovationBreadcrumbSchema];
 
 const InnovationCreativeThinkingCourse = () => {
   const courseOutcomes = [
@@ -458,6 +512,12 @@ const InnovationCreativeThinkingCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Innovation Creative Thinking Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Innovation Creative Thinking? UpWise offers expert-led Innovation Creative Thinking workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="innovation creative thinking corporate training, corporate innovation creative thinking workshop, innovation creative thinking course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/innovationcreativethinkingcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

@@ -1,4 +1,5 @@
-// import React from "react";
+// import React from "react"; 
+import SEO from "../components/SEO";
 // import {
 //   Phone,
 //   Mail,
@@ -460,6 +461,12 @@ const MicrosoftOfficeAIToolsCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Microsoft Office A I Tools Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Microsoft Office A I Tools? UpWise offers expert-led Microsoft Office A I Tools workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="microsoft office a i tools corporate training, corporate microsoft office a i tools workshop, microsoft office a i tools course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/microsoftofficeaitoolscourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

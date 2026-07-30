@@ -360,6 +360,60 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const powerBiIntermediateCourseSchema = {
+  '@type': 'Course',
+  name: 'Power BI Intermediate Corporate Training',
+  description: 'Master star schema modeling, advanced DAX measures, time intelligence, and interactive dashboard design in Power BI.',
+  url: 'https://upwisetraining.com/ignite/power-bi-intermediate-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Star Schema Data Modeling',
+    'DAX Measures & Calculations',
+    'Time Intelligence Functions',
+    'Interactive Report Features',
+    'Row-Level Security (RLS)'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const powerBiIntermediateBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Power BI Intermediate Course',
+      item: 'https://upwisetraining.com/ignite/power-bi-intermediate-course'
+    }
+  ]
+};
+
+const powerBiIntermediateSchemas = [powerBiIntermediateCourseSchema, powerBiIntermediateBreadcrumbSchema];
 
 const PowerBIIntermediateCourse = () => {
   const courseOutcomes = [
@@ -445,6 +499,12 @@ const PowerBIIntermediateCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Power B I Intermediate Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Power B I Intermediate? UpWise offers expert-led Power B I Intermediate workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="power b i intermediate corporate training, corporate power b i intermediate workshop, power b i intermediate course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/powerbiintermediatecourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

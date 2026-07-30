@@ -16,6 +16,60 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from "./components/CourseDetails";
+import SEO from "../components/SEO";
+
+const claudePowerBICourseSchema = {
+  '@type': 'Course',
+  name: 'Using Claude Accelerated with Power BI Corporate Training',
+  description: 'Accelerate your Power BI workflow with Claude AI: write DAX measures, generate Power Query scripts, and build executive dashboards faster.',
+  url: 'https://upwisetraining.com/ignite/claude-accelerated-power-bi-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Claude AI Integration',
+    'Power BI Data Modeling',
+    'DAX Calculation Generation',
+    'Power Query M Scripting',
+    'Executive Dashboard Workflows'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const claudePowerBIBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Claude Accelerated Power BI Course',
+      item: 'https://upwisetraining.com/ignite/claude-accelerated-power-bi-course'
+    }
+  ]
+};
+
+const claudePowerBISchemas = [claudePowerBICourseSchema, claudePowerBIBreadcrumbSchema];
 
 const ClaudeAcceleratedPowerBICourse = () => {
   const whyMazanet = [
@@ -77,6 +131,12 @@ const ClaudeAcceleratedPowerBICourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Claude Accelerated Power B I Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Claude Accelerated Power B I? UpWise offers expert-led Claude Accelerated Power B I workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="claude accelerated power b i corporate training, corporate claude accelerated power b i workshop, claude accelerated power b i course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/claudeacceleratedpowerbicourse"
+      />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">
         <div className="bg-[#f07b51] text-white py-1.5 px-6 hidden md:block">

@@ -16,6 +16,60 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from "./components/CourseDetails";
+import SEO from "../components/SEO";
+
+const chatgptExcelCourseSchema = {
+  '@type': 'Course',
+  name: 'ChatGPT for Excel Corporate Training Course',
+  description: 'Learn how to use ChatGPT alongside Microsoft Excel to speed up formula writing, data cleaning, and automated reporting.',
+  url: 'https://upwisetraining.com/ignite/chatgpt-for-excel-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'ChatGPT Prompt Engineering',
+    'Excel Formula Generation',
+    'AI Formula Auditing & Debugging',
+    'Automated Data Cleaning',
+    'VBA & Script Generation'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const chatgptExcelBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'ChatGPT for Excel Course',
+      item: 'https://upwisetraining.com/ignite/chatgpt-for-excel-course'
+    }
+  ]
+};
+
+const chatgptExcelSchemas = [chatgptExcelCourseSchema, chatgptExcelBreadcrumbSchema];
 
 const ChatGPTForExcelCourse = () => {
   const whyMazanet = [
@@ -77,6 +131,12 @@ const ChatGPTForExcelCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Chat G P T For Excel Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Chat G P T For Excel? UpWise offers expert-led Chat G P T For Excel workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="chat g p t for excel corporate training, corporate chat g p t for excel workshop, chat g p t for excel course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/chatgptforexcelcourse"
+      />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">
         <div className="bg-[#f07b51] text-white py-1.5 px-6 hidden md:block">

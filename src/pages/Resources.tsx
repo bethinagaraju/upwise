@@ -214,6 +214,7 @@ import React from 'react';
 import Header from '../components/Header';
 import Footeer from '../components/Footeer';
 import Footer from '../components/Footer';
+import SEO from '../components/SEO';
 
 // Array of all video data
 const videos = [
@@ -233,6 +234,11 @@ const videos = [
 function Resources() {
   return (
     <div style={{ background: "radial-gradient(circle at center, #ffffffff, #f8976334)" }}>
+      <SEO
+        title="Corporate Training Video Resources & Tutorials | Upwise"
+        description="Access free corporate training video tutorials, Excel tips, Power BI guides, and leadership insights from Upwise experts."
+        canonicalUrl="https://upwisetraining.com/resources"
+      />
       <Header />
       <div className="mt-10 w-full md:w-11/12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 my-2">
         

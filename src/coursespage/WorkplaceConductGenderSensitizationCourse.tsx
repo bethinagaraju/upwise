@@ -1,4 +1,5 @@
-// import React from "react";
+// import React from "react"; 
+import SEO from "../components/SEO";
 // import {
 //   Phone,
 //   Mail,
@@ -450,6 +451,12 @@ const WorkplaceConductGenderSensitizationCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Workplace Conduct Gender Sensitization Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Workplace Conduct Gender Sensitization? UpWise offers expert-led Workplace Conduct Gender Sensitization workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="workplace conduct gender sensitization corporate training, corporate workplace conduct gender sensitization workshop, workplace conduct gender sensitization course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/workplaceconductgendersensitizationcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

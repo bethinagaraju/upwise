@@ -1,5 +1,6 @@
 
-import React from "react";
+import React from "react"; 
+import SEO from "../components/SEO";
 import {
   Phone,
   Mail,
@@ -138,6 +139,12 @@ const ExcelEssentials = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Excel Essentials Corporate Training | UpWise" 
+        description="Empower your team with Excel Essentials Corporate Training. Our expert-led workshops cover basic to intermediate Excel skills, formulas, and data management for professionals."
+        keywords="excel essentials corporate training, basic excel workshop, corporate excel training, ms excel corporate course, upwise training"
+        canonicalUrl="https://upwisetraining.com/exelessenstial"
+      />
 
       {/* === TOP ORANGE BAR === */}
 

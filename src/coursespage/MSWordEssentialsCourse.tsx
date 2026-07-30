@@ -1,4 +1,5 @@
-// import React from "react";
+// import React from "react"; 
+import SEO from "../components/SEO";
 // import {
 //   Phone,
 //   Mail,
@@ -459,6 +460,12 @@ const MSWordEssentialsCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="M S Word Essentials Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in M S Word Essentials? UpWise offers expert-led M S Word Essentials workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="m s word essentials corporate training, corporate m s word essentials workshop, m s word essentials course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/mswordessentialscourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

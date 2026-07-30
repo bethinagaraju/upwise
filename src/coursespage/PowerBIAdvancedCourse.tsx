@@ -397,6 +397,60 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const powerBiAdvancedCourseSchema = {
+  '@type': 'Course',
+  name: 'Power BI Advanced & DAX Mastery Corporate Training',
+  description: 'Master advanced DAX, evaluation contexts, CALCULATE filter overrides, performance tuning, and complex business calculations in Power BI.',
+  url: 'https://upwisetraining.com/ignite/power-bi-advanced-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Advanced DAX Functions',
+    'Row & Filter Context Transitions',
+    'CALCULATE & Modifying Context',
+    'DAX Performance Optimization',
+    'Enterprise Data Architecture'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const powerBiAdvancedBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Power BI Advanced Course',
+      item: 'https://upwisetraining.com/ignite/power-bi-advanced-course'
+    }
+  ]
+};
+
+const powerBiAdvancedSchemas = [powerBiAdvancedCourseSchema, powerBiAdvancedBreadcrumbSchema];
 
 const PowerBIAdvancedCourse = () => {
   const courseOutcomes = [
@@ -482,6 +536,12 @@ const PowerBIAdvancedCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Advanced Power BI Corporate Training & Workshops | UpWise" 
+        description="Transform your business data with Advanced Power BI Corporate Training. Expert workshops on complex DAX, interactive dashboards, and advanced data modeling."
+        keywords="advanced power bi corporate training, power bi workshops, corporate data analytics training, upwise training"
+        canonicalUrl="https://upwisetraining.com/powerbiadvancedcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

@@ -391,6 +391,60 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from "./components/CourseDetails";
+import SEO from "../components/SEO";
+
+const excelEssentialsCourseSchema = {
+  '@type': 'Course',
+  name: 'Excel Essentials Corporate Training',
+  description: 'Take your team from Excel basics to confident, error-free reporting. Learn essential formulas, PivotTables, formatting, and data visualization.',
+  url: 'https://upwisetraining.com/ignite/excel-essentials-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Microsoft Excel Basics',
+    'Excel Formulas & Functions',
+    'Data Cleaning & Formatting',
+    'PivotTables & PivotCharts',
+    'Spreadsheet Organization'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const excelEssentialsBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Excel Essentials Course',
+      item: 'https://upwisetraining.com/ignite/excel-essentials-course'
+    }
+  ]
+};
+
+const excelEssentialsSchemas = [excelEssentialsCourseSchema, excelEssentialsBreadcrumbSchema];
 
 const ExcelEssentialsCourse = () => {
   const courseOutcomes = [
@@ -476,6 +530,12 @@ const ExcelEssentialsCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Excel Essentials Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Excel Essentials? UpWise offers expert-led Excel Essentials workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="excel essentials corporate training, corporate excel essentials workshop, excel essentials course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/excelessentialscourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

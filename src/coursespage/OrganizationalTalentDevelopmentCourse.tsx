@@ -364,6 +364,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const talentDevelopmentCourseSchema = {
+  '@type': 'Course',
+  name: 'Organizational & Talent Development (L&D / OD) Program',
+  description: 'Design strategic OD interventions, succession planning, high-potential talent programs, adult learning models, and measure L&D business ROI.',
+  url: 'https://upwisetraining.com/elevate/organizational-talent-development-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Organisational Development (OD) Diagnosis',
+    'Talent Management & Succession Planning',
+    'High-Potential Development Frameworks',
+    'Adult Learning Principles & Instructional Design',
+    'Kirkpatrick & Phillips L&D ROI Measurement'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const talentDevelopmentBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Organizational Talent Development Course',
+      item: 'https://upwisetraining.com/elevate/organizational-talent-development-course'
+    }
+  ]
+};
+
+const talentDevelopmentSchemas = [talentDevelopmentCourseSchema, talentDevelopmentBreadcrumbSchema];
 
 const OrganizationalTalentDevelopmentCourse = () => {
   const courseOutcomes = [
@@ -449,6 +503,12 @@ const OrganizationalTalentDevelopmentCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Organizational Talent Development Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Organizational Talent Development? UpWise offers expert-led Organizational Talent Development workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="organizational talent development corporate training, corporate organizational talent development workshop, organizational talent development course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/organizationaltalentdevelopmentcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

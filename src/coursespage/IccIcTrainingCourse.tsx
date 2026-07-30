@@ -369,6 +369,60 @@ import Testimonials from "../components/Testimonials";
 import EmpowerTrainer from "../components/EmpowerTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const iccIcCourseSchema = {
+  '@type': 'Course',
+  name: 'Internal Complaints Committee (ICC / IC) POSH Training',
+  description: 'Comprehensive legal and procedural training for Internal Complaints Committee members on handling POSH complaints, inquiries, and legal reporting.',
+  url: 'https://upwisetraining.com/empower/icc-ic-training-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'ICC Powers & Duties under POSH Act',
+    'Trauma-Informed Inquiry Procedures',
+    'Witness Examination & Cross-Trial Analysis',
+    'Legally Sound Inquiry Report Writing',
+    'Preventing Procedural Legal Challenges'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const iccIcBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Empower',
+      item: 'https://upwisetraining.com/empower'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'ICC IC Training Course',
+      item: 'https://upwisetraining.com/empower/icc-ic-training-course'
+    }
+  ]
+};
+
+const iccIcSchemas = [iccIcCourseSchema, iccIcBreadcrumbSchema];
 
 const IccIcTrainingCourse = () => {
   const courseOutcomes = [
@@ -454,6 +508,12 @@ const IccIcTrainingCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Icc Ic Training Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Icc Ic Training? UpWise offers expert-led Icc Ic Training workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="icc ic training corporate training, corporate icc ic training workshop, icc ic training course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/iccictrainingcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

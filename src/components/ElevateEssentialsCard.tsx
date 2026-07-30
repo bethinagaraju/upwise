@@ -36,7 +36,7 @@ const cards = [
     img: 'Gemini_Generated_Image_4mi80l4mi80l4mi8.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/NewManagerProgram_upwise.pdf',
     link: '/elevate/new-manager-program-course',
     features: [
       'Foundation skills for new managers',
@@ -51,7 +51,7 @@ const cards = [
     img: 'Gemini_Generated_Image_p0m6nep0m6nep0m6(1).png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/WomenLeadershipProgram_upwise.pdf',
     link: '/elevate/women-leadership-program-course',
     features: [
       'Building executive presence and confidence',
@@ -66,7 +66,7 @@ const cards = [
     img: 'Gemini_Generated_Image_zib7yrzib7yrzib7.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/Innovation&CreativeThinking_upwise.pdf',
     link: '/elevate/innovation-creative-thinking-course',
     features: [
       'Structured & design thinking models',
@@ -81,7 +81,7 @@ const cards = [
     img: 'Gemini_Generated_Image_rwttrsrwttrsrwtt.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/ExecutivePresence_upwise.pdf',
     link: '/elevate/executive-presence-course',
     features: [
       'Build influence and gravitas',
@@ -96,7 +96,7 @@ const cards = [
     img: 'Gemini_Generated_Image_fb3zj5fb3zj5fb3z.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/BusinessEtiquette_upwise.pdf',
     link: '/elevate/business-etiquette-course',
     features: [
       'Professional presence and grooming',
@@ -111,7 +111,7 @@ const cards = [
     img: 'Gemini_Generated_Image_axseyvaxseyvaxse.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/Organisational&TalentDevelopment_upwise.pdf',
     link: '/elevate/organizational-talent-development-course',
     features: [
       'Succession planning & L&D interventions',
@@ -126,7 +126,7 @@ const cards = [
     img: 'Gemini_Generated_Image_7rkr2w7rkr2w7rkr.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/CommunicationExcellence_upwise.pdf',
     link: '/elevate/communication-excellence-course',
     features: [
       'Clarity and impact: written, spoken, non-verbal',
@@ -141,7 +141,7 @@ const cards = [
     img: 'Gemini_Generated_Image_mz2nlwmz2nlwmz2n.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/Diversity,Equity&Inclusion_upwise.pdf',
     link: '/elevate/diversity-equity-inclusion-course',
     features: [
       'Awareness of unconscious bias',
@@ -156,7 +156,7 @@ const cards = [
     img: 'Gemini_Generated_Image_u499utu499utu499.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/EmotionalIntelligence_upwise.pdf',
     link: '/elevate/emotional-intelligence-course',
     features: [
       'Self-awareness and empathy building',
@@ -171,7 +171,7 @@ const cards = [
     img: 'Gemini_Generated_Image_ngvablngvablngva.png',
     bgColor: 'bg-[#f89763]',
     hoverColor: 'hover:bg-[#f89763]/90',
-    brochure: 'cover.png',
+    brochure: 'https://www.upwisetraining.com/brouchers/TeamBuilding&Collaboration_upwise.pdf',
     link: '/elevate/team-building-collaboration-course',
     features: [
       'Fostering trust and unity',
@@ -186,6 +186,8 @@ const ElevateEssentialsCard: React.FC = () => {
   const [showBrochureModal, setShowBrochureModal] = useState(false);
   const [selectedCard, setSelectedCard] = useState<{ brochure: string; title: string } | null>(null);
   const [brochureData, setBrochureData] = useState({ name: '', phone: '' });
+  const [isSendingBrochure, setIsSendingBrochure] = useState(false);
+  const [showBrochureSuccess, setShowBrochureSuccess] = useState(false);
   const navigate = useNavigate();
 
   const toggleCard = (index: number) => {
@@ -201,22 +203,48 @@ const ElevateEssentialsCard: React.FC = () => {
     setBrochureData(prev => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleBrochureSubmit = (e: React.FormEvent) => {
+  const handleBrochureSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!selectedCard) return;
+    if (!selectedCard || isSendingBrochure) return;
 
-    // Trigger the download programmatically
-    const link = document.createElement('a');
-    link.href = selectedCard.brochure;
-    link.download = `${selectedCard.title.replace(/ /g, '')}Brochure.png`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    setIsSendingBrochure(true);
 
-    // Reset and close modal
-    setBrochureData({ name: '', phone: '' });
-    setShowBrochureModal(false);
-    setSelectedCard(null);
+    try {
+      const res = await fetch('https://upwise-smtp-api.netlify.app/.netlify/functions/downloademail', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: brochureData.name,
+          phoneNumber: brochureData.phone,
+          courseName: selectedCard.title,
+        }),
+      });
+
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || 'Failed to process brochure request');
+      }
+
+      setShowBrochureSuccess(true);
+      setTimeout(() => setShowBrochureSuccess(false), 5000);
+
+      // Open the brochure in a new tab
+      if (selectedCard.brochure) {
+        window.open(selectedCard.brochure, '_blank');
+      }
+
+      // Reset and close modal
+      setBrochureData({ name: '', phone: '' });
+      setShowBrochureModal(false);
+      setSelectedCard(null);
+    } catch (error) {
+      console.error("Brochure request error:", error);
+      alert("Failed to submit request. Please try again.");
+    } finally {
+      setIsSendingBrochure(false);
+    }
   };
 
   return (
@@ -226,7 +254,7 @@ const ElevateEssentialsCard: React.FC = () => {
         {cards.map((card, index) => (
           <div
             key={index}
-            className="w-[350px] bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover flex flex-col"
+            className="w-full bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover flex flex-col mx-auto"
           >
             <div className="relative">
               <img
@@ -263,13 +291,13 @@ const ElevateEssentialsCard: React.FC = () => {
                     ))}
                   </ul>
 
-                  <div className="flex flex-row gap-2 w-full">
+                  <div className="flex flex-col sm:flex-row gap-2 w-full">
                     <button
                       onClick={() => handleBrochureClick(card)}
                       className={`flex items-center justify-center gap-2 flex-1 px-4 py-2 text-white rounded font-semibold transition cursor-pointer ${card.bgColor} ${card.hoverColor}`}
                       title="Download Brochure"
                     >
-                      <Download size={20} /> <span className='text-sm'>Brochure</span>
+                      <Download size={20} /> <span className='text-sm whitespace-nowrap'>Brochure</span>
                     </button>
                     {card.link && (
                       <button
@@ -277,7 +305,7 @@ const ElevateEssentialsCard: React.FC = () => {
                         className="flex items-center justify-center gap-2 flex-1 px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded font-semibold transition"
                         title="View Details"
                       >
-                        <ArrowRight size={20} /><span className='text-sm'>View Details</span>
+                        <ArrowRight size={20} /><span className='text-sm whitespace-nowrap'>View Details</span>
                       </button>
                     )}
                   </div>
@@ -342,11 +370,47 @@ const ElevateEssentialsCard: React.FC = () => {
 
               <button
                 type="submit"
-                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer"
+                disabled={isSendingBrochure}
+                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f] disabled:bg-[#f8b499] disabled:cursor-not-allowed transition-all"
               >
-                Submit & Download
+                {isSendingBrochure ? (
+                  <span className="flex items-center justify-center gap-2">
+                    <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                      <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                      <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    Processing...
+                  </span>
+                ) : (
+                  'Submit & Download'
+                )}
               </button>
             </form>
+          </div>
+        </div>
+      )}
+
+      {/* Brochure Success Alert Popup */}
+      {showBrochureSuccess && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+          <div
+            className="bg-white rounded-2xl shadow-2xl p-8 w-[90%] max-w-sm text-center relative modal-animate"
+          >
+            <div className="flex justify-center mb-4">
+              <div className="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center">
+                <Download className="text-emerald-500" size={32} />
+              </div>
+            </div>
+            <h3 className="text-xl font-bold text-gray-800 mb-2">Download Started!</h3>
+            <p className="text-gray-500 text-sm mb-6">
+              Your brochure download has started automatically.
+            </p>
+            <button
+              onClick={() => setShowBrochureSuccess(false)}
+              className="bg-[#f07b51] text-white px-8 py-2.5 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer"
+            >
+              OK
+            </button>
           </div>
         </div>
       )}

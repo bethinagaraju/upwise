@@ -375,6 +375,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const businessEtiquetteCourseSchema = {
+  '@type': 'Course',
+  name: 'Corporate Business Etiquette & Professional Grooming Course',
+  description: 'Master workplace etiquette, digital communication protocols, virtual meeting manners, cross-cultural sensitivity, and professional networking.',
+  url: 'https://upwisetraining.com/elevate/business-etiquette-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Workplace Professionalism & Etiquette',
+    'Virtual & Hybrid Meeting Protocols',
+    'Email & Digital Communication Manners',
+    'Cross-Cultural Business Intelligence',
+    'Professional Networking & Dining Etiquette'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const businessEtiquetteBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Business Etiquette Course',
+      item: 'https://upwisetraining.com/elevate/business-etiquette-course'
+    }
+  ]
+};
+
+const businessEtiquetteSchemas = [businessEtiquetteCourseSchema, businessEtiquetteBreadcrumbSchema];
 
 const BusinessEtiquetteCourse = () => {
   const courseOutcomes = [
@@ -460,6 +514,12 @@ const BusinessEtiquetteCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Corporate Business Etiquette Training & Grooming | UpWise" 
+        description="Elevate your team's professionalism with our Corporate Business Etiquette Training. Master workplace communication, virtual meeting manners, and corporate protocols."
+        keywords="business etiquette corporate training, corporate grooming workshop, professional etiquette course, workplace professionalism training"
+        canonicalUrl="https://upwisetraining.com/businessetiquettecourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

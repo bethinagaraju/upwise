@@ -365,6 +365,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const eqCourseSchema = {
+  '@type': 'Course',
+  name: 'Emotional Intelligence (EQ) for Corporate Leaders',
+  description: 'Master emotional intelligence (EQ), self-regulation, empathy, stress management, conflict resolution, and high-trust team leadership.',
+  url: 'https://upwisetraining.com/elevate/emotional-intelligence-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Emotional Intelligence (EQ) Framework',
+    'Self-Awareness & Trigger Regulation',
+    'Empathy & Perspective-Taking',
+    'De-escalating Workplace Conflict',
+    'High-Trust Relationship Building'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const eqBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Emotional Intelligence Course',
+      item: 'https://upwisetraining.com/elevate/emotional-intelligence-course'
+    }
+  ]
+};
+
+const emotionalIntelligenceSchemas = [eqCourseSchema, eqBreadcrumbSchema];
 
 const EmotionalIntelligenceCourse = () => {
   const courseOutcomes = [
@@ -449,6 +503,12 @@ const EmotionalIntelligenceCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Emotional Intelligence Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Emotional Intelligence? UpWise offers expert-led Emotional Intelligence workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="emotional intelligence corporate training, corporate emotional intelligence workshop, emotional intelligence course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/emotionalintelligencecourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

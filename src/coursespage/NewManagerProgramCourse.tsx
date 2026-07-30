@@ -368,6 +368,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const newManagerCourseSchema = {
+  '@type': 'Course',
+  name: 'New Manager Leadership Development Corporate Program',
+  description: 'Empower first-time managers to lead effectively, delegate tasks, deliver actionable feedback, build trust, and manage performance.',
+  url: 'https://upwisetraining.com/elevate/new-manager-program-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'IC to Manager Mindset Shift',
+    'Task Delegation & Accountability',
+    'Goal Setting & One-on-Ones',
+    'Constructive Feedback Models (SBI)',
+    'Coaching Frameworks (GROW)'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const newManagerBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'New Manager Program',
+      item: 'https://upwisetraining.com/elevate/new-manager-program-course'
+    }
+  ]
+};
+
+const newManagerSchemas = [newManagerCourseSchema, newManagerBreadcrumbSchema];
 
 const NewManagerProgramCourse = () => {
   const courseOutcomes = [
@@ -453,6 +507,12 @@ const NewManagerProgramCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="New Manager Program Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in New Manager Program? UpWise offers expert-led New Manager Program workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="new manager program corporate training, corporate new manager program workshop, new manager program course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/newmanagerprogramcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

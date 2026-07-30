@@ -375,6 +375,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const womenLeadershipCourseSchema = {
+  '@type': 'Course',
+  name: 'Women in Leadership Corporate Training Program',
+  description: 'Empower female leaders to build authentic executive presence, navigate workplace dynamics, negotiate with conviction, and drive organizational impact.',
+  url: 'https://upwisetraining.com/elevate/women-leadership-program-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Women Leadership Development',
+    'Authentic Executive Presence',
+    'Strategic Networking & Sponsorship',
+    'Salary & Career Negotiation',
+    'Overcoming Workplace Gender Biases'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const womenLeadershipBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Women Leadership Program',
+      item: 'https://upwisetraining.com/elevate/women-leadership-program-course'
+    }
+  ]
+};
+
+const womenLeadershipSchemas = [womenLeadershipCourseSchema, womenLeadershipBreadcrumbSchema];
 
 const WomenLeadershipProgramCourse = () => {
   const courseOutcomes = [
@@ -460,6 +514,12 @@ const WomenLeadershipProgramCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Women Leadership Program Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Women Leadership Program? UpWise offers expert-led Women Leadership Program workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="women leadership program corporate training, corporate women leadership program workshop, women leadership program course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/womenleadershipprogramcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

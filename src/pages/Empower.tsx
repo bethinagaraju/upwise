@@ -47,6 +47,8 @@ import EmpowerAbout from '../components/EmpowerAbout';
 import EmpowerEssentialsCard from '../components/EmpowerEssentialsCard';
 import EmpowerTrainer from '../components/EmpowerTrainer';
 
+import SEO from '../components/SEO';
+
 function Empower() {
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
 
@@ -135,6 +137,11 @@ function Empower() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEO
+        title="POSH & Workplace Compliance Training for Enterprises | Empower | Upwise"
+        description="Ensure 100% legal compliance with POSH Awareness, ICC/IC Committee training, Gender Sensitization, and Custom Legal Workshops by legal experts."
+        canonicalUrl="https://upwisetraining.com/empower"
+      />
   
 
       {/* <Header/> */}

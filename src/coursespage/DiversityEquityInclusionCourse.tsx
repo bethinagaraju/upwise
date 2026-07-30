@@ -367,6 +367,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const deiCourseSchema = {
+  '@type': 'Course',
+  name: 'Diversity, Equity & Inclusion (DEI) Corporate Workshop',
+  description: 'Build an inclusive corporate culture, mitigate unconscious bias in hiring and promotions, foster psychological safety, and practice workplace allyship.',
+  url: 'https://upwisetraining.com/elevate/diversity-equity-inclusion-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Unconscious Bias Recognition & Mitigation',
+    'Inclusive Leadership Behaviours',
+    'Addressing Workplace Microaggressions',
+    'Creating Psychological Safety',
+    'Corporate Allyship & Action Planning'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const deiBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Diversity Equity Inclusion Course',
+      item: 'https://upwisetraining.com/elevate/diversity-equity-inclusion-course'
+    }
+  ]
+};
+
+const deiSchemas = [deiCourseSchema, deiBreadcrumbSchema];
 
 const DiversityEquityInclusionCourse = () => {
   const courseOutcomes = [
@@ -452,6 +506,12 @@ const DiversityEquityInclusionCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Diversity Equity Inclusion Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Diversity Equity Inclusion? UpWise offers expert-led Diversity Equity Inclusion workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="diversity equity inclusion corporate training, corporate diversity equity inclusion workshop, diversity equity inclusion course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/diversityequityinclusioncourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

@@ -16,6 +16,61 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from "./components/CourseDetails";
+import SEO from "../components/SEO";
+
+const claudeExcelCourseSchema = {
+  '@type': 'Course',
+  name: 'Claude AI for Excel Corporate Training',
+  description: 'Learn Claude AI for Excel to automate data analysis, financial modeling, formula generation, reporting, and business productivity through instructor-led corporate training.',
+  url: 'https://upwisetraining.com/ignite/claude-ai-for-excel-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Claude AI',
+    'Microsoft Excel',
+    'Excel Automation',
+    'Financial Modeling',
+    'Data Analysis',
+    'Business Reporting'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const claudeExcelBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Claude AI for Excel Course',
+      item: 'https://upwisetraining.com/ignite/claude-ai-for-excel-course'
+    }
+  ]
+};
+
+const claudeExcelSchemas = [claudeExcelCourseSchema, claudeExcelBreadcrumbSchema];
 
 const ClaudeAIForExcelCourse = () => {
   const whyMazanet = [
@@ -77,6 +132,12 @@ const ClaudeAIForExcelCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Claude A I For Excel Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Claude A I For Excel? UpWise offers expert-led Claude A I For Excel workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="claude a i for excel corporate training, corporate claude a i for excel workshop, claude a i for excel course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/claudeaiforexcelcourse"
+      />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">
         <div className="bg-[#f07b51] text-white py-1.5 px-6 hidden md:block">

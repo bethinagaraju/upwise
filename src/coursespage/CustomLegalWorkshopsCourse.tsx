@@ -1,4 +1,5 @@
-// import React from "react";
+// import React from "react"; 
+import SEO from "../components/SEO";
 // import {
 //   Phone,
 //   Mail,
@@ -459,6 +460,12 @@ const CustomLegalWorkshopsCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Custom Legal Workshops Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Custom Legal Workshops? UpWise offers expert-led Custom Legal Workshops workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="custom legal workshops corporate training, corporate custom legal workshops workshop, custom legal workshops course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/customlegalworkshopscourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

@@ -1095,6 +1095,60 @@ import { Download, ArrowRight } from "lucide-react";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const advanceExcelCourseSchema = {
+  '@type': 'Course',
+  name: 'Advanced Excel Corporate Training Program',
+  description: 'Master Power Pivot, XLOOKUP, dynamic arrays, VBA macros, and dashboarding with Upwise Advanced Excel Corporate Training.',
+  url: 'https://upwisetraining.com/ignite/advance-excel-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Advanced Excel Formulas',
+    'XLOOKUP & Dynamic Arrays',
+    'Power Pivot & Data Modeling',
+    'VBA Macros & Scripting',
+    'Executive Dashboarding'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const advanceExcelBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Advanced Excel Course',
+      item: 'https://upwisetraining.com/ignite/advance-excel-course'
+    }
+  ]
+};
+
+const advanceExcelSchemas = [advanceExcelCourseSchema, advanceExcelBreadcrumbSchema];
 
 const AdvanceExcelCourseFinal = () => {
   const courseOutcomes = [
@@ -1201,6 +1255,12 @@ const AdvanceExcelCourseFinal = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Advanced Excel Corporate Training & Workshops | UpWise" 
+        description="Looking for advanced Excel corporate training? UpWise offers expert-led workshops to master PivotTables, macros, data analysis, and advanced formulas for your team."
+        keywords="advanced excel corporate training, excel workshops for employees, corporate excel course, data analysis training, upwise training"
+        canonicalUrl="https://upwisetraining.com/advanceexcelcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
 

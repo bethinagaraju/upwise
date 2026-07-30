@@ -374,6 +374,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const teamBuildingCourseSchema = {
+  '@type': 'Course',
+  name: 'Team Building & High-Performance Collaboration Workshop',
+  description: 'Build high-performing cross-functional teams, foster psychological trust, align role expectations, and resolve workplace friction.',
+  url: 'https://upwisetraining.com/elevate/team-building-collaboration-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'High-Performing Team Dynamics',
+    'Cross-Functional Collaboration',
+    'Building Psychological Safety & Trust',
+    'Role Alignment & Expectation Setting',
+    'Team Conflict De-escalation'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const teamBuildingBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Team Building & Collaboration Course',
+      item: 'https://upwisetraining.com/elevate/team-building-collaboration-course'
+    }
+  ]
+};
+
+const teamBuildingSchemas = [teamBuildingCourseSchema, teamBuildingBreadcrumbSchema];
 
 const TeamBuildingCollaborationCourse = () => {
   const courseOutcomes = [
@@ -458,6 +512,12 @@ const TeamBuildingCollaborationCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Team Building Collaboration Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Team Building Collaboration? UpWise offers expert-led Team Building Collaboration workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="team building collaboration corporate training, corporate team building collaboration workshop, team building collaboration course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/teambuildingcollaborationcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

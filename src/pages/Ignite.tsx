@@ -42,6 +42,7 @@ interface ProgramModule {
   color: string;
 }
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 function Ignite() {
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
@@ -131,6 +132,11 @@ function Ignite() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEO
+        title="AI, Microsoft Office & Power BI Corporate Training | Ignite | Upwise"
+        description="Boost team productivity with hands-on corporate training in Microsoft Excel, Power BI, ChatGPT, Copilot, and Claude AI. Custom enterprise modules."
+        canonicalUrl="https://upwisetraining.com/ignite"
+      />
   
 
       {/* <Header/> */}

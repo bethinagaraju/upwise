@@ -199,6 +199,45 @@ const courses = [
   'Organizational Talent Development',
 ];
 
+const courseBrochureUrls: Record<string, string> = {
+  // Ignite / Excel & Data
+  'Excel Essentials': 'https://www.upwisetraining.com/brouchers/excelessentials_upwise.pdf',
+  'Advanced Excel': 'https://www.upwisetraining.com/brouchers/',
+  'ChatGPT for Excel': 'https://www.upwisetraining.com/brouchers/ChatGPT_for_Excel_Brochure.pdf',
+  'Copilot for Excel': 'https://www.upwisetraining.com/brouchers/Copilot_for_Excel_Brochure.pdf',
+  'Claude AI for Excel': 'https://www.upwisetraining.com/brouchers/Claude_AI_for_Excel_Brochure.pdf',
+  'Using Claude Accelerated with Power BI for Business Professionals': 'https://www.upwisetraining.com/brouchers/Claude_Accelerated_PowerBI_Business_Brochure.pdf',
+  'Power BI Basic': 'https://www.upwisetraining.com/brouchers/PowerBIBasic_upwise.pdf',
+  'Power BI Intermediate': 'https://www.upwisetraining.com/brouchers/PowerBIIntermediate_upwise.pdf',
+  'Power BI Advanced': 'https://www.upwisetraining.com/brouchers/PowerBIAdvance_upwise.pdf',
+  'AI Tools in Microsoft Office': 'https://www.upwisetraining.com/brouchers/',
+  'PowerPoint & Presenting with Impact': 'https://www.upwisetraining.com/brouchers/',
+  'Outlook, Teams & Workplace Collaboration': 'https://www.upwisetraining.com/brouchers/',
+  'MS Word Essentials': 'https://www.upwisetraining.com/brouchers/',
+  'Microsoft Office + AI Tools': 'https://www.upwisetraining.com/brouchers/',
+  'Power BI Dashboards Made Easy Using Claude': 'https://www.upwisetraining.com/brouchers/PowerBI_Dashboards_Claude_Brochure.pdf',
+
+  // Empower / Legal & Compliance
+  'POSH Awareness for Employees': 'https://www.upwisetraining.com/brouchers/POSH_upwise.pdf',
+  'ICC/IC Training': 'https://www.upwisetraining.com/brouchers/ICCIC_upwise.pdf',
+  'Leadership Sensitization': 'https://www.upwisetraining.com/brouchers/LeadershipSensitization_upwise.pdf',
+  'Workplace Conduct & Gender Sensitization': 'https://www.upwisetraining.com/brouchers/WorkplaceConduct&GenderSensitization_upwise.pdf',
+  'Custom Legal Workshops': 'https://www.upwisetraining.com/brouchers/CustomLegalWorkshops_upwise.pdf',
+
+  // Elevate / Soft Skills
+  'New Manager Program': 'https://www.upwisetraining.com/brouchers/NewManagerProgram_upwise.pdf',
+  'Women Leadership Program': 'https://www.upwisetraining.com/brouchers/WomenLeadershipProgram_upwise.pdf',
+  'Innovation & Creative Thinking': 'https://www.upwisetraining.com/brouchers/Innovation&CreativeThinking_upwise.pdf',
+  'Executive Presence': 'https://www.upwisetraining.com/brouchers/ExecutivePresence_upwise.pdf',
+  'Business Etiquette': 'https://www.upwisetraining.com/brouchers/BusinessEtiquette_upwise.pdf',
+  'Organizational & Talent Development': 'https://www.upwisetraining.com/brouchers/Organisational&TalentDevelopment_upwise.pdf',
+  'Organizational Talent Development': 'https://www.upwisetraining.com/brouchers/Organisational&TalentDevelopment_upwise.pdf',
+  'Communication Excellence': 'https://www.upwisetraining.com/brouchers/CommunicationExcellence_upwise.pdf',
+  'Diversity, Equity & Inclusion': 'https://www.upwisetraining.com/brouchers/Diversity,Equity&Inclusion_upwise.pdf',
+  'Emotional Intelligence': 'https://www.upwisetraining.com/brouchers/EmotionalIntelligence_upwise.pdf',
+  'Team Building & Collaboration': 'https://www.upwisetraining.com/brouchers/TeamBuilding&Collaboration_upwise.pdf',
+};
+
 const getLogosForCourse = (courseName: string) => {
   const pool = [
     { src: '/11.png', alt: 'NTPC' },
@@ -250,8 +289,11 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
   const [showEnrollModal, setShowEnrollModal] = useState(false);
   const [showBrochureModal, setShowBrochureModal] = useState(false);
   const [isSending, setIsSending] = useState(false);
+  const [isSendingBrochure, setIsSendingBrochure] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
+  const [showBrochureSuccess, setShowBrochureSuccess] = useState(false);
   const selectedLogos = getLogosForCourse(courseName);
+  const resolvedBrochureUrl = courseBrochureUrls[courseName] || 'https://www.upwisetraining.com/brouchers/';
 
   const [enrollData, setEnrollData] = useState({
     email: '',
@@ -300,24 +342,20 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
     setIsSending(true);
 
     try {
-      const messageContent = [
-        `Quote Request Details:`,
-        `Course: ${courseName}`,
-        `Organisation: ${enrollData.orgName}`,
-        `Preferred Dates: ${enrollData.preferredDates || 'Not specified'}`,
-        `Interested Attendees: ${enrollData.attendees || 'Not specified'}`,
-        `Session Format Preference: ${enrollData.sessionFormat || 'Not specified'}`,
-        `Proficiency Interest in Products: ${enrollData.selectedProducts.length > 0 ? enrollData.selectedProducts.join(', ') : 'None'}`
-      ].join('\n');
-
       const payload = {
-        name: `${enrollData.firstName} ${enrollData.lastName}`.trim(),
+        firstName: enrollData.firstName,
+        lastName: enrollData.lastName,
         email: enrollData.email,
         phone: enrollData.phone,
-        message: messageContent,
+        orgName: enrollData.orgName,
+        preferredDates: enrollData.preferredDates,
+        attendees: enrollData.attendees,
+        sessionFormat: enrollData.sessionFormat,
+        selectedProducts: enrollData.selectedProducts,
+        courseName: courseName
       };
 
-      const res = await fetch('https://euphonious-treacle-d57527.netlify.app/.netlify/functions/sendMail', {
+      const res = await fetch('https://upwise-smtp-api.netlify.app/.netlify/functions/requestquote', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -365,24 +403,47 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
       return;
     }
 
-    console.log("Brochure Request:", brochureData);
+    if (isSendingBrochure) return;
+    setIsSendingBrochure(true);
 
-    // TODO: Call your API here
+    try {
+      const res = await fetch('https://upwise-smtp-api.netlify.app/.netlify/functions/downloademail', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: brochureData.name,
+          phoneNumber: brochureData.phone,
+          courseName: courseName,
+        }),
+      });
 
-    const link = document.createElement("a");
-    link.href = brochureUrl;
-    link.download = brochureName;
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || 'Failed to process brochure request');
+      }
 
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+      setShowBrochureSuccess(true);
+      setTimeout(() => setShowBrochureSuccess(false), 5000);
 
-    setBrochureData({
-      name: "",
-      phone: "",
-    });
+      // Open brochure in a new tab if successful
+      if (resolvedBrochureUrl) {
+        window.open(resolvedBrochureUrl, '_blank');
+      }
 
-    setShowBrochureModal(false);
+      setBrochureData({
+        name: "",
+        phone: "",
+      });
+
+      setShowBrochureModal(false);
+    } catch (error) {
+      console.error("Brochure request error:", error);
+      alert("Failed to submit request. Please try again.");
+    } finally {
+      setIsSendingBrochure(false);
+    }
   };
 
   return (
@@ -531,7 +592,7 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
               {/* Organisation Name */}
               <div>
                 <label className="block text-slate-700 font-medium text-sm mb-1.5">
-                  Organisation Name <span className="text-[#f07b51]">*</span>
+                  Organization Name <span className="text-[#f07b51]">*</span>
                 </label>
                 <input
                   type="text"
@@ -637,17 +698,36 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   {[
-                    'Basic and Advance Excel',
-                    'Dashboard with Power BI',
-                    'Business Presentation using PowerPoint',
-                    'Email Etiquette',
-                    'POSH',
-                    'Team Building',
-                    'Impactful Business Communication',
-                    'Customer Centricity',
-                    'Microsoft Project',
-                    'Persuasion and Negotiation',
-                    'G-Suite',
+                    'Excel Essentials',
+                    'Advanced Excel',
+                    'ChatGPT for Excel',
+                    'Copilot for Excel',
+                    'Claude AI for Excel',
+                    'Using Claude Accelerated with Power BI for Business Professionals',
+                    'Power BI Basic',
+                    'Power BI Intermediate',
+                    'Power BI Advanced',
+                    'AI Tools in Microsoft Office',
+                    'PowerPoint & Presenting with Impact',
+                    'Outlook, Teams & Workplace Collaboration',
+                    'MS Word Essentials',
+                    'Microsoft Office + AI Tools',
+                    'Power BI Dashboards Made Easy Using Claude',
+                    'New Manager Program',
+                    'Women Leadership Program',
+                    'Innovation & Creative Thinking',
+                    'Executive Presence',
+                    'Business Etiquette',
+                    'Organizational & Talent Development',
+                    'Communication Excellence',
+                    'Diversity, Equity & Inclusion',
+                    'Emotional Intelligence',
+                    'Team Building & Collaboration',
+                    'POSH Awareness for Employees',
+                    'ICC/IC Training',
+                    'Leadership Sensitization',
+                    'Workplace Conduct & Gender Sensitization',
+                    'Custom Legal Workshops',
                     'Others'
                   ].map((product) => (
                     <div
@@ -734,9 +814,20 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
 
               <button
                 type="submit"
-                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f]"
+                disabled={isSendingBrochure}
+                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f] disabled:bg-[#f8b499] disabled:cursor-not-allowed transition-all"
               >
-                Submit & Download
+                {isSendingBrochure ? (
+                  <span className="flex items-center justify-center gap-2">
+                    <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                      <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                      <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    Processing...
+                  </span>
+                ) : (
+                  'Submit & Download'
+                )}
               </button>
             </form>
           </div>
@@ -761,6 +852,32 @@ const CourseCTA: React.FC<CourseCTAProps> = ({
             </p>
             <button
               onClick={() => setShowSuccess(false)}
+              className="bg-[#f07b51] text-white px-8 py-2.5 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer"
+            >
+              OK
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Brochure Success Alert Popup */}
+      {showBrochureSuccess && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+          <div
+            className="bg-white rounded-2xl shadow-2xl p-8 w-[90%] max-w-sm text-center relative"
+            style={{ animation: 'modalIn 0.3s ease-out forwards' }}
+          >
+            <div className="flex justify-center mb-4">
+              <div className="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center">
+                <Download className="text-emerald-500" size={32} />
+              </div>
+            </div>
+            <h3 className="text-xl font-bold text-gray-800 mb-2">Download Started!</h3>
+            <p className="text-gray-500 text-sm mb-6">
+              Your brochure download has started automatically.
+            </p>
+            <button
+              onClick={() => setShowBrochureSuccess(false)}
               className="bg-[#f07b51] text-white px-8 py-2.5 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer"
             >
               OK

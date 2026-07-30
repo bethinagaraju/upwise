@@ -16,6 +16,60 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from "./components/CourseDetails";
+import SEO from "../components/SEO";
+
+const copilotExcelCourseSchema = {
+  '@type': 'Course',
+  name: 'Microsoft 365 Copilot for Excel Corporate Training',
+  description: 'Learn how to use Microsoft Copilot inside Excel to generate formulas, summaries, and formatting without leaving the spreadsheet.',
+  url: 'https://upwisetraining.com/ignite/copilot-for-excel-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Microsoft 365 Copilot',
+    'Excel Natural Language Prompting',
+    'Automated Formatting & Summaries',
+    'Data Analysis & Trends',
+    'M365 Ecosystem Integration'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const copilotExcelBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Copilot for Excel Course',
+      item: 'https://upwisetraining.com/ignite/copilot-for-excel-course'
+    }
+  ]
+};
+
+const copilotExcelSchemas = [copilotExcelCourseSchema, copilotExcelBreadcrumbSchema];
 
 const CopilotForExcelCourse = () => {
   const whyMazanet = [
@@ -77,6 +131,12 @@ const CopilotForExcelCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Copilot For Excel Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Copilot For Excel? UpWise offers expert-led Copilot For Excel workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="copilot for excel corporate training, corporate copilot for excel workshop, copilot for excel course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/copilotforexcelcourse"
+      />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">
         <div className="bg-[#f07b51] text-white py-1.5 px-6 hidden md:block">

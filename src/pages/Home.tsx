@@ -26,10 +26,67 @@ import Theorys from '../components/Theorys';
 
 
 
+import SEO from '../components/SEO';
+
+const organizationSchema = {
+  '@type': 'Organization',
+  name: 'Upwise Training',
+  url: 'https://upwisetraining.com',
+  logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png',
+  description: 'Corporate training company offering technical, leadership, soft skills, AI, Microsoft Office, Power BI, Excel, and POSH compliance workshops across India.',
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+91-9876543210',
+    contactType: 'customer service',
+    areaServed: 'IN',
+    availableLanguage: 'English'
+  }
+};
+
+const websiteSchema = {
+  '@type': 'WebSite',
+  name: 'Upwise Training',
+  url: 'https://upwisetraining.com',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: 'https://upwisetraining.com/?s={search_term_string}',
+    'query-input': 'required name=search_term_string'
+  }
+};
+
+const homeFaqSchema = {
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What corporate training programs does Upwise deliver?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Upwise delivers corporate training in technical skills (Excel, Power BI, ChatGPT, Copilot, Claude AI), Leadership & Soft Skills development, and POSH workplace compliance.'
+      }
+    },
+    {
+      '@type': 'Question',
+      name: 'Are Upwise training sessions online or onsite?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'We provide flexible delivery options: live online interactive webinars as well as in-person corporate workshops across major Indian cities.'
+      }
+    }
+  ]
+};
+
+const homeSchemas = [organizationSchema, websiteSchema, homeFaqSchema];
+
 function Home() {
   return (
     <div className="min-h-screen bg-white">
-
+      <SEO
+        title="Corporate Training Company | Leadership, Tech & AI Workshops | Upwise"
+        description="Empower your workforce with Upwise's corporate training programs in AI, Power BI, Excel, Leadership, Soft Skills, and POSH compliance across India."
+        canonicalUrl="https://upwisetraining.com/"
+        jsonLd={homeSchemas}
+      />
       <Header />
       <HeroAnimated/>
       {/* <Hero /> */}

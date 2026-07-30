@@ -141,7 +141,7 @@ export default function Footer() {
             <h3 style={{ color: '#f89763' }} className="text-lg font-bold mb-4">Resources</h3>
             <ul className="space-y-2 text-[#4a4a4a] opacity-90">
               <li><Link to="/gallery" className="hover:opacity-100 transition-opacity">Gallery</Link></li>
-              <li><a href="/#about-us" className="hover:opacity-100 transition-opacity">About</a></li>
+              <li><Link to="/#about-us" className="hover:opacity-100 transition-opacity">About</Link></li>
               <li><Link to="/resources" className="hover:opacity-100 transition-opacity">Resources</Link></li>
 
             </ul>
@@ -195,14 +195,14 @@ export default function Footer() {
 
           </div>
         </div>
-        <div>
+        {/* <div>
           <p className="text-center text-[#f89763] opacity-90">
             Developed and Maintained by <a href="https://zynlogic.com" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 transition-opacity">
               <img src="/ZylogicLogo.png" className="h-6  inline-block" alt="Zylogic Technologies" />
-              {/* <span className="ml-2">@Zynlogic Technologies</span> */}
+
             </a>
           </p>
-        </div>
+        </div> */}
       </div>
     </footer>
   );

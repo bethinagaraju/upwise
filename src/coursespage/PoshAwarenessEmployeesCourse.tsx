@@ -354,6 +354,60 @@ import Testimonials from "../components/Testimonials";
 import EmpowerTrainer from "../components/EmpowerTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const poshAwarenessCourseSchema = {
+  '@type': 'Course',
+  name: 'POSH Awareness Training for Employees',
+  description: 'Ensure 100% compliance with POSH Act 2013: workplace harassment prevention, legal frameworks, ICC reporting, and bystander intervention.',
+  url: 'https://upwisetraining.com/empower/posh-awareness-employees-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'POSH Act 2013 Legal Framework',
+    'Workplace Harassment Prevention',
+    'ICC Complaint & Redressal Process',
+    'Bystander Intervention Skills',
+    'Zero-Tolerance Workplace Culture'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const poshAwarenessBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Empower',
+      item: 'https://upwisetraining.com/empower'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'POSH Awareness for Employees Course',
+      item: 'https://upwisetraining.com/empower/posh-awareness-employees-course'
+    }
+  ]
+};
+
+const poshAwarenessSchemas = [poshAwarenessCourseSchema, poshAwarenessBreadcrumbSchema];
 
 const PoshAwarenessEmployeesCourse = () => {
   const courseOutcomes = [
@@ -439,6 +493,12 @@ const PoshAwarenessEmployeesCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO
+        title="Posh Awareness Employees Corporate Training & Workshop | UpWise"
+        description="Looking for corporate training in Posh Awareness Employees? UpWise offers expert-led Posh Awareness Employees workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="posh awareness employees corporate training, corporate posh awareness employees workshop, posh awareness employees course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/poshawarenessemployeescourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

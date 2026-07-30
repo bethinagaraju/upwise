@@ -1,4 +1,5 @@
-// import React from "react";
+// import React from "react"; 
+import SEO from "../components/SEO";
 // import {
 //   Phone,
 //   Mail,
@@ -460,6 +461,12 @@ const OutlookTeamsCollaborationCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Outlook Teams Collaboration Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Outlook Teams Collaboration? UpWise offers expert-led Outlook Teams Collaboration workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="outlook teams collaboration corporate training, corporate outlook teams collaboration workshop, outlook teams collaboration course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/outlookteamscollaborationcourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

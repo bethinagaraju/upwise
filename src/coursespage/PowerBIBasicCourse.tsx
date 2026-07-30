@@ -361,6 +361,60 @@ import Testimonials from "../components/Testimonials";
 import Exeltrainer from "./components/Exeltrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const powerBiBasicCourseSchema = {
+  '@type': 'Course',
+  name: 'Power BI Basic Corporate Training',
+  description: 'Take your team from Power BI basics to confident reporting. Connect data sources, build interactive visuals, and publish dashboards.',
+  url: 'https://upwisetraining.com/ignite/power-bi-basic-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Power BI Desktop Interface',
+    'Data Import & Power Query Basics',
+    'Interactive Data Visualization',
+    'Filters & Slicers',
+    'Dashboard Publishing & Sharing'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const powerBiBasicBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Ignite',
+      item: 'https://upwisetraining.com/ignite'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Power BI Basic Course',
+      item: 'https://upwisetraining.com/ignite/power-bi-basic-course'
+    }
+  ]
+};
+
+const powerBiBasicSchemas = [powerBiBasicCourseSchema, powerBiBasicBreadcrumbSchema];
 
 const PowerBIBasicCourse = () => {
   const courseOutcomes = [
@@ -446,6 +500,12 @@ const PowerBIBasicCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Power BI Basics Corporate Training | UpWise" 
+        description="Start your data journey with Power BI Basics Corporate Training. Hands-on corporate workshops teaching data visualization, reporting, and dashboard creation."
+        keywords="power bi basics corporate training, power bi introduction workshop, corporate data visualization course"
+        canonicalUrl="https://upwisetraining.com/powerbibasiccourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

@@ -29,12 +29,6 @@ const getCourseNameFromPath = (path: string): string => {
     '/ignite/microsoft-office-ai-tools-course': 'Microsoft Office + AI Tools',
     '/ignite/power-bi-dashboards-made-easy-using-claude-course': 'Power BI Dashboards Made Easy Using Claude',
 
-
-    '/elevate/posh-awareness-employees-course': 'POSH Awareness for Employees',
-    '/elevate/icc-ic-training-course': 'ICC/IC Training',
-    '/elevate/leadership-sensitization-course': 'Leadership Sensitization',
-    '/elevate/workplace-conduct-gender-sensitization-course': 'Workplace Conduct & Gender Sensitization',
-    '/elevate/custom-legal-workshops-course': 'Custom Legal Workshops',
     '/elevate/new-manager-program-course': 'New Manager Program',
     '/elevate/women-leadership-program-course': 'Women Leadership Program',
     '/elevate/innovation-creative-thinking-course': 'Innovation & Creative Thinking',
@@ -45,6 +39,12 @@ const getCourseNameFromPath = (path: string): string => {
     '/elevate/diversity-equity-inclusion-course': 'Diversity, Equity & Inclusion',
     '/elevate/emotional-intelligence-course': 'Emotional Intelligence',
     '/elevate/team-building-collaboration-course': 'Team Building & Collaboration',
+
+    '/empower/posh-awareness-employees-course': 'POSH Awareness for Employees',
+    '/empower/icc-ic-training-course': 'ICC/IC Training',
+    '/empower/leadership-sensitization-course': 'Leadership Sensitization',
+    '/empower/workplace-conduct-gender-sensitization-course': 'Workplace Conduct & Gender Sensitization',
+    '/empower/custom-legal-workshops-course': 'Custom Legal Workshops',
   };
   return mapping[path] || 'the Selected Program';
 };
@@ -94,24 +94,20 @@ const CourseDetails: React.FC<CourseDetailsProps> = ({
     setIsSending(true);
 
     try {
-      const messageContent = [
-        `Quote Request Details:`,
-        `Course: ${resolvedCourseName}`,
-        `Organisation: ${formData.orgName}`,
-        `Preferred Dates: ${formData.preferredDates || 'Not specified'}`,
-        `Interested Attendees: ${formData.attendees || 'Not specified'}`,
-        `Session Format Preference: ${formData.sessionFormat || 'Not specified'}`,
-        `Proficiency Interest in Products: ${formData.selectedProducts.length > 0 ? formData.selectedProducts.join(', ') : 'None'}`
-      ].join('\n');
-
       const payload = {
-        name: `${formData.firstName} ${formData.lastName}`.trim(),
+        firstName: formData.firstName,
+        lastName: formData.lastName,
         email: formData.email,
         phone: formData.phone,
-        message: messageContent,
+        orgName: formData.orgName,
+        preferredDates: formData.preferredDates,
+        attendees: formData.attendees,
+        sessionFormat: formData.sessionFormat,
+        selectedProducts: formData.selectedProducts,
+        courseName: resolvedCourseName
       };
 
-      const res = await fetch('https://euphonious-treacle-d57527.netlify.app/.netlify/functions/sendMail', {
+      const res = await fetch('https://upwise-smtp-api.netlify.app/.netlify/functions/requestquote', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -390,17 +386,41 @@ const CourseDetails: React.FC<CourseDetailsProps> = ({
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   {[
-                    'Basic and Advance Excel',
-                    'Dashboard with Power BI',
-                    'Business Presentation using PowerPoint',
-                    'Email Etiquette',
-                    'POSH',
-                    'Team Building',
-                    'Impactful Business Communication',
-                    'Customer Centricity',
-                    'Microsoft Project',
-                    'Persuasion and Negotiation',
-                    'G-Suite',
+                    'Excel Essentials',
+                    'Advanced Excel',
+                    'ChatGPT for Excel',
+                    'Copilot for Excel',
+                    'Claude AI for Excel',
+
+                    'Using Claude Accelerated with Power BI for Business Professionals',
+                    'Power BI Basic',
+                    'Power BI Intermediate',
+                    'Power BI Advanced',
+                    'AI Tools in Microsoft Office',
+
+                    'PowerPoint & Presenting with Impact',
+                    'Outlook, Teams & Workplace Collaboration',
+                    'MS Word Essentials',
+                    'Microsoft Office + AI Tools',
+                    'Power BI Dashboards Made Easy Using Claude',
+
+                    'New Manager Program',
+                    'Women Leadership Program',
+                    'Innovation & Creative Thinking',
+                    'Executive Presence',
+                    'Business Etiquette',
+
+                    'Organizational & Talent Development',
+                    'Communication Excellence',
+                    'Diversity, Equity & Inclusion',
+                    'Emotional Intelligence',
+                    'Team Building & Collaboration',
+                    
+                    'POSH Awareness for Employees',
+                    'ICC/IC Training',
+                    'Leadership Sensitization',
+                    'Workplace Conduct & Gender Sensitization',
+                    'Custom Legal Workshops',
                     'Others'
                   ].map((product) => (
                     <div
@@ -434,9 +454,19 @@ const CourseDetails: React.FC<CourseDetailsProps> = ({
                 <button
                   type="submit"
                   disabled={isSending}
-                  className="w-full bg-[#f07b51] hover:bg-[#e66a3f] disabled:bg-[#f8b499] text-white py-3.5 rounded-xl font-bold transition-all cursor-pointer text-sm shadow-md hover:shadow-lg disabled:cursor-not-allowed"
+                  className="w-full bg-[#f07b51] hover:bg-[#e66a3f] disabled:bg-[#f8b499] text-white py-3.5 rounded-xl font-bold transition-all cursor-pointer text-sm shadow-md hover:shadow-lg disabled:cursor-not-allowed flex items-center justify-center gap-2"
                 >
-                  {isSending ? 'Submitting Request...' : 'Submit Request'}
+                  {isSending ? (
+                    <>
+                      <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                        <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                      </svg>
+                      Submitting Request...
+                    </>
+                  ) : (
+                    'Submit Request'
+                  )}
                 </button>
               </div>
             </form>

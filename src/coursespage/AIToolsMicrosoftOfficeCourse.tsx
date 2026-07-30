@@ -1,4 +1,5 @@
-// import React from "react";
+// import React from "react"; 
+import SEO from "../components/SEO";
 // import {
 //   Phone,
 //   Mail,
@@ -474,6 +475,12 @@ const AIToolsMicrosoftOfficeCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="AI Tools for Microsoft Office Corporate Training | UpWise" 
+        description="Upskill your workforce with AI Tools for Microsoft Office Corporate Training. Learn to use Copilot and generative AI to boost productivity in Excel, Word, and PowerPoint."
+        keywords="ai tools corporate training, microsoft office ai workshop, copilot corporate training, ai for business productivity"
+        canonicalUrl="https://upwisetraining.com/aitoolsmicrosoftofficecourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

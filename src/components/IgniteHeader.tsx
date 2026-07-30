@@ -2,6 +2,7 @@
 
 
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 
 export default function IgniteHeader() {
@@ -33,26 +34,26 @@ export default function IgniteHeader() {
             <ul className="flex space-x-12"> 
               
               <li>
-                <a href="/" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
+                <Link to="/" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
                   Home  {/* Changed icon color to yellow */}
-                </a>
+                </Link>
               </li>
 
               <li>
-                <a href="/ignite" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
+                <Link to="/ignite" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
                   Ignite  {/* Changed icon color to yellow */}
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/elevate" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
+                <Link to="/elevate" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
                   Elevate  {/* Changed icon color to yellow */}
-                </a>
+                </Link>
               </li>
 
               <li>
-                <a href="/empower" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
+                <Link to="/empower" className="text-gray-700 hover:text-gray-900 transition-colors font-semibold flex items-center">
                   Empower  {/* Changed icon color to yellow */}
-                </a>
+                </Link>
               </li>
 
 
@@ -78,15 +79,15 @@ export default function IgniteHeader() {
         {isMenuOpen && (
           <div className="md:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
-              <a href="/" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Home</a>
-              <a href="/ignite" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Ignite</a>
-              <a href="/elevate" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Elevate</a>
-              <a href="/empower" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Empower</a>
-              {/* <a href="#contact">
+              <Link to="/" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Home</Link>
+              <Link to="/ignite" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Ignite</Link>
+              <Link to="/elevate" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Elevate</Link>
+              <Link to="/empower" className="block px-3 py-2 text-gray-700 hover:text-blue-600 font-medium">Empower</Link>
+              {/* <Link to="#contact">
               <button className="w-full mt-3 bg-[#009bea] text-white px-6 py-2 rounded-md hover:bg-[#0088d1] transition-colors font-semibold rounded-lg">
                 Contact Us
               </button>
-              </a> */}
+              </Link> */}
             </div>
           </div>
         )}

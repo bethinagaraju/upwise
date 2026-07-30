@@ -36,6 +36,8 @@ const EmpowerEssentialsCard: React.FC = () => {
   const [showBrochureModal, setShowBrochureModal] = useState(false);
   const [selectedCard, setSelectedCard] = useState<{ brochure: string; title: string } | null>(null);
   const [brochureData, setBrochureData] = useState({ name: '', phone: '' });
+  const [isSendingBrochure, setIsSendingBrochure] = useState(false);
+  const [showBrochureSuccess, setShowBrochureSuccess] = useState(false);
   const navigate = useNavigate();
 
   const toggleCard = (index: number) => {
@@ -51,22 +53,48 @@ const EmpowerEssentialsCard: React.FC = () => {
     setBrochureData(prev => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleBrochureSubmit = (e: React.FormEvent) => {
+  const handleBrochureSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!selectedCard) return;
+    if (!selectedCard || isSendingBrochure) return;
 
-    // Trigger the download programmatically
-    const link = document.createElement('a');
-    link.href = selectedCard.brochure;
-    link.download = `${selectedCard.title.replace(/ /g, '')}Brochure.png`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    setIsSendingBrochure(true);
 
-    // Reset and close modal
-    setBrochureData({ name: '', phone: '' });
-    setShowBrochureModal(false);
-    setSelectedCard(null);
+    try {
+      const res = await fetch('https://upwise-smtp-api.netlify.app/.netlify/functions/downloademail', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: brochureData.name,
+          phoneNumber: brochureData.phone,
+          courseName: selectedCard.title,
+        }),
+      });
+
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || 'Failed to process brochure request');
+      }
+
+      setShowBrochureSuccess(true);
+      setTimeout(() => setShowBrochureSuccess(false), 5000);
+
+      // Open the brochure in a new tab
+      if (selectedCard.brochure) {
+        window.open(selectedCard.brochure, '_blank');
+      }
+
+      // Reset and close modal
+      setBrochureData({ name: '', phone: '' });
+      setShowBrochureModal(false);
+      setSelectedCard(null);
+    } catch (error) {
+      console.error("Brochure request error:", error);
+      alert("Failed to submit request. Please try again.");
+    } finally {
+      setIsSendingBrochure(false);
+    }
   };
 
   const programModules = [
@@ -77,7 +105,7 @@ const EmpowerEssentialsCard: React.FC = () => {
       img: 'Gemini_Generated_Image_2lm8vl2lm8vl2lm8.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'cover.png',
+      brochure: 'https://www.upwisetraining.com/brouchers/POSH_upwise.pdf',
       link: '/empower/posh-awareness-employees-course',
       features: [
         'Understanding POSH Act in simple language',
@@ -92,7 +120,7 @@ const EmpowerEssentialsCard: React.FC = () => {
       img: 'Gemini_Generated_Image_o5dnllo5dnllo5dn.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'Gemini_Generated_Image_o5dnllo5dnllo5dn.png',
+      brochure: 'https://www.upwisetraining.com/brouchers/ICCIC_upwise.pdf',
       link: '/empower/icc-ic-training-course',
       features: [
         'Roles and powers of the Internal Committee',
@@ -107,7 +135,7 @@ const EmpowerEssentialsCard: React.FC = () => {
       img: 'Gemini_Generated_Image_xcvardxcvardxcva.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'cover.png',
+      brochure: 'https://www.upwisetraining.com/brouchers/LeadershipSensitization_upwise.pdf',
       link: '/empower/leadership-sensitization-course',
       features: [
         'Legal liabilities of senior management',
@@ -122,7 +150,7 @@ const EmpowerEssentialsCard: React.FC = () => {
       img: 'Gemini_Generated_Image_dpf9xsdpf9xsdpf9.png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'cover.png',
+      brochure: 'https://www.upwisetraining.com/brouchers/WorkplaceConduct&GenderSensitization_upwise.pdf',
       link: '/empower/workplace-conduct-gender-sensitization-course',
       features: [
         'Inclusive language and non-discriminatory behavior',
@@ -137,7 +165,7 @@ const EmpowerEssentialsCard: React.FC = () => {
       img: 'Gemini_Generated_Image_5jldi65jldi65jld(1).png',
       bgColor: 'bg-[#f89763]',
       hoverColor: 'hover:bg-[#f89763]/90',
-      brochure: 'cover.png',
+      brochure: 'https://www.upwisetraining.com/brouchers/CustomLegalWorkshops_upwise.pdf',
       link: '/empower/custom-legal-workshops-course',
       features: [
         'Employment law and workplace rights',
@@ -156,7 +184,7 @@ const EmpowerEssentialsCard: React.FC = () => {
       {programModules.map((card, index) => (
         <div
           key={index}
-          className="w-[350px] bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover flex flex-col"
+          className="w-full bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200 card-hover flex flex-col mx-auto"
         >
           <div className="relative">
             <img
@@ -192,13 +220,13 @@ const EmpowerEssentialsCard: React.FC = () => {
                     </li>
                   ))}
                 </ul>
-                <div className="flex flex-row gap-2 w-full">
+                <div className="flex flex-col sm:flex-row gap-2 w-full">
                   <button
                     onClick={() => handleBrochureClick(card)}
                     className={`flex items-center justify-center gap-2 flex-1 px-4 py-2 text-white rounded font-semibold transition cursor-pointer ${card.bgColor} ${card.hoverColor}`}
                     title="Download Brochure"
                   >
-                    <Download size={20} /> <span className='text-sm'>Brochure</span>
+                    <Download size={20} /> <span className='text-sm whitespace-nowrap'>Brochure</span>
                   </button>
                   {card.link && (
                     <button
@@ -206,7 +234,7 @@ const EmpowerEssentialsCard: React.FC = () => {
                       className="flex items-center justify-center gap-2 flex-1 px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded font-semibold transition"
                       title="View Details"
                     >
-                      <ArrowRight size={20} /><span className='text-sm'>View Details</span>
+                      <ArrowRight size={20} /><span className='text-sm whitespace-nowrap'>View Details</span>
                     </button>
                   )}
                 </div>
@@ -269,11 +297,47 @@ const EmpowerEssentialsCard: React.FC = () => {
 
               <button
                 type="submit"
-                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer"
+                disabled={isSendingBrochure}
+                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f] disabled:bg-[#f8b499] disabled:cursor-not-allowed transition-all"
               >
-                Submit & Download
+                {isSendingBrochure ? (
+                  <span className="flex items-center justify-center gap-2">
+                    <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                      <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                      <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    Processing...
+                  </span>
+                ) : (
+                  'Submit & Download'
+                )}
               </button>
             </form>
+          </div>
+        </div>
+      )}
+
+      {/* Brochure Success Alert Popup */}
+      {showBrochureSuccess && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+          <div
+            className="bg-white rounded-2xl shadow-2xl p-8 w-[90%] max-w-sm text-center relative modal-animate"
+          >
+            <div className="flex justify-center mb-4">
+              <div className="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center">
+                <Download className="text-emerald-500" size={32} />
+              </div>
+            </div>
+            <h3 className="text-xl font-bold text-gray-800 mb-2">Download Started!</h3>
+            <p className="text-gray-500 text-sm mb-6">
+              Your brochure download has started automatically.
+            </p>
+            <button
+              onClick={() => setShowBrochureSuccess(false)}
+              className="bg-[#f07b51] text-white px-8 py-2.5 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer"
+            >
+              OK
+            </button>
           </div>
         </div>
       )}

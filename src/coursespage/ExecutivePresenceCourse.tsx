@@ -370,6 +370,60 @@ import Testimonials from "../components/Testimonials";
 import ElevateTrainer from "../components/ElevateTrainer";
 import CourseCTA from "./components/CourseCTA";
 import CourseDetails from './components/CourseDetails';
+import SEO from "../components/SEO";
+
+const executivePresenceCourseSchema = {
+  '@type': 'Course',
+  name: 'Executive Presence & Influence Corporate Workshop',
+  description: 'Master executive presence, gravitas, senior stakeholder communication, C-suite persuasion, and non-verbal command for corporate leadership.',
+  url: 'https://upwisetraining.com/elevate/executive-presence-course',
+  provider: {
+    '@type': 'Organization',
+    name: 'Upwise Training',
+    url: 'https://upwisetraining.com',
+    logo: 'https://upwisetraining.com/upwise-logo-removebg-preview.png'
+  },
+  courseMode: ['Online', 'Onsite'],
+  educationalLevel: 'Professional',
+  inLanguage: 'en',
+  teaches: [
+    'Executive Presence (Gravitas, Demeanor, Voice)',
+    'Senior Stakeholder Communication & Persuasion',
+    'Boardroom & C-Suite Presentation Skills',
+    'Non-Verbal Command & Body Language',
+    'Crisis Communication & High-Stakes Q&A'
+  ],
+  audience: {
+    '@type': 'Audience',
+    audienceType: 'Corporate Employees'
+  }
+};
+
+const executivePresenceBreadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://upwisetraining.com'
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Elevate',
+      item: 'https://upwisetraining.com/elevate'
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Executive Presence Course',
+      item: 'https://upwisetraining.com/elevate/executive-presence-course'
+    }
+  ]
+};
+
+const executivePresenceSchemas = [executivePresenceCourseSchema, executivePresenceBreadcrumbSchema];
 
 const ExecutivePresenceCourse = () => {
   const courseOutcomes = [
@@ -455,6 +509,12 @@ const ExecutivePresenceCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
+      <SEO 
+        title="Executive Presence Corporate Training & Workshop | UpWise" 
+        description="Looking for corporate training in Executive Presence? UpWise offers expert-led Executive Presence workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
+        keywords="executive presence corporate training, corporate executive presence workshop, executive presence course for employees, team upskilling, upwise training"
+        canonicalUrl="https://upwisetraining.com/executivepresencecourse"
+      />
 
       {/* === TOP ORANGE BAR === */}
       <div className="fixed top-0 left-0 w-full z-50">

@@ -48,6 +48,8 @@ import ElevateAbout from '../components/ElevateAbout';
 import ElevateEssentialsCard from '../components/ElevateEssentialsCard';
 import ElevateTrainer from '../components/ElevateTrainer';
 
+import SEO from '../components/SEO';
+
 function Elevate() {
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
 
@@ -136,6 +138,11 @@ function Elevate() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEO
+        title="Leadership & Executive Soft Skills Corporate Training | Elevate | Upwise"
+        description="Develop high-impact managers and leaders with Upwise Elevate: Executive Presence, Emotional Intelligence, Diversity & Inclusion, and Communication."
+        canonicalUrl="https://upwisetraining.com/elevate"
+      />
 
 
       {/* <Header/>
