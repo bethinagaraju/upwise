@@ -506,8 +506,8 @@ const DiversityEquityInclusionCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Diversity Equity Inclusion Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Diversity Equity Inclusion Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Diversity Equity Inclusion? UpWise offers expert-led Diversity Equity Inclusion workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="diversity equity inclusion corporate training, corporate diversity equity inclusion workshop, diversity equity inclusion course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/diversityequityinclusioncourse"
@@ -527,18 +527,21 @@ const DiversityEquityInclusionCourse = () => {
         <Header />
       </div>
 
-      <div className="h-16 md:h-24"></div>
+      <div className="h-8 md:h-24"></div>
 
       {/* === HERO SECTION === */}
       <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              DIVERSITY, EQUITY & INCLUSION <br className="hidden md:block" /> A transformational learning journey.
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center">
+              DIVERSITY, EQUITY & INCLUSION
             </h1>
+
+            {/* <br className="hidden md:block" /> A transformational learning journey.
+          
             <p className="text-lg text-slate-700 mt-4">
               Designed for all employees, people managers, HR professionals, and senior leaders.
-            </p>
+            </p> */}
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
             <div className="absolute right-0 top-0 w-full h-full bg-slate-200/50 rounded-xl overflow-hidden backdrop-blur-sm border border-white/40 shadow-lg">

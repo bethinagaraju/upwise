@@ -499,8 +499,8 @@ const PowerBIIntermediateCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Power B I Intermediate Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Power B I Intermediate Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Power B I Intermediate? UpWise offers expert-led Power B I Intermediate workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="power b i intermediate corporate training, corporate power b i intermediate workshop, power b i intermediate course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/powerbiintermediatecourse"
@@ -523,15 +523,16 @@ const PowerBIIntermediateCourse = () => {
       <div className="h-16 md:h-24"></div>
 
       {/* === HERO SECTION === */}
-      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
+      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-8 lg:py-24 overflow-hidden pb-6">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              POWER BI INTERMEDIATE <br className="hidden md:block" /> Build dynamic, performant, and enterprise-ready dashboards.
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center">
+              POWER BI INTERMEDIATE
+              {/* <br className="hidden md:block" /> Build dynamic, performant, and enterprise-ready dashboards. */}
             </h1>
-            <p className="text-lg text-slate-700 mt-4">
+            {/* <p className="text-lg text-slate-700 mt-4">
               Dive deep into advanced DAX, sophisticated data modelling, interactive report design, and enterprise governance.
-            </p>
+            </p> */}
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
             <div className="absolute right-0 top-0 w-full h-full bg-slate-200/50 rounded-xl overflow-hidden backdrop-blur-sm border border-white/40 shadow-lg">

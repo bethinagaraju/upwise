@@ -530,8 +530,8 @@ const ExcelEssentialsCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Excel Essentials Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Excel Essentials Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Excel Essentials? UpWise offers expert-led Excel Essentials workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="excel essentials corporate training, corporate excel essentials workshop, excel essentials course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/excelessentialscourse"
@@ -551,18 +551,19 @@ const ExcelEssentialsCourse = () => {
         <Header />
       </div>
 
-      <div className="h-16 md:h-24"></div>
+      <div className="h-6 md:h-22"></div>
 
       {/* === HERO SECTION === */}
       <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              EXCEL ESSENTIALS <br className="hidden md:block" /> A thorough introduction to Microsoft Excel.
+          <div className="space-y-4 justify-center items-center flex flex-col">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center">
+              EXCEL ESSENTIALS
+              {/* <br className="hidden md:block" /> A thorough introduction to Microsoft Excel. */}
             </h1>
-            <p className="text-lg text-slate-700 mt-4">
+            {/* <p className="text-lg text-slate-700 mt-4">
               Designed for beginners, administrative staff, and new joiners with little to no Excel experience.
-            </p>
+            </p> */}
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
             <div className="absolute right-0 top-0 w-full h-full bg-slate-200/50 rounded-xl overflow-hidden backdrop-blur-sm border border-white/40 shadow-lg">

@@ -536,8 +536,8 @@ const PowerBIAdvancedCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Advanced Power BI Corporate Training & Workshops | UpWise" 
+      <SEO
+        title="Advanced Power BI Corporate Training & Workshops | UpWise"
         description="Transform your business data with Advanced Power BI Corporate Training. Expert workshops on complex DAX, interactive dashboards, and advanced data modeling."
         keywords="advanced power bi corporate training, power bi workshops, corporate data analytics training, upwise training"
         canonicalUrl="https://upwisetraining.com/powerbiadvancedcourse"
@@ -557,18 +557,19 @@ const PowerBIAdvancedCourse = () => {
         <Header />
       </div>
 
-      <div className="h-16 md:h-24"></div>
+      <div className="h-8 md:h-24"></div>
 
       {/* === HERO SECTION === */}
       <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
           <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              POWER BI ADVANCE <br className="hidden md:block" /> Deep dive into DAX concepts and practical application.
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center">
+              POWER BI ADVANCE
+              {/* <br className="hidden md:block" /> Deep dive into DAX concepts and practical application. */}
             </h1>
-            <p className="text-lg text-slate-700 mt-4">
+            {/* <p className="text-lg text-slate-700 mt-4">
               Designed specifically for participants familiar with Power BI basics.
-            </p>
+            </p> */}
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
             <div className="absolute right-0 top-0 w-full h-full bg-slate-200/50 rounded-xl overflow-hidden backdrop-blur-sm border border-white/40 shadow-lg">

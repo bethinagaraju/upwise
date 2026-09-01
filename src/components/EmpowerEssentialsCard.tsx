@@ -178,7 +178,7 @@ const EmpowerEssentialsCard: React.FC = () => {
   return (
     <div
       style={{ background: 'radial-gradient(circle at center, #ffffffff, #f8976334)' }}
-      className="flex flex-wrap justify-center gap-12 p-12 py-24"
+      className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16 xl:gap-20 px-6 sm:px-12 lg:px-16 xl:px-24 py-16 sm:py-24 lg:py-32"
     >
       <style>{styles}</style>
       {programModules.map((card, index) => (

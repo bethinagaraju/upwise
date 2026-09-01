@@ -131,8 +131,8 @@ const ClaudeAcceleratedPowerBICourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Claude Accelerated Power B I Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Claude Accelerated Power B I Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Claude Accelerated Power B I? UpWise offers expert-led Claude Accelerated Power B I workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="claude accelerated power b i corporate training, corporate claude accelerated power b i workshop, claude accelerated power b i course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/claudeacceleratedpowerbicourse"
@@ -152,12 +152,11 @@ const ClaudeAcceleratedPowerBICourse = () => {
       </div>
 
       {/* === HERO SECTION === */}
-      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6 mt-16 md:mt-24">
+      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-8 lg:py-24 overflow-hidden pb-6 mt-16 md:mt-24">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              Using Claude Accelerated with Power BI training program designed for business professionals.
-            </h1>
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center uppercase">
+              Using Claude Accelerated with Power BI for Business Professionals</h1>
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
             <div className="absolute right-0 top-0 w-full h-full bg-slate-200/50 rounded-xl overflow-hidden backdrop-blur-sm border border-white/40 shadow-lg">

@@ -514,8 +514,8 @@ const WomenLeadershipProgramCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Women Leadership Program Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Women Leadership Program Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Women Leadership Program? UpWise offers expert-led Women Leadership Program workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="women leadership program corporate training, corporate women leadership program workshop, women leadership program course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/womenleadershipprogramcourse"
@@ -538,15 +538,16 @@ const WomenLeadershipProgramCourse = () => {
       <div className="h-16 md:h-24"></div>
 
       {/* === HERO SECTION === */}
-      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
+      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-8 lg:py-24 overflow-hidden pb-6">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              WOMEN LEADERSHIP PROGRAM <br className="hidden md:block" /> Lead authentically, amplify impact, and advance your career.
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center">
+              WOMEN LEADERSHIP PROGRAM
+              {/* <br className="hidden md:block" /> Lead authentically, amplify impact, and advance your career. */}
             </h1>
-            <p className="text-lg text-slate-700 mt-4">
+            {/* <p className="text-lg text-slate-700 mt-4">
               Designed for women in mid-to-senior roles and high-potential leaders seeking to amplify their influence.
-            </p>
+            </p> */}
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
             <div className="absolute right-0 top-0 w-full h-full bg-slate-200/50 rounded-xl overflow-hidden backdrop-blur-sm border border-white/40 shadow-lg">

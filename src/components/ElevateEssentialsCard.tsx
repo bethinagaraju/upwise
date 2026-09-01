@@ -249,7 +249,7 @@ const ElevateEssentialsCard: React.FC = () => {
 
   return (
     <>
-      <div style={{ background: "radial-gradient(circle at center, #ffffffff, #f8976334)" }} className="flex flex-wrap justify-center gap-12 p-12 py-24">
+      <div style={{ background: "radial-gradient(circle at center, #ffffffff, #f8976334)" }} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12 p-6 sm:p-12 lg:p-20 py-16 sm:py-24 lg:py-32">
         <style>{styles}</style>
         {cards.map((card, index) => (
           <div

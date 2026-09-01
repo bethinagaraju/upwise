@@ -63,6 +63,7 @@ function App() {
         <Route path='/ignite/chatgpt-for-excel-course' element={<ChatGPTForExcelCourse />} />
         <Route path='/ignite/copilot-for-excel-course' element={<CopilotForExcelCourse />} />
         <Route path='/ignite/claude-ai-for-excel-course' element={<ClaudeAIForExcelCourse />} />
+        
         <Route path='/ignite/claude-accelerated-power-bi-course' element={<ClaudeAcceleratedPowerBICourse />} />
         <Route path='/ignite/power-bi-basic-course' element={<PowerBIBasicCourse />} />
         <Route path='/ignite/power-bi-intermediate-course' element={<PowerBIIntermediateCourse />} />

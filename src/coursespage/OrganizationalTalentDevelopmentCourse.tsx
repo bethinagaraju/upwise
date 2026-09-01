@@ -503,8 +503,8 @@ const OrganizationalTalentDevelopmentCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Organizational Talent Development Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Organizational Talent Development Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Organizational Talent Development? UpWise offers expert-led Organizational Talent Development workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="organizational talent development corporate training, corporate organizational talent development workshop, organizational talent development course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/organizationaltalentdevelopmentcourse"
@@ -527,15 +527,16 @@ const OrganizationalTalentDevelopmentCourse = () => {
       <div className="h-16 md:h-24"></div>
 
       {/* === HERO SECTION === */}
-      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
+      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-8 lg:py-24 overflow-hidden pb-6">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              ORGANIZATIONAL & TALENT DEVELOPMENT <br className="hidden md:block" /> Build organisations where talent thrives.
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center">
+              ORGANIZATIONAL & TALENT DEVELOPMENT
+              {/* <br className="hidden md:block" /> Build organisations where talent thrives. */}
             </h1>
-            <p className="text-lg text-slate-700 mt-4">
+            {/* <p className="text-lg text-slate-700 mt-4">
               Designed for HR managers, L&D professionals, OD specialists, HRBPs, and senior leaders responsible for people strategy.
-            </p>
+            </p> */}
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
             <div className="absolute right-0 top-0 w-full h-full bg-slate-200/50 rounded-xl overflow-hidden backdrop-blur-sm border border-white/40 shadow-lg">

@@ -131,8 +131,8 @@ const PowerBIDashboardsMadeEasyUsingClaudeCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Power B I Dashboards Made Easy Using Claude Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Power B I Dashboards Made Easy Using Claude Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Power B I Dashboards Made Easy Using Claude? UpWise offers expert-led Power B I Dashboards Made Easy Using Claude workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="power b i dashboards made easy using claude corporate training, corporate power b i dashboards made easy using claude workshop, power b i dashboards made easy using claude course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/powerbidashboardsmadeeasyusingclaudecourse"
@@ -152,11 +152,11 @@ const PowerBIDashboardsMadeEasyUsingClaudeCourse = () => {
       </div>
 
       {/* === HERO SECTION === */}
-      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6 mt-16 md:mt-24">
+      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-8 lg:py-24 overflow-hidden pb-6 mt-16 md:mt-24">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              Power BI Dashboards Made Easy Using Claude training program for professionals.
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center">
+              Power BI Dashboards Made Easy Using Claude
             </h1>
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">

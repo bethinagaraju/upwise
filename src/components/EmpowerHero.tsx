@@ -601,7 +601,7 @@
 import * as React from "react"
 import { cva, type VariantProps } from "class-variance-authority"
 import { Slot } from "@radix-ui/react-slot"
-import { Flame, Scale } from "lucide-react"
+import { Flame, Scale, Download, X } from "lucide-react"
 
 // Utility to merge Tailwind CSS classes
 function cn(...classes: any[]) {
@@ -624,7 +624,7 @@ const heroVariants = cva("relative min-h-screen w-full overflow-hidden", {
 // --- Button Component ---
 export interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof buttonVariants> {
+  VariantProps<typeof buttonVariants> {
   asChild?: boolean
 }
 
@@ -740,7 +740,7 @@ const logos = [
     name: "Compliance Document",
     className: "animate-float4 right-1/4 bottom-1/4 sm:right-24 sm:bottom-24",
     svg: (
-       <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
         <polyline points="14 2 14 8 20 8"></polyline>
         <line x1="16" y1="13" x2="8" y2="13"></line>
@@ -769,7 +769,7 @@ const logos = [
     name: "Handshake",
     className: "animate-float3 right-1/4 top-1/2 sm:right-4 sm:top-1/2",
     svg: (
-       <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
         <path d="m3 11 1.9-5.8a1 1 0 0 1 .9-.6h6.8a1 1 0 0 1 .9.6L15 11"></path>
         <path d="m12 11-1-9"></path><path d="m8 11 1-9"></path>
         <path d="M14 22V11h5l2 11H3"></path>
@@ -781,6 +781,56 @@ const logos = [
 
 // --- Final Hero Section ---
 export default function ElevateHero() {
+  const [showBrochureModal, setShowBrochureModal] = React.useState(false);
+  const [brochureData, setBrochureData] = React.useState({ name: '', phone: '' });
+  const [isSendingBrochure, setIsSendingBrochure] = React.useState(false);
+  const [showBrochureSuccess, setShowBrochureSuccess] = React.useState(false);
+
+  const handleBrochureChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setBrochureData(prev => ({ ...prev, [e.target.name]: e.target.value }));
+  };
+
+  const handleBrochureSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (isSendingBrochure) return;
+
+    setIsSendingBrochure(true);
+
+    try {
+      const res = await fetch('https://upwise-smtp-api.netlify.app/.netlify/functions/downloademail', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: brochureData.name,
+          phoneNumber: brochureData.phone,
+          courseName: 'Power BI Dashboards Made Easy Using Claude',
+        }),
+      });
+
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || 'Failed to process brochure request');
+      }
+
+      setShowBrochureSuccess(true);
+      setTimeout(() => setShowBrochureSuccess(false), 5000);
+
+      // Open the target brochure link
+      window.open('https://www.upwisetraining.com/brouchers/upwise.pdf', '_blank');
+
+      // Reset state and close modal
+      setBrochureData({ name: '', phone: '' });
+      setShowBrochureModal(false);
+    } catch (error) {
+      console.error("Brochure request error:", error);
+      alert("Failed to submit request. Please try again.");
+    } finally {
+      setIsSendingBrochure(false);
+    }
+  };
+
   return (
     <section
       className={cn(
@@ -847,7 +897,12 @@ export default function ElevateHero() {
               Book corporate Batch
             </Button>
           </a>
-          <Button variant="outline" size="lg" className="w-full sm:w-auto">
+          <Button
+            variant="outline"
+            size="lg"
+            className="w-full sm:w-auto"
+            onClick={() => setShowBrochureModal(true)}
+          >
             Download Brochure
           </Button>
         </AnimatedContainer>
@@ -868,6 +923,89 @@ export default function ElevateHero() {
         lg:w-1/2 lg:max-h-[50vh]
         object-contain object-bottom z-10"
       />
+
+      {/* Brochure Download Form Modal */}
+      {showBrochureModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4">
+          <div className="bg-white rounded-2xl shadow-2xl p-6 sm:p-8 w-full max-w-md relative animate-in fade-in zoom-in duration-200">
+            <button
+              onClick={() => setShowBrochureModal(false)}
+              className="absolute top-4 right-4 text-gray-400 hover:text-gray-700 transition"
+              aria-label="Close"
+            >
+              <X size={22} />
+            </button>
+
+            <h3 className="text-xl font-bold text-gray-800 mb-1 text-left">Download Brochure</h3>
+            <p className="text-sm text-gray-500 mb-6 text-left">
+              Fill in your details to download the <span className="font-semibold text-[#f89763]">Empower</span> brochure.
+            </p>
+
+            <form onSubmit={handleBrochureSubmit} className="space-y-4 text-left">
+              <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                required
+                value={brochureData.name}
+                onChange={handleBrochureChange}
+                className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#f89763] transition text-sm"
+              />
+
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Phone Number"
+                required
+                value={brochureData.phone}
+                onChange={handleBrochureChange}
+                className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#f89763] transition text-sm"
+              />
+
+              <button
+                type="submit"
+                disabled={isSendingBrochure}
+                className="w-full bg-[#f07b51] text-white py-3 rounded-lg font-semibold hover:bg-[#e66a3f] disabled:bg-[#f8b499] disabled:cursor-not-allowed transition-all text-sm"
+              >
+                {isSendingBrochure ? (
+                  <span className="flex items-center justify-center gap-2">
+                    <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                      <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                      <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    Processing...
+                  </span>
+                ) : (
+                  'Submit & Download'
+                )}
+              </button>
+            </form>
+          </div>
+        </div>
+      )}
+
+      {/* Brochure Success Alert Popup */}
+      {showBrochureSuccess && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+          <div className="bg-white rounded-2xl shadow-2xl p-8 w-full max-w-sm text-center relative animate-in fade-in zoom-in duration-200">
+            <div className="flex justify-center mb-4">
+              <div className="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center">
+                <Download className="text-emerald-500" size={32} />
+              </div>
+            </div>
+            <h3 className="text-xl font-bold text-gray-800 mb-2">Download Started!</h3>
+            <p className="text-gray-500 text-sm mb-6">
+              Your brochure download has started automatically.
+            </p>
+            <button
+              onClick={() => setShowBrochureSuccess(false)}
+              className="bg-[#f07b51] text-white px-8 py-2.5 rounded-lg font-semibold hover:bg-[#e66a3f] transition cursor-pointer text-sm"
+            >
+              OK
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Animations */}
       <style>{`

@@ -1255,8 +1255,8 @@ const AdvanceExcelCourseFinal = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Advanced Excel Corporate Training & Workshops | UpWise" 
+      <SEO
+        title="Advanced Excel Corporate Training & Workshops | UpWise"
         description="Looking for advanced Excel corporate training? UpWise offers expert-led workshops to master PivotTables, macros, data analysis, and advanced formulas for your team."
         keywords="advanced excel corporate training, excel workshops for employees, corporate excel course, data analysis training, upwise training"
         canonicalUrl="https://upwisetraining.com/advanceexcelcourse"
@@ -1279,13 +1279,14 @@ const AdvanceExcelCourseFinal = () => {
         <Header />
       </div>
 
-
+      <div className="h-6 md:h-22"></div>
       {/* === HERO SECTION === */}
       <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6">
-        <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              Excel Champion training program designed specifically for <br className="hidden md:block" /> professionals and business individuals.
+        <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 flex flex-col justify-center items-center">
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight uppercase text-center">
+              Advanced Excel
+              {/* <br className="hidden md:block" /> professionals and business individuals. */}
             </h1>
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">

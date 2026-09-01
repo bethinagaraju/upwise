@@ -132,8 +132,8 @@ const ClaudeAIForExcelCourse = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans antialiased overflow-x-hidden">
-      <SEO 
-        title="Claude A I For Excel Corporate Training & Workshop | UpWise" 
+      <SEO
+        title="Claude A I For Excel Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Claude A I For Excel? UpWise offers expert-led Claude A I For Excel workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="claude a i for excel corporate training, corporate claude a i for excel workshop, claude a i for excel course for employees, team upskilling, upwise training"
         canonicalUrl="https://upwisetraining.com/claudeaiforexcelcourse"
@@ -153,11 +153,12 @@ const ClaudeAIForExcelCourse = () => {
       </div>
 
       {/* === HERO SECTION === */}
-      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-16 lg:py-24 overflow-hidden pb-6 mt-16 md:mt-24">
+      <section className="relative bg-gradient-to-r from-[#fff3eb] to-[#ffebd6] py-8 lg:py-24 overflow-hidden pb-6 mt-16 md:mt-24">
         <div className="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 items-center">
-          <div className="space-y-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
-              Claude AI for Excel Champion training program designed for advanced reasoning & spreadsheet automation.
+          <div className="space-y-4 flex flex-col justify-center items-center">
+            <h1 className="text-3xl md:text-6xl font-bold text-[#f24d13] leading-tight text-center uppercase">
+              Claude AI for Excel
+              {/* Champion training program designed for advanced reasoning & spreadsheet automation. */}
             </h1>
           </div>
           <div className="hidden md:block relative h-64 lg:h-96">
