@@ -135,7 +135,7 @@ const PowerBIDashboardsMadeEasyUsingClaudeCourse = () => {
         title="Power B I Dashboards Made Easy Using Claude Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Power B I Dashboards Made Easy Using Claude? UpWise offers expert-led Power B I Dashboards Made Easy Using Claude workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="power b i dashboards made easy using claude corporate training, corporate power b i dashboards made easy using claude workshop, power b i dashboards made easy using claude course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/powerbidashboardsmadeeasyusingclaudecourse"
+        canonicalUrl="https://upwisetraining.com/ignite/power-bi-dashboards-made-easy-using-claude-course"
       />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">

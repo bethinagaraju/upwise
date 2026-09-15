@@ -518,7 +518,7 @@ const BusinessEtiquetteCourse = () => {
         title="Corporate Business Etiquette Training & Grooming | UpWise"
         description="Elevate your team's professionalism with our Corporate Business Etiquette Training. Master workplace communication, virtual meeting manners, and corporate protocols."
         keywords="business etiquette corporate training, corporate grooming workshop, professional etiquette course, workplace professionalism training"
-        canonicalUrl="https://upwisetraining.com/businessetiquettecourse"
+        canonicalUrl="https://upwisetraining.com/elevate/business-etiquette-course"
       />
 
       {/* === TOP ORANGE BAR === */}

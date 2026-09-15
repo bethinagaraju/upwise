@@ -518,7 +518,7 @@ const WomenLeadershipProgramCourse = () => {
         title="Women Leadership Program Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Women Leadership Program? UpWise offers expert-led Women Leadership Program workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="women leadership program corporate training, corporate women leadership program workshop, women leadership program course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/womenleadershipprogramcourse"
+        canonicalUrl="https://upwisetraining.com/elevate/women-leadership-program-course"
       />
 
       {/* === TOP ORANGE BAR === */}

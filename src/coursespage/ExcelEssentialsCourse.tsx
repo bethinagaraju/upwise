@@ -534,7 +534,7 @@ const ExcelEssentialsCourse = () => {
         title="Excel Essentials Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Excel Essentials? UpWise offers expert-led Excel Essentials workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="excel essentials corporate training, corporate excel essentials workshop, excel essentials course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/excelessentialscourse"
+        canonicalUrl="https://upwisetraining.com/ignite/excel-essentials-course"
       />
 
       {/* === TOP ORANGE BAR === */}

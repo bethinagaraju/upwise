@@ -504,7 +504,7 @@ const PowerBIBasicCourse = () => {
         title="Power BI Basics Corporate Training | UpWise"
         description="Start your data journey with Power BI Basics Corporate Training. Hands-on corporate workshops teaching data visualization, reporting, and dashboard creation."
         keywords="power bi basics corporate training, power bi introduction workshop, corporate data visualization course"
-        canonicalUrl="https://upwisetraining.com/powerbibasiccourse"
+        canonicalUrl="https://upwisetraining.com/ignite/power-bi-basic-course"
       />
 
       {/* === TOP ORANGE BAR === */}

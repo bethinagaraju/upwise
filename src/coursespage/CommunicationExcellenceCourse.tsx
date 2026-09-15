@@ -507,7 +507,7 @@ const CommunicationExcellenceCourse = () => {
         title="Communication Excellence Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Communication Excellence? UpWise offers expert-led Communication Excellence workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="communication excellence corporate training, corporate communication excellence workshop, communication excellence course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/communicationexcellencecourse"
+        canonicalUrl="https://upwisetraining.com/elevate/communication-excellence-course"
       />
 
       {/* === TOP ORANGE BAR === */}

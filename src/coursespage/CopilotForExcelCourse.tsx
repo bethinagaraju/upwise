@@ -135,7 +135,7 @@ const CopilotForExcelCourse = () => {
         title="Copilot For Excel Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Copilot For Excel? UpWise offers expert-led Copilot For Excel workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="copilot for excel corporate training, corporate copilot for excel workshop, copilot for excel course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/copilotforexcelcourse"
+        canonicalUrl="https://upwisetraining.com/ignite/copilot-for-excel-course"
       />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">

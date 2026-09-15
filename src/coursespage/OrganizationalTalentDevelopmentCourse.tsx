@@ -507,7 +507,7 @@ const OrganizationalTalentDevelopmentCourse = () => {
         title="Organizational Talent Development Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Organizational Talent Development? UpWise offers expert-led Organizational Talent Development workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="organizational talent development corporate training, corporate organizational talent development workshop, organizational talent development course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/organizationaltalentdevelopmentcourse"
+        canonicalUrl="https://upwisetraining.com/elevate/organizational-talent-development-course"
       />
 
       {/* === TOP ORANGE BAR === */}

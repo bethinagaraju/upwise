@@ -1,190 +1,219 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Core Pages -->
-  <url>
-    <loc>https://upwisetraining.com/</loc>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://upwisetraining.com/ignite</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
   <url>
     <loc>https://upwisetraining.com/resources</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/gallery</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/empower</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Ignite (Tech & Excel) Courses -->
   <url>
     <loc>https://upwisetraining.com/ignite/excel-essentials-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/advance-excel-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/chatgpt-for-excel-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/copilot-for-excel-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/claude-ai-for-excel-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/claude-accelerated-power-bi-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/power-bi-basic-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/power-bi-intermediate-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/power-bi-advanced-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/ai-tools-microsoft-office-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/powerpoint-presenting-impact-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/outlook-teams-collaboration-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/ms-word-essentials-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/microsoft-office-ai-tools-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/ignite/power-bi-dashboards-made-easy-using-claude-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
-
-  <!-- Elevate (Soft Skills) Courses -->
   <url>
     <loc>https://upwisetraining.com/elevate/new-manager-program-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/women-leadership-program-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/innovation-creative-thinking-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/executive-presence-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/business-etiquette-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/organizational-talent-development-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/communication-excellence-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/diversity-equity-inclusion-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/emotional-intelligence-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/elevate/team-building-collaboration-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
-
-  <!-- Empower (Legal & Compliance) Courses -->
   <url>
     <loc>https://upwisetraining.com/empower/posh-awareness-employees-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/empower/icc-ic-training-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/empower/leadership-sensitization-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/empower/workplace-conduct-gender-sensitization-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://upwisetraining.com/empower/custom-legal-workshops-course</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://upwisetraining.com/ignite</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://upwisetraining.com</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
 </urlset>

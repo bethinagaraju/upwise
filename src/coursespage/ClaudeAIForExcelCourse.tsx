@@ -136,7 +136,7 @@ const ClaudeAIForExcelCourse = () => {
         title="Claude A I For Excel Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Claude A I For Excel? UpWise offers expert-led Claude A I For Excel workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="claude a i for excel corporate training, corporate claude a i for excel workshop, claude a i for excel course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/claudeaiforexcelcourse"
+        canonicalUrl="https://upwisetraining.com/ignite/claude-ai-for-excel-course"
       />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">

@@ -513,7 +513,7 @@ const ExecutivePresenceCourse = () => {
         title="Executive Presence Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Executive Presence? UpWise offers expert-led Executive Presence workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="executive presence corporate training, corporate executive presence workshop, executive presence course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/executivepresencecourse"
+        canonicalUrl="https://upwisetraining.com/elevate/executive-presence-course"
       />
 
       {/* === TOP ORANGE BAR === */}

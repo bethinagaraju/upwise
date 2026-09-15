@@ -84,7 +84,7 @@ function Home() {
       <SEO
         title="Corporate Training Company | Leadership, Tech & AI Workshops | Upwise"
         description="Empower your workforce with Upwise's corporate training programs in AI, Power BI, Excel, Leadership, Soft Skills, and POSH compliance across India."
-        canonicalUrl="https://upwisetraining.com/"
+        canonicalUrl="https://upwisetraining.com"
         jsonLd={homeSchemas}
       />
       <Header />

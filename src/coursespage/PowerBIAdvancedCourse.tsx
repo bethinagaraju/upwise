@@ -540,7 +540,7 @@ const PowerBIAdvancedCourse = () => {
         title="Advanced Power BI Corporate Training & Workshops | UpWise"
         description="Transform your business data with Advanced Power BI Corporate Training. Expert workshops on complex DAX, interactive dashboards, and advanced data modeling."
         keywords="advanced power bi corporate training, power bi workshops, corporate data analytics training, upwise training"
-        canonicalUrl="https://upwisetraining.com/powerbiadvancedcourse"
+        canonicalUrl="https://upwisetraining.com/ignite/power-bi-advanced-course"
       />
 
       {/* === TOP ORANGE BAR === */}

@@ -135,7 +135,7 @@ const ClaudeAcceleratedPowerBICourse = () => {
         title="Claude Accelerated Power B I Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Claude Accelerated Power B I? UpWise offers expert-led Claude Accelerated Power B I workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="claude accelerated power b i corporate training, corporate claude accelerated power b i workshop, claude accelerated power b i course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/claudeacceleratedpowerbicourse"
+        canonicalUrl="https://upwisetraining.com/ignite/claude-accelerated-power-bi-course"
       />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">

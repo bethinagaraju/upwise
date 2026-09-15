@@ -455,7 +455,7 @@ const WorkplaceConductGenderSensitizationCourse = () => {
         title="Workplace Conduct Gender Sensitization Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Workplace Conduct Gender Sensitization? UpWise offers expert-led Workplace Conduct Gender Sensitization workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="workplace conduct gender sensitization corporate training, corporate workplace conduct gender sensitization workshop, workplace conduct gender sensitization course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/workplaceconductgendersensitizationcourse"
+        canonicalUrl="https://upwisetraining.com/empower/workplace-conduct-gender-sensitization-course"
       />
 
       {/* === TOP ORANGE BAR === */}

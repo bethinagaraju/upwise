@@ -457,7 +457,7 @@ const LeadershipSensitizationCourse = () => {
         title="Leadership Sensitization Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Leadership Sensitization? UpWise offers expert-led Leadership Sensitization workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="leadership sensitization corporate training, corporate leadership sensitization workshop, leadership sensitization course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/leadershipsensitizationcourse"
+        canonicalUrl="https://upwisetraining.com/empower/leadership-sensitization-course"
       />
 
       {/* === TOP ORANGE BAR === */}

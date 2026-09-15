@@ -464,7 +464,7 @@ const MSWordEssentialsCourse = () => {
         title="M S Word Essentials Corporate Training & Workshop | UpWise" 
         description="Looking for corporate training in M S Word Essentials? UpWise offers expert-led M S Word Essentials workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="m s word essentials corporate training, corporate m s word essentials workshop, m s word essentials course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/mswordessentialscourse"
+        canonicalUrl="https://upwisetraining.com/ignite/ms-word-essentials-course"
       />
 
       {/* === TOP ORANGE BAR === */}

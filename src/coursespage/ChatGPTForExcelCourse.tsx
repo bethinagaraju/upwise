@@ -135,7 +135,7 @@ const ChatGPTForExcelCourse = () => {
         title="Chat G P T For Excel Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Chat G P T For Excel? UpWise offers expert-led Chat G P T For Excel workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="chat g p t for excel corporate training, corporate chat g p t for excel workshop, chat g p t for excel course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/chatgptforexcelcourse"
+        canonicalUrl="https://upwisetraining.com/ignite/chatgpt-for-excel-course"
       />
       {/* === TOP ORANGE BAR & HEADER === */}
       <div className="fixed top-0 left-0 w-full z-50">

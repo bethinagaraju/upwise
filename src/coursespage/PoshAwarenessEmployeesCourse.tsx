@@ -497,7 +497,7 @@ const PoshAwarenessEmployeesCourse = () => {
         title="Posh Awareness Employees Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Posh Awareness Employees? UpWise offers expert-led Posh Awareness Employees workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="posh awareness employees corporate training, corporate posh awareness employees workshop, posh awareness employees course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/poshawarenessemployeescourse"
+        canonicalUrl="https://upwisetraining.com/empower/posh-awareness-employees-course"
       />
 
       {/* === TOP ORANGE BAR === */}

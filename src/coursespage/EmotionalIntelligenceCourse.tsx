@@ -507,7 +507,7 @@ const EmotionalIntelligenceCourse = () => {
         title="Emotional Intelligence Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Emotional Intelligence? UpWise offers expert-led Emotional Intelligence workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="emotional intelligence corporate training, corporate emotional intelligence workshop, emotional intelligence course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/emotionalintelligencecourse"
+        canonicalUrl="https://upwisetraining.com/elevate/emotional-intelligence-course"
       />
 
       {/* === TOP ORANGE BAR === */}

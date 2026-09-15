@@ -467,7 +467,7 @@ const PowerPointPresentingImpactCourse = () => {
         title="Power Point Presenting Impact Corporate Training & Workshop | UpWise" 
         description="Looking for corporate training in Power Point Presenting Impact? UpWise offers expert-led Power Point Presenting Impact workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="power point presenting impact corporate training, corporate power point presenting impact workshop, power point presenting impact course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/powerpointpresentingimpactcourse"
+        canonicalUrl="https://upwisetraining.com/ignite/powerpoint-presenting-impact-course"
       />
 
       {/* === TOP ORANGE BAR === */}

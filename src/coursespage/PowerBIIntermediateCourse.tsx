@@ -503,7 +503,7 @@ const PowerBIIntermediateCourse = () => {
         title="Power B I Intermediate Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Power B I Intermediate? UpWise offers expert-led Power B I Intermediate workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="power b i intermediate corporate training, corporate power b i intermediate workshop, power b i intermediate course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/powerbiintermediatecourse"
+        canonicalUrl="https://upwisetraining.com/ignite/power-bi-intermediate-course"
       />
 
       {/* === TOP ORANGE BAR === */}

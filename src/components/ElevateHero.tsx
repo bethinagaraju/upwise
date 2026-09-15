@@ -545,8 +545,10 @@ const logos = [
 ];
 
 // --- Final Hero Section ---
+import RequestQuoteModal from './RequestQuoteModal';
 export default function ElevateHero() {
   const [showBrochureModal, setShowBrochureModal] = React.useState(false);
+  const [showQuoteModal, setShowQuoteModal] = React.useState(false);
   const [brochureData, setBrochureData] = React.useState({ name: '', phone: '' });
   const [isSendingBrochure, setIsSendingBrochure] = React.useState(false);
   const [showBrochureSuccess, setShowBrochureSuccess] = React.useState(false);
@@ -656,11 +658,9 @@ export default function ElevateHero() {
         </AnimatedContainer>
 
         <AnimatedContainer className="mt-6 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center">
-          <a href="/#contact">
-            <Button variant="default" size="lg" className="w-full sm:w-auto">
-              Book corporate Batch
-            </Button>
-          </a>
+          <Button variant="default" size="lg" className="w-full sm:w-auto" onClick={() => setShowQuoteModal(true)}>
+            Book corporate Batch
+          </Button>
           <Button
             variant="outline"
             size="lg"
@@ -750,14 +750,11 @@ export default function ElevateHero() {
 
       {/* Brochure Success Alert Popup */}
       {showBrochureSuccess && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm p-4">
-          <div className="bg-white rounded-2xl shadow-2xl p-8 w-full max-w-sm text-center relative animate-in fade-in zoom-in duration-200">
-            <div className="flex justify-center mb-4">
-              <div className="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center">
-                <Download className="text-emerald-500" size={32} />
-              </div>
+        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+          <div className="bg-white rounded-2xl shadow-xl p-8 max-w-sm w-full text-center relative animate-in fade-in zoom-in-95 duration-300">
+            <div className="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-green-100 mb-6">
+              <Download className="h-8 w-8 text-green-600" />
             </div>
-            <h3 className="text-xl font-bold text-gray-800 mb-2">Download Started!</h3>
             <p className="text-gray-500 text-sm mb-6">
               Your brochure download has started automatically.
             </p>
@@ -782,6 +779,8 @@ export default function ElevateHero() {
         .animate-float3 { animation: float3 5s ease-in-out infinite; }
         .animate-float4 { animation: float4 8s ease-in-out infinite; }
       `}</style>
+      {/* Request Quote Modal */}
+      <RequestQuoteModal isOpen={showQuoteModal} onClose={() => setShowQuoteModal(false)} courseName="Elevate" />
     </section>
   )
 }

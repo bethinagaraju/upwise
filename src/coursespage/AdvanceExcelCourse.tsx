@@ -1259,7 +1259,7 @@ const AdvanceExcelCourseFinal = () => {
         title="Advanced Excel Corporate Training & Workshops | UpWise"
         description="Looking for advanced Excel corporate training? UpWise offers expert-led workshops to master PivotTables, macros, data analysis, and advanced formulas for your team."
         keywords="advanced excel corporate training, excel workshops for employees, corporate excel course, data analysis training, upwise training"
-        canonicalUrl="https://upwisetraining.com/advanceexcelcourse"
+        canonicalUrl="https://upwisetraining.com/ignite/advance-excel-course"
       />
 
       {/* === TOP ORANGE BAR === */}

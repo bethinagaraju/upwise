@@ -516,7 +516,7 @@ const TeamBuildingCollaborationCourse = () => {
         title="Team Building Collaboration Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Team Building Collaboration? UpWise offers expert-led Team Building Collaboration workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="team building collaboration corporate training, corporate team building collaboration workshop, team building collaboration course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/teambuildingcollaborationcourse"
+        canonicalUrl="https://upwisetraining.com/elevate/team-building-collaboration-course"
       />
 
       {/* === TOP ORANGE BAR === */}

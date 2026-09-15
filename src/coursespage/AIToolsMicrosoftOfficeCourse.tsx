@@ -479,7 +479,7 @@ const AIToolsMicrosoftOfficeCourse = () => {
         title="AI Tools for Microsoft Office Corporate Training | UpWise" 
         description="Upskill your workforce with AI Tools for Microsoft Office Corporate Training. Learn to use Copilot and generative AI to boost productivity in Excel, Word, and PowerPoint."
         keywords="ai tools corporate training, microsoft office ai workshop, copilot corporate training, ai for business productivity"
-        canonicalUrl="https://upwisetraining.com/aitoolsmicrosoftofficecourse"
+        canonicalUrl="https://upwisetraining.com/ignite/ai-tools-microsoft-office-course"
       />
 
       {/* === TOP ORANGE BAR === */}

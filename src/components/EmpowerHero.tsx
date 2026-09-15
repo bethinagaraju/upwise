@@ -780,8 +780,11 @@ const logos = [
 ];
 
 // --- Final Hero Section ---
+import RequestQuoteModal from './RequestQuoteModal';
+
 export default function ElevateHero() {
   const [showBrochureModal, setShowBrochureModal] = React.useState(false);
+  const [showQuoteModal, setShowQuoteModal] = React.useState(false);
   const [brochureData, setBrochureData] = React.useState({ name: '', phone: '' });
   const [isSendingBrochure, setIsSendingBrochure] = React.useState(false);
   const [showBrochureSuccess, setShowBrochureSuccess] = React.useState(false);
@@ -892,11 +895,9 @@ export default function ElevateHero() {
         </AnimatedContainer>
 
         <AnimatedContainer className="mt-6 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center">
-          <a href="/#contact">
-            <Button variant="default" size="lg" className="w-full sm:w-auto">
-              Book corporate Batch
-            </Button>
-          </a>
+          <Button variant="default" size="lg" className="w-full sm:w-auto" onClick={() => setShowQuoteModal(true)}>
+            Book corporate Batch
+          </Button>
           <Button
             variant="outline"
             size="lg"
@@ -1018,6 +1019,8 @@ export default function ElevateHero() {
         .animate-float3 { animation: float3 5s ease-in-out infinite; }
         .animate-float4 { animation: float4 8s ease-in-out infinite; }
       `}</style>
+      {/* Request Quote Modal */}
+      <RequestQuoteModal isOpen={showQuoteModal} onClose={() => setShowQuoteModal(false)} courseName="Empower" />
     </section>
   )
 }

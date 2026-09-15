@@ -516,7 +516,7 @@ const InnovationCreativeThinkingCourse = () => {
         title="Innovation Creative Thinking Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Innovation Creative Thinking? UpWise offers expert-led Innovation Creative Thinking workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="innovation creative thinking corporate training, corporate innovation creative thinking workshop, innovation creative thinking course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/innovationcreativethinkingcourse"
+        canonicalUrl="https://upwisetraining.com/elevate/innovation-creative-thinking-course"
       />
 
       {/* === TOP ORANGE BAR === */}

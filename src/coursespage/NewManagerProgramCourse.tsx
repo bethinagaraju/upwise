@@ -511,7 +511,7 @@ const NewManagerProgramCourse = () => {
         title="New Manager Program Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in New Manager Program? UpWise offers expert-led New Manager Program workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="new manager program corporate training, corporate new manager program workshop, new manager program course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/newmanagerprogramcourse"
+        canonicalUrl="https://upwisetraining.com/elevate/new-manager-program-course"
       />
 
       {/* === TOP ORANGE BAR === */}

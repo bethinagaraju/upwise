@@ -512,7 +512,7 @@ const IccIcTrainingCourse = () => {
         title="Icc Ic Training Corporate Training & Workshop | UpWise"
         description="Looking for corporate training in Icc Ic Training? UpWise offers expert-led Icc Ic Training workshops to upskill your team. Master practical skills tailored for the modern corporate workplace."
         keywords="icc ic training corporate training, corporate icc ic training workshop, icc ic training course for employees, team upskilling, upwise training"
-        canonicalUrl="https://upwisetraining.com/iccictrainingcourse"
+        canonicalUrl="https://upwisetraining.com/empower/icc-ic-training-course"
       />
 
       {/* === TOP ORANGE BAR === */}

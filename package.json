@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node generate_sitemap.cjs",
     "build": "vite build",
+    "postbuild": "react-snap",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -47,5 +49,57 @@
     "typescript-eslint": "^8.3.0",
     "vite": "^5.4.2",
     "vite-plugin-prerender": "^1.0.8"
+  },
+  "reactSnap": {
+    "source": "dist",
+    "minifyHtml": {
+      "collapseWhitespace": false,
+      "removeComments": false
+    },
+    "puppeteerArgs": [
+      "--no-sandbox",
+      "--disable-setuid-sandbox"
+    ],
+    "include": [
+      "/resources",
+      "/gallery",
+      "/empower",
+      "/elevate",
+      "/ignite/excel-essentials-course",
+      "/ignite/advance-excel-course",
+      "/ignite/chatgpt-for-excel-course",
+      "/ignite/copilot-for-excel-course",
+      "/ignite/claude-ai-for-excel-course",
+      "/ignite/claude-accelerated-power-bi-course",
+      "/ignite/power-bi-basic-course",
+      "/ignite/power-bi-intermediate-course",
+      "/ignite/power-bi-advanced-course",
+      "/ignite/ai-tools-microsoft-office-course",
+      "/ignite/powerpoint-presenting-impact-course",
+      "/ignite/outlook-teams-collaboration-course",
+      "/ignite/ms-word-essentials-course",
+      "/ignite/microsoft-office-ai-tools-course",
+      "/ignite/power-bi-dashboards-made-easy-using-claude-course",
+      "/elevate/new-manager-program-course",
+      "/elevate/women-leadership-program-course",
+      "/elevate/innovation-creative-thinking-course",
+      "/elevate/executive-presence-course",
+      "/elevate/business-etiquette-course",
+      "/elevate/organizational-talent-development-course",
+      "/elevate/communication-excellence-course",
+      "/elevate/diversity-equity-inclusion-course",
+      "/elevate/emotional-intelligence-course",
+      "/elevate/team-building-collaboration-course",
+      "/empower/posh-awareness-employees-course",
+      "/empower/icc-ic-training-course",
+      "/empower/leadership-sensitization-course",
+      "/empower/workplace-conduct-gender-sensitization-course",
+      "/empower/custom-legal-workshops-course",
+      "/resources",
+      "/gallery",
+      "/empower",
+      "/elevate",
+      "/ignite"
+    ]
   }
 }
